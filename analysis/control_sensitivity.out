@@ -1,0 +1,22 @@
+uconj  N= 20 snap   I0=6.59e-04  dI/(N s^2) =     0.979   s* = 1.97e-03
+uconj  N= 20 amp    I0=6.59e-04  dI/(N s^2) =      4.84   s* = 8.86e-04
+uconj  N= 20 phase  I0=6.59e-04  dI/(N s^2) =      4.74   s* = 8.95e-04
+uconj  N= 20 scale  I0=6.59e-04  dI/(N s^2) =      3.34   s* = 1.07e-03
+uconj  N= 24 snap   I0=7.19e-05  dI/(N s^2) =      0.99   s* = 1.96e-03
+uconj  N= 24 amp    I0=7.19e-05  dI/(N s^2) =      6.43   s* = 7.69e-04
+uconj  N= 24 phase  I0=7.19e-05  dI/(N s^2) =      6.86   s* = 7.44e-04
+uconj  N= 24 scale  I0=7.19e-05  dI/(N s^2) =      3.08   s* = 1.11e-03
+inv27  N= 30 snap   I0=3.73e-08  dI/(N s^2) =     0.963   s* = 1.99e-03
+inv27  N= 30 amp    I0=3.73e-08  dI/(N s^2) =      2.93   s* = 1.14e-03
+inv27  N= 30 phase  I0=3.73e-08  dI/(N s^2) =      3.32   s* = 1.07e-03
+inv27  N= 30 scale  I0=3.73e-08  dI/(N s^2) =      2.79   s* = 1.17e-03
+MP     N= 24 snap   I0=1.69e-03  dI/(N s^2) =     0.987   s* = 1.96e-03
+MP     N= 24 amp    I0=1.69e-03  dI/(N s^2) =      6.35   s* = 7.74e-04
+MP     N= 24 phase  I0=1.69e-03  dI/(N s^2) =      7.17   s* = 7.28e-04
+MP     N= 24 scale  I0=1.69e-03  dI/(N s^2) =      6.15   s* = 7.86e-04
+MP     N= 44 snap   I0=7.94e-10  dI/(N s^2) =     0.968   s* = 1.98e-03
+MP     N= 44 amp    I0=7.94e-10  dI/(N s^2) =      3.42   s* = 1.05e-03
+MP     N= 44 phase  I0=7.94e-10  dI/(N s^2) =      4.43   s* = 9.26e-04
+MP     N= 44 scale  I0=7.94e-10  dI/(N s^2) =      3.66   s* = 1.02e-03
+
+[exited with code 0]

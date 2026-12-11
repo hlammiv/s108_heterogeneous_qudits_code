@@ -1,0 +1,9 @@
+{
+ "CS-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "(top axis of \\cref{fig:error_budget}).",
+   "new": "(top axis of \\cref{fig:error_budget}). We have also checked how sensitive the same five circuits are to control errors. Independent Gaussian errors of standard deviation $\\sigma$ on every SNAP phase increase the infidelity by $(0.96$--$0.99)\\,N\\sigma^2$, and relative errors of the amplitude or the phase of every displacement increase it by $(3$--$7)\\,N\\sigma^2$. An error per layer of $3.8\\times10^{-6}$, as needed for $E\\le0.01$, therefore requires SNAP phases accurate to about 2~mrad and displacements accurate to about $10^{-3}$. A systematic miscalibration of all displacement amplitudes by a factor $1+\\delta$ increases the infidelity of a circuit by $(0.7$--$1.6)\\times10^{2}\\,\\delta^2$, almost independently of $N$."
+  }
+ ]
+}
