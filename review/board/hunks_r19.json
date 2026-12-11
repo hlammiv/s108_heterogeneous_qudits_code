@@ -1,0 +1,31 @@
+{
+ "FG-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "The ``number of gates'' on the horizontal axis of \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} is the number of layers $N$, i.e.\\ the number of displacements.}",
+   "new": "The horizontal axis of \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} is the number of layers $N$, i.e.\\ the number of displacements.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$\\mathfrak{U}_\\times$ controlled by $p$, $q$, and $r$ on $\\ket{a}_{27}$, the shifts $X_4$ and $X_4^2$ on $\\ket{b}_4$, and, for comparison, $\\mathfrak{U}_{\\rm conj}^{-1}$, obtained by inverting compiled $\\mathfrak{U}_{\\rm conj}$ circuits, which no primitive uses.",
+   "new": "$\\mathfrak{U}_\\times$ controlled by $p$, $q$, and $r$ on $\\ket{a}_{27}$, and the shifts $X_4$ and $X_4^2$ on $\\ket{b}_4$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "another inverse acting on qudit $ \\ket{b} $, the conjugate and its inverse.",
+   "new": "another inverse acting on qudit $ \\ket{b} $, and the conjugation $\\Uc$, alone and controlled by $\\ket{b}_4$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\hline\\hline  Gates/Inf & 0.1 & 0.01 & 0.001  \\\\ \\hline",
+   "new": "\\hline\\hline  Layers / $1-F$ & 0.1 & 0.01 & 0.001  \\\\ \\hline"
+  }
+ ],
+ "UF-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "are SNAP gates, on one cavity or joint, and are implemented exactly.",
+   "new": "are SNAP gates, on one cavity or joint, and are implemented exactly.\n\nWe assembled $\\mathfrak{U}_F$ from these stages and checked that it block-diagonalizes both left and right multiplication into the 14 irreps of $\\ds$. The one- and three-dimensional irreps come out in the form of \\cref{sec:generalized}, with all copies of an irrep carried by the same matrices. In each of the two four-dimensional irreps, however, two of the four copies come out in a different basis. Our $\\mathfrak{U}_F$ is therefore the Fourier transform of \\cref{sec:generalized} up to a unitary inside each four-dimensional block. This does not affect the Trotter step. The phase gate is constant on these blocks, since $f=18$ on all of their states (\\cref{sec:phase}), and $\\mathfrak{U}_{Tr}$ acts in the group-element basis."
+  }
+ ]
+}

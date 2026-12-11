@@ -19,7 +19,6 @@ SERIES = [
     ("ctrl_r", r"$\mathfrak{U}_\times$ controlled by $r$"),
     ("shift_cd_ab", r"$|b\rangle_4$ shift $+2$ ($X_4^2$)"),
     ("shift_p1", r"$|b\rangle_4$ shift $+1$ ($X_4$)"),
-    ("inv_conj", r"$\mathfrak{U}_{\rm conj}^{-1}$"),
 ]
 
 

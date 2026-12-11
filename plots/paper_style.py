@@ -110,7 +110,7 @@ def infidelity_plot(ax, data, series, legend_loc="best", **legend_kw):
                 color=OI[k], ms=3.5, mfc="none", mew=0.9, label=label)
     ax.set_yscale("log")
     ax.xaxis.set_major_locator(MaxNLocator(integer=True))
-    ax.set_xlabel("Number of gates")
+    ax.set_xlabel(r"Number of layers $N$")
     ax.set_ylabel(r"Circuit infidelity $1-F$")
     kw = dict(fontsize=6.5, frameon=False, handletextpad=0.4, labelspacing=0.3)
     kw.update(legend_kw)
