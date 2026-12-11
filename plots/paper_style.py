@@ -93,8 +93,12 @@ def load_series(name):
     return out
 
 
-def infidelity_plot(ax, data, series, legend_loc="best", **legend_kw):
-    """Plot 1-F vs number of gates on a log axis.
+# one legend style for every figure, always inside the axes (Henry, round 19)
+LEGEND_KW = dict(fontsize=6.5, frameon=False, handletextpad=0.4, labelspacing=0.3, borderaxespad=0.4)
+
+
+def infidelity_plot(ax, data, series, legend_loc="best", ytop=None, **legend_kw):
+    """Plot the infidelity I = 1-F vs number of layers on a log axis, legend inside the axes.
 
     series: list of (key, label) or (key, label, c) in drawing order. The
     k-th entry gets OI[c] / MARKERS[c] with c = k unless given; c is used to
@@ -109,11 +113,14 @@ def infidelity_plot(ax, data, series, legend_loc="best", **legend_kw):
         ax.plot(x, [1.0 - f for f in F], ls="none", marker=MARKERS[k],
                 color=OI[k], ms=3.5, mfc="none", mew=0.9, label=label)
     ax.set_yscale("log")
+    if ytop is not None:   # headroom so the legend sits above the data
+        ax.set_ylim(top=ytop)
+        ax.figure.canvas.draw()   # no tick labels above I = 1
+        lo, hi = ax.get_ylim(); ax.set_yticks([t for t in ax.get_yticks() if t <= 1.0]); ax.set_ylim(lo, hi)
     ax.xaxis.set_major_locator(MaxNLocator(integer=True))
     ax.set_xlabel(r"Number of layers $N$")
-    ax.set_ylabel(r"Circuit infidelity $1-F$")
-    kw = dict(fontsize=6.5, frameon=False, handletextpad=0.4, labelspacing=0.3)
-    kw.update(legend_kw)
+    ax.set_ylabel(r"Infidelity $\mathcal{I}$")
+    kw = dict(LEGEND_KW); kw.update(legend_kw)
     ax.legend(loc=legend_loc, **kw)
 
 

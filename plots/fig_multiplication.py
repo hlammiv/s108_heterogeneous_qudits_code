@@ -25,8 +25,7 @@ SERIES = [
 def main():
     data = load_series("multiplication")
     fig, ax = plt.subplots(figsize=(COL_W, 2.7), constrained_layout=True)
-    infidelity_plot(ax, data, SERIES, legend_loc="lower center",
-                    bbox_to_anchor=(0.5, 1.0), ncol=2, columnspacing=1.0)
+    infidelity_plot(ax, data, SERIES)
     save(fig, "infid_multiplication")
 
 

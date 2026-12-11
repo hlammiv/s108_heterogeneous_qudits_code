@@ -35,7 +35,7 @@ ncj = defaultdict(int)
 for f in glob.glob(str(HERE / "results_cj" / "*.json")):      # import_cj.py: compile_joint circuits cut to 35 levels
     r = json.load(open(f)); cands[(r["piece"], r["L"])].append((f"compile_joint:{r['seed']}", np.load(f.replace(".json", "_params.npy"))))
     ncj[(r["piece"], r["L"])] += 1
-N48 = ("results_p48", "results_p48b", "results_g48", "results_g48b", "results_g48c", "results_g56", "results_lm", "results_lm2", "results_lm3", "results_lm4", "results_lm5", "results_lm6u", "results_lm7p", "results_lm8p", "results_lm9p", "results_lm10p", "results_s48")   # optimized with the single-N = 48 loss
+N48 = ("results_p48", "results_p48b", "results_g48", "results_g48b", "results_g48c", "results_g56", "results_lm", "results_lm2", "results_lm3", "results_lm4", "results_lm5", "results_lm6u", "results_lm7p", "results_lm8p", "results_lm9p", "results_lm10p", "results_lm11p", "results_s48")   # optimized with the single-N = 48 loss
 n48 = defaultdict(int)
 for dname in N48:
     for f in glob.glob(str(HERE / dname / "*.json")):

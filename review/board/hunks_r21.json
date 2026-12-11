@@ -1,0 +1,53 @@
+{
+ "NU-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "requires 1941, 2220, and 2461 layers when",
+   "new": "requires 1941, 2220, and 2455 layers when"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "one Trotter step costs 1941, 2220 and 2461 layers",
+   "new": "one Trotter step costs 1941, 2220 and 2455 layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "a Trotter step costs 1545 (1772, 1976) layers per site",
+   "new": "a Trotter step costs 1545 (1772, 1974) layers per site"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "adds about 27\\% to the single-plaquette step",
+   "new": "adds about 26\\% to the single-plaquette step"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "with its four links (1941, 2220, and 2461 layers)",
+   "new": "with its four links (1941, 2220, and 2455 layers)"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "its four links requires 1941, 2220, and 2461 layers for",
+   "new": "its four links requires 1941, 2220, and 2455 layers for"
+  }
+ ],
+ "JS-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "We have not compiled these joint circuits, and whether such a gate is practical,",
+   "new": "We have compiled one of these joint circuits, the multiplication piece controlled by $p$, with shared displacements and two sets of SNAP phases, one for the nine control levels with $p=v$ and one for the other 18. On the controlled block it reaches $\\mathcal{I}\\le10^{-2}$ at $N=22$ and $\\mathcal{I}\\le10^{-3}$ at $N=26$, compared with $N=20$ and $N=26$ for the uncontrolled piece, and the identity block is reproduced with $\\mathcal{I}<10^{-4}$ at these depths. A controlled piece therefore costs at most two more layers than the uncontrolled one, which supports the assumption of \\cref{tab:data}. Whether such a gate is practical,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "(\\cref{sec:hardware}), which we have assumed but not compiled. We leave both to future work.",
+   "new": "(\\cref{sec:hardware}). We have compiled one of them and found the depth of the uncontrolled piece to within two layers, but such a gate has not been demonstrated. We leave the compilation of consecutive pieces as one circuit to future work."
+  }
+ ],
+ "LB-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "$T_1^c$ is the cavity lifetime, and $\\bar n=13$.",
+   "new": "$T_1^c$ is the cavity lifetime, and $\\bar n=13$. We have checked the cavity term by simulating photon loss on five compiled circuits, $\\Uc$ at $N=20$ and 24, $U^{-1}_{d=27}$ at $N=30$, and the multiplication piece controlled by $p$ at $N=24$ and 44, with the exact amplitude-damping channel acting during each layer of duration $t_L$. For $t_L/T_1^c\\le10^{-4}$ the infidelity of every circuit is $1-(1-\\mathcal{I}_0)e^{-Np}$ with $p=\\bar n\\,t_L/T_1^c$ to within 1\\%, where $\\mathcal{I}_0$ is the infidelity without loss and $\\bar n=13.1$--$13.3$ is the mean photon number during the circuit. Photon loss alone therefore requires $T_1^c\\ge\\bar n\\,t_L/p$, which for $t_L=1.55~\\mu$s is 0.46, 5.3, and 60~s for $E\\le0.1$, $0.01$, and $10^{-3}$ (top axis of \\cref{fig:error_budget})."
+  }
+ ]
+}
