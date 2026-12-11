@@ -46,3 +46,4 @@ entangling gates; compiles running on lenore, results to ../../compile_joint/). 
 - 2026-12-11 round 22: Henry's abstract annotations (archived review/board/annotated/main_draft_r22.pdf) -> AB-01 (cards_r22.py, hunks_r22.json, after NU-04), posted as needs. main_draft.pdf refreshed to main.pdf (12fd0c3).
 - 2026-12-11 rounds 21-22 closed: NU-04, JS-01, LB-01, AB-01 applied (paper commit 0c6b588, pushed, pulled into Overleaf; no Denis edits); deleted from the board. main_draft.pdf = main.pdf.
 - 2026-12-11 round 23: control-error sensitivity (analysis/control_sensitivity.py/.csv/.out, local) -> CS-01 (cards_r23.py, hunks_r23.json), posted as needs.
+- 2026-12-11 round 23 closed: CS-01 applied (paper commit 5ddc32c, pushed, pulled into Overleaf; no Denis edits); deleted from the board. main_draft.pdf = main.pdf.
