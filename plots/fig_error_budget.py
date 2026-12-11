@@ -9,7 +9,8 @@ Output: figures/error_budget.pdf (+ .png), one column.  Run: python3 plots/fig_e
 """
 import csv, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import numpy as np  # noqa: E402
+import numpy as np
+from scipy.optimize import brentq  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from paper_style import DATA, MARKERS, OI, COL_W, save  # noqa: E402
 
@@ -45,12 +46,15 @@ def main():
     a.legend(loc="upper left", **KW); a.text(0.97, 0.05, "(a)", transform=a.transAxes, ha="right")
     # (b)
     ps = np.logspace(-9, -1, 300); Em = E(ps).min(axis=1)
+    # largest p with min_eps E(p) <= lev, solved exactly (round 18: the grid lookup argmax(Em > lev) returned the first
+    # failing grid point, one step of 1.06 too high: 3.5e-7 instead of 3.33e-7)
+    p_max = lambda lev: brentq(lambda p: E(p).min() - lev, 1e-12, 1e-1)
     b.plot(ps, Em, color=OI[0], lw=1.1, label=r"$\min_\varepsilon E$")
     b.axvspan(min(h[1] for h in HW), max(h[1] for h in HW), color="0.88", lw=0)
     for k, (lab, p, _) in enumerate(HW):
         b.plot(p, 2.5e-5 * 2.2 ** k, ls="none", marker=MARKERS[k + 1], color=OI[k + 1], ms=3.5, mfc="none", label=lab)
     for lev in (1e-2, 1e-3):
-        pr = ps[np.argmax(Em > lev)]; b.plot([pr, pr, 1e-9], [1e-5, lev, lev], color="0.4", lw=0.6, ls=":")
+        pr = p_max(lev); b.plot([pr, pr, 1e-9], [1e-5, lev, lev], color="0.4", lw=0.6, ls=":")
     b.set_xscale("log"); b.set_yscale("log"); b.set_ylim(1e-5, 2); b.set_xlim(1e-9, 1e-1)
     b.set_xlabel(r"hardware error per SNAP-displacement layer $p$"); b.set_ylabel(r"$\min_\varepsilon$ error per Trotter step")
     b.legend(loc="upper left", **KW); b.text(0.03, 0.05, "(b)", transform=b.transAxes)
@@ -58,7 +62,7 @@ def main():
     top.set_xlabel(r"coherence time needed for a $1\,\mu$s layer, $t_L/p$ ($\mu$s)", fontsize=7)
     save(fig, "error_budget")
     for lab, p, _ in HW: print(f"  p = {p:.2e}  E_min = {E(p).min():.3f}  {lab}")
-    for lev in (1e-1, 1e-2, 1e-3): print(f"  E_min <= {lev:g} needs p <= {ps[np.argmax(Em > lev)]:.1e}")
+    for lev in (1e-1, 1e-2, 1e-3): print(f"  E_min <= {lev:g} needs p <= {p_max(lev):.2e}")
 
 
 if __name__ == "__main__":

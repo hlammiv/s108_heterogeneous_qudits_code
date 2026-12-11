@@ -1,0 +1,119 @@
+{
+ "RB-01": [
+  {
+   "file": "paper/references.bib",
+   "old": "author = \"Grassl, Markus and Roetteler, Martin and Beth, Thomas\",",
+   "new": "author = \"Grassl, Markus and R{\\\"o}tteler, Martin and Beth, Thomas\","
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "    reportNumber = \"UMD-PP-022-04, LA-UR-22-22100, RIKEN-iTHEMS-Report-22, RIKEN-iTHEMS-Report-22,\n  FERMILAB-PUB-22-249-SQMS-T, FERMILAB-PUB-22-249-SQMS-T, IQuS@UW-21-027, MITRE-21-03848-2, FERMILAB-PUB-22-249-SQMS-T\",",
+   "new": "    reportNumber = \"UMD-PP-022-04, LA-UR-22-22100, RIKEN-iTHEMS-Report-22, FERMILAB-PUB-22-249-SQMS-T, IQuS@UW-21-027, MITRE-21-03848-2\","
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "    journal = \"JHEP\",\n    volume = \"09\",\n    pages = \"034\",",
+   "new": "    journal = \"JHEP\",\n    volume = \"09\",\n    number = \"9\",\n    pages = \"034\","
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "    author = \"Pueschel, Markus and Roetteler, Martin and Beth, Thomas\",\n    title = \"{Fast quantum Fourier transforms for a class of nonAbelian groups}\",",
+   "new": "    author = \"P{\\\"u}schel, Markus and R{\\\"o}tteler, Martin and Beth, Thomas\",\n    title = \"{Fast quantum Fourier transforms for a class of non-Abelian groups}\","
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "@misc{Moore:2003icv,\n    author = \"Moore, Cristopher and Rockmore, Daniel and Russell, Alexander\",\n    title = \"{Generic Quantum Fourier Transforms}\",\n    eprint = \"quant-ph/0304064\",\n    archivePrefix = \"arXiv\",\n    month = \"4\",\n    year = \"2003\"\n}",
+   "new": "@article{Moore:2003icv,\n    author = \"Moore, Cristopher and Rockmore, Daniel and Russell, Alexander\",\n    title = \"{Generic quantum Fourier transforms}\",\n    eprint = \"quant-ph/0304064\",\n    archivePrefix = \"arXiv\",\n    doi = \"10.1145/1198513.1198525\",\n    journal = \"ACM Trans. Algorithms\",\n    volume = \"2\",\n    number = \"4\",\n    pages = \"707--723\",\n    year = \"2006\"\n}"
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "    number = \"8\",\n    pages = \"1038\",",
+   "new": "    number = \"8\",\n    pages = \"1038--1051\","
+  },
+  {
+   "file": "paper/references.bib",
+   "old": "title = \"{The Flavor group Delta(3n**2)}\",",
+   "new": "title = \"{The Flavor group $\\Delta(3n^2)$}\","
+  }
+ ],
+ "RB-02": [
+  {
+   "file": "paper/references.bib",
+   "old": "    pages = \"030336\",\n    year = \"2023\"\n}",
+   "new": "    pages = \"030336\",\n    year = \"2023\"\n}\n\n@misc{Job:2023huu,\n    author = \"Job, Joshua\",\n    title = \"{Efficient, direct compilation of SU(N) operations into SNAP {\\&} Displacement gates}\",\n    eprint = \"2307.11900\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    reportNumber = \"FERMILAB-PUB-23-456-V\",\n    month = \"7\",\n    year = \"2023\"\n}\n\n@article{Bornman:2024qdm,\n    author = \"Bornman, Nicholas and Roy, Tanay and Job, Joshua A. and Anand, Namit and Perdue, Gabriel N. and Zorzetti, Silvia and Sohaib Alam, M.\",\n    title = \"{Benchmarking the performance of a high-Q cavity qudit using random unitaries}\",\n    eprint = \"2408.13317\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    reportNumber = \"FERMILAB-PUB-24-0362-SQMS\",\n    doi = \"10.1088/2058-9565/adc47c\",\n    journal = \"Quantum Sci. Technol.\",\n    volume = \"10\",\n    number = \"2\",\n    pages = \"025062\",\n    year = \"2025\"\n}\n\n@article{Hastings:2016kwk,\n    author = \"Hastings, Matthew B.\",\n    title = \"{Turning gate synthesis errors into incoherent errors}\",\n    eprint = \"1612.01011\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.26421/QIC17.5-6-7\",\n    journal = \"Quant. Inf. Comput.\",\n    volume = \"17\",\n    number = \"5-6\",\n    pages = \"0488--0494\",\n    year = \"2017\"\n}\n\n@article{Campbell:2017rzl,\n    author = \"Campbell, Earl\",\n    title = \"{Shorter gate sequences for quantum computing by mixing unitaries}\",\n    eprint = \"1612.02689\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/PhysRevA.95.042306\",\n    journal = \"Phys. Rev. A\",\n    volume = \"95\",\n    number = \"4\",\n    pages = \"042306\",\n    year = \"2017\"\n}\n\n@article{Preskill:2018jim,\n    author = \"Preskill, John\",\n    title = \"{Quantum Computing in the NISQ era and beyond}\",\n    eprint = \"1801.00862\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.22331/q-2018-08-06-79\",\n    journal = \"Quantum\",\n    volume = \"2\",\n    pages = \"79\",\n    year = \"2018\"\n}\n\n@article{Lloyd:1996aai,\n    author = \"Lloyd, Seth\",\n    title = \"{Universal Quantum Simulators}\",\n    doi = \"10.1126/science.273.5278.1073\",\n    journal = \"Science\",\n    volume = \"273\",\n    number = \"5278\",\n    pages = \"1073\",\n    year = \"1996\"\n}\n\n@article{Schuster:2006vxu,\n    author = \"Schuster, D. I. and others\",\n    title = \"{Resolving photon number states in a superconducting circuit}\",\n    eprint = \"cond-mat/0608693\",\n    archivePrefix = \"arXiv\",\n    doi = \"10.1038/nature05461\",\n    journal = \"Nature\",\n    volume = \"445\",\n    number = \"7127\",\n    pages = \"515--518\",\n    year = \"2007\"\n}\n\n@article{Gottesman:1998se,\n    author = \"Gottesman, Daniel\",\n    title = \"{Fault tolerant quantum computation with higher dimensional systems}\",\n    eprint = \"quant-ph/9802007\",\n    archivePrefix = \"arXiv\",\n    reportNumber = \"LA-UR-98-270, LA-UR 98-270\",\n    doi = \"10.1016/S0960-0779(98)00218-5\",\n    journal = \"Chaos Solitons Fractals\",\n    volume = \"10\",\n    pages = \"1749--1758\",\n    year = \"1999\"\n}\n\n@inproceedings{Kingma:2014vow,\n    author = \"Kingma, Diederik P. and Ba, Jimmy\",\n    title = \"{Adam: A Method for Stochastic Optimization}\",\n    booktitle = \"{International Conference on Learning Representations}\",\n    eprint = \"1412.6980\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"cs.LG\",\n    month = \"12\",\n    year = \"2014\"\n}\n\n@article{Crane:2024tlj,\n    author = \"Crane, Eleanor and others\",\n    title = \"{Hybrid Oscillator-Qubit Quantum Processors: Simulating Fermions, Bosons, and Gauge Fields}\",\n    eprint = \"2409.03747\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/s5bn-z4jq\",\n    journal = \"Phys. Rev. X\",\n    volume = \"16\",\n    number = \"4\",\n    pages = \"041008\",\n    year = \"2026\"\n}\n\n@article{Liu:2024mbr,\n    author = \"Liu, Yuan and others\",\n    title = \"{Hybrid Oscillator-Qubit Quantum Processors: Instruction Set Architectures, Abstract Machine Models, and Applications}\",\n    eprint = \"2407.10381\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/4rf7-9tfx\",\n    journal = \"PRX Quantum\",\n    volume = \"7\",\n    number = \"1\",\n    pages = \"010201\",\n    year = \"2026\"\n}\n\n@article{Gustafson:2021qbt,\n    author = \"Gustafson, Erik\",\n    title = \"{Prospects for Simulating a Qudit Based Model of (1+1)d Scalar QED}\",\n    eprint = \"2104.10136\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/PhysRevD.103.114505\",\n    journal = \"Phys. Rev. D\",\n    volume = \"103\",\n    number = \"11\",\n    pages = \"114505\",\n    year = \"2021\"\n}\n\n@article{Popov:2023xft,\n    author = \"Popov, Pavel P. and Meth, Michael and Lewenstein, Maciej and Hauke, Philipp and Ringbauer, Martin and Zohar, Erez and Kasper, Valentin\",\n    title = \"{Variational quantum simulation of U(1) lattice gauge theories with qudit systems}\",\n    eprint = \"2307.15173\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/PhysRevResearch.6.013202\",\n    journal = \"Phys. Rev. Res.\",\n    volume = \"6\",\n    number = \"1\",\n    pages = \"013202\",\n    year = \"2024\"\n}\n\n@article{Wang:2016rjg,\n    author = \"Wang, Chen and others\",\n    title = {{A Schr{\\\"o}dinger cat living in two boxes}},\n    eprint = \"1601.05505\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1126/science.aaf2941\",\n    journal = \"Science\",\n    volume = \"352\",\n    number = \"6289\",\n    pages = \"aaf2941\",\n    year = \"2016\"\n}\n\n@article{Rosenblum:2017iut,\n    author = \"Rosenblum, Serge and others\",\n    title = \"{A CNOT gate between multiphoton qubits encoded in two cavities}\",\n    eprint = \"1709.05425\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1038/s41467-018-03059-5\",\n    journal = \"Nature Commun.\",\n    volume = \"9\",\n    number = \"1\",\n    pages = \"652\",\n    year = \"2018\"\n}\n\n@misc{Hoyer:1997qc,\n    author = \"Hoyer, Peter\",\n    title = \"{Efficient quantum transforms}\",\n    eprint = \"quant-ph/9702028\",\n    archivePrefix = \"arXiv\",\n    month = \"2\",\n    year = \"1997\"\n}\n\n@article{Creutz:1979zg,\n    author = \"Creutz, Michael and Jacobs, Laurence and Rebbi, Claudio\",\n    title = \"{Monte Carlo Study of Abelian Lattice Gauge Theories}\",\n    reportNumber = \"BNL-26307\",\n    doi = \"10.1103/PhysRevD.20.1915\",\n    journal = \"Phys. Rev. D\",\n    volume = \"20\",\n    pages = \"1915\",\n    year = \"1979\"\n}\n\n@article{Bhanot:1981pj,\n    author = \"Bhanot, Gyan\",\n    title = \"{SU(3) Lattice Gauge Theory in Four-dimensions With a Modified Wilson Action}\",\n    reportNumber = \"Print-81-0779 (IAS,PRINCETON), BNL-30161\",\n    doi = \"10.1016/0370-2693(82)91207-2\",\n    journal = \"Phys. Lett. B\",\n    volume = \"108\",\n    pages = \"337--340\",\n    year = \"1982\"\n}\n\n@article{Ji:2022qvr,\n    author = \"Ji, Yao and Lamm, Henry and Zhu, Shuchen\",\n    collaboration = \"NuQS\",\n    title = \"{Gluon digitization via character expansion for quantum computers}\",\n    eprint = \"2203.02330\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-lat\",\n    reportNumber = \"FERMILAB-PUB-21-496-T\",\n    doi = \"10.1103/PhysRevD.107.114503\",\n    journal = \"Phys. Rev. D\",\n    volume = \"107\",\n    number = \"11\",\n    pages = \"114503\",\n    year = \"2023\"\n}\n\n@article{Alexandru:2019ozf,\n    author = \"Alexandru, Andrei and Bedaque, Paulo F. and Lamm, Henry and Lawrence, Scott\",\n    title = \"{{\\ensuremath{\\sigma}} Models on Quantum Computers}\",\n    eprint = \"1903.06577\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-lat\",\n    doi = \"10.1103/PhysRevLett.123.090501\",\n    journal = \"Phys. Rev. Lett.\",\n    volume = \"123\",\n    number = \"9\",\n    pages = \"090501\",\n    year = \"2019\"\n}\n\n@article{Davoudi:2022xmb,\n    author = \"Davoudi, Zohreh and Shaw, Alexander F. and Stryker, Jesse R.\",\n    title = \"{General quantum algorithms for Hamiltonian simulation with applications to a non-Abelian lattice gauge theory}\",\n    eprint = \"2212.14030\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-lat\",\n    reportNumber = \"UMD-PP-022-13, IQuS{\\_}WKSHP@UW-22-001\",\n    doi = \"10.22331/q-2023-12-20-1213\",\n    journal = \"Quantum\",\n    volume = \"7\",\n    pages = \"1213\",\n    year = \"2023\"\n}\n\n@misc{Kan:2021xfc,\n    author = \"Kan, Angus and Nam, Yunseong\",\n    title = \"{Lattice Quantum Chromodynamics and Electrodynamics on a Universal Quantum Computer}\",\n    eprint = \"2107.12769\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    month = \"7\",\n    year = \"2021\"\n}\n\n@article{Heeres:2016ucv,\n    author = \"Heeres, Reinier W. and Reinhold, Philip and Ofek, Nissim and Frunzio, Luigi and Jiang, Liang and Devoret, Michel H. and Schoelkopf, Robert J.\",\n    title = \"{Implementing a universal gate set on a logical qubit encoded in an oscillator}\",\n    eprint = \"1608.02430\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1038/s41467-017-00045-1\",\n    journal = \"Nature Commun.\",\n    volume = \"8\",\n    number = \"1\",\n    pages = \"94\",\n    year = \"2017\"\n}\n\n@article{Kueng:2016whe,\n    author = \"Kueng, Richard and Long, David M. and Doherty, Andrew C. and Flammia, Steven T.\",\n    title = \"{Comparing Experiments to the Fault-Tolerance Threshold}\",\n    eprint = \"1510.05653\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/PhysRevLett.117.170502\",\n    journal = \"Phys. Rev. Lett.\",\n    volume = \"117\",\n    number = \"17\",\n    pages = \"170502\",\n    year = \"2016\"\n}\n\n@article{Nguyen:2023svc,\n    author = \"Nguyen, Long B. and Goss, Noah and Siva, Karthik and Kim, Yosep and Younis, Ed and Qing, Bingcheng and Hashim, Akel and Santiago, David I. and Siddiqi, Irfan\",\n    title = \"{Empowering a qudit-based quantum processor by traversing the dual bosonic ladder}\",\n    eprint = \"2312.17741\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1038/s41467-024-51434-2\",\n    journal = \"Nature Commun.\",\n    volume = \"15\",\n    number = \"1\",\n    pages = \"7117\",\n    year = \"2024\"\n}\n\n@article{Blais:2020wjs,\n    author = \"Blais, Alexandre and Grimsmo, Arne L. and Girvin, S. M. and Wallraff, Andreas\",\n    title = \"{Circuit quantum electrodynamics}\",\n    eprint = \"2005.12667\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"quant-ph\",\n    doi = \"10.1103/RevModPhys.93.025005\",\n    journal = \"Rev. Mod. Phys.\",\n    volume = \"93\",\n    number = \"2\",\n    pages = \"025005\",\n    year = \"2021\"\n}\n\n@inproceedings{Beals:1997stoc,\n    author = \"Beals, Robert\",\n    title = \"{Quantum computation of Fourier transforms over symmetric groups}\",\n    booktitle = \"{Proceedings of the 29th Annual ACM Symposium on Theory of Computing (STOC '97)}\",\n    publisher = \"ACM\",\n    pages = \"48--53\",\n    doi = \"10.1145/258533.258548\",\n    year = \"1997\"\n}\n\n@article{Diaconis:1990jams,\n    author = \"Diaconis, Persi and Rockmore, Daniel\",\n    title = \"{Efficient computation of the Fourier transform on finite groups}\",\n    doi = \"10.1090/S0894-0347-1990-1030655-4\",\n    journal = \"J. Amer. Math. Soc.\",\n    volume = \"3\",\n    number = \"2\",\n    pages = \"297--332\",\n    year = \"1990\"\n}\n\n@article{Liu:1989lbfgs,\n    author = \"Liu, Dong C. and Nocedal, Jorge\",\n    title = \"{On the limited memory BFGS method for large scale optimization}\",\n    doi = \"10.1007/BF01589116\",\n    journal = \"Math. Program.\",\n    volume = \"45\",\n    pages = \"503--528\",\n    year = \"1989\"\n}\n\n@article{Levenberg:1944qam,\n    author = \"Levenberg, Kenneth\",\n    title = \"{A method for the solution of certain non-linear problems in least squares}\",\n    doi = \"10.1090/qam/10666\",\n    journal = \"Q. Appl. Math.\",\n    volume = \"2\",\n    number = \"2\",\n    pages = \"164--168\",\n    year = \"1944\"\n}\n\n@article{Marquardt:1963siam,\n    author = \"Marquardt, Donald W.\",\n    title = \"{An algorithm for least-squares estimation of nonlinear parameters}\",\n    doi = \"10.1137/0111030\",\n    journal = \"J. Soc. Ind. Appl. Math.\",\n    volume = \"11\",\n    number = \"2\",\n    pages = \"431--441\",\n    year = \"1963\"\n}\n\n@article{Pedersen:2007fid,\n    author = \"Pedersen, Line Hjortsh{\\o}j and M{\\o}ller, Niels Martin and M{\\o}lmer, Klaus\",\n    title = \"{Fidelity of quantum operations}\",\n    doi = \"10.1016/j.physleta.2007.02.069\",\n    journal = \"Phys. Lett. A\",\n    volume = \"367\",\n    number = \"1-2\",\n    pages = \"47--51\",\n    year = \"2007\"\n}\n\n@article{Wang:2008fock,\n    author = \"Wang, H. and Hofheinz, M. and Ansmann, M. and others\",\n    title = \"{Measurement of the decay of Fock states in a superconducting quantum circuit}\",\n    eprint = \"0808.3279\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"cond-mat.supr-con\",\n    doi = \"10.1103/PhysRevLett.101.240401\",\n    journal = \"Phys. Rev. Lett.\",\n    volume = \"101\",\n    number = \"24\",\n    pages = \"240401\",\n    year = \"2008\"\n}"
+  }
+ ],
+ "RB-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "We will mostly use the generalization of Pauli X and Z gates.",
+   "new": "We will mostly use the generalization of Pauli X and Z gates~\\cite{Gottesman:1998se,Wang:2020ife}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The other useful gates are SNAP and Displacement gates which are given by",
+   "new": "The other useful gates are SNAP and Displacement gates~\\cite{Krastanov:2015rkt,Heeres:2015cnj}, which are given by"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "This requires an ancilla transmon dispersively coupled to both cavities, with",
+   "new": "This requires an ancilla transmon dispersively coupled to both cavities~\\cite{Wang:2016rjg,Rosenblum:2017iut,Xu:2020erx}, with"
+  }
+ ],
+ "RB-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "we alternate displacements with SNAP gates whose phases act",
+   "new": "we alternate displacements with SNAP gates~\\cite{Krastanov:2015rkt,Fosel:2020oyj,Job:2023huu,Bornman:2024qdm,Kurkcuoglu:2024cfv} whose phases act"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and $P$ projects on the logical levels. Population",
+   "new": "and $P$ projects on the logical levels (cf.\\ Ref.~\\cite{Pedersen:2007fid}). Population"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "with the Adam and L-BFGS optimizers,",
+   "new": "with the Adam~\\cite{Kingma:2014vow} and L-BFGS~\\cite{Liu:1989lbfgs} optimizers,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "with a Levenberg--Marquardt optimizer.",
+   "new": "with a Levenberg--Marquardt optimizer~\\cite{Levenberg:1944qam,Marquardt:1963siam}."
+  }
+ ],
+ "RB-05": [
+  {
+   "file": "paper/main.tex",
+   "old": "Using the strong generating set we can write",
+   "new": "Using the strong generating set of Ref.~\\cite{Gustafson:2024kym} we can write"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "in order to understand the group's algebra\n",
+   "new": "in order to understand the group's algebra~\\cite{Gustafson:2024kym}\n"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Kogut-Susskind Hamiltonian for the pure gauge theory",
+   "new": "Kogut-Susskind Hamiltonian~\\cite{Kogut:1974ag} for the pure gauge theory"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$H_E=\\sum_{\\gamma\\in\\Gamma}(1-L_\\gamma)$, with",
+   "new": "$H_E=\\sum_{\\gamma\\in\\Gamma}(1-L_\\gamma)$~\\cite{Mariani:2023eix,Gustafson:2024kym}, with"
+  }
+ ],
+ "RB-06": [
+  {
+   "file": "paper/main.tex",
+   "old": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $.",
+   "new": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "we first have to realize it for the $ \\Delta(27) $ group.",
+   "new": "we first have to realize it for the $ \\Delta(27) $ group, building the FFT along a chain of subgroups as in Refs.~\\cite{Diaconis:1990jams,Moore:2003icv}."
+  }
+ ]
+}

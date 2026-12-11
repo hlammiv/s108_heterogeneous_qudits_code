@@ -1,0 +1,62 @@
+[
+ {
+  "id": "RB-01",
+  "kind": "edit",
+  "chapter": "Bibliography",
+  "flags": [
+   "cite"
+  ],
+  "note": "references.bib metadata fixes: Moore 2006 journal, Püschel/Rötteler umlauts, non-Abelian, Fairbairn pages, Buser number, Bauer report numbers, Luhn Δ(3n²) title",
+  "why": "Finding:\n- R4b (A): Moore:2003icv is stored as @misc arXiv-only; published as ACM Trans. Algorithms 2, 707-723 (2006), doi:10.1145/1198513.1198525 (Crossref checked)\n- R4b (A): Pueschel:1998zzo has ASCII \"Pueschel\"/\"Roetteler\" and \"nonAbelian\"; Grassl:2002lsw has \"Roetteler\"\n- R4b (A): Fairbairn:1964sga pages \"1038\" (Crossref: 1038-1051); Buser:2020cvn triggers \"missing number\"; Bauer:2022hpo repeats FERMILAB-PUB-22-249-SQMS-T three times and RIKEN twice\n- R4c 23: Luhn:2007uq prints \"The Flavor group Delta(3n**2)\"\nWhat changes:\n- Moore:2003icv becomes @article with journal, volume 2, number 4, pages 707--723, year 2006, DOI; same key, arXiv kept\n- P{\\\"u}schel, R{\\\"o}tteler (also in Grassl:2002lsw); title \"non-Abelian\"\n- Fairbairn pages 1038--1051; Buser number = 9; Bauer report numbers deduplicated\n- Luhn title \"The Flavor group $\\Delta(3n^2)$\"\n- Build checked: no bibtex errors, renders as Δ(3n²) and \"Püschel, Rötteler\" "
+ },
+ {
+  "id": "RB-02",
+  "kind": "edit",
+  "chapter": "Bibliography",
+  "flags": [
+   "cite"
+  ],
+  "note": "Add 33 verified entries for R4b (C) must-cite and nice-to-have references (keys shared with the intro and resources drafters)",
+  "why": "Finding:\n- R4b (C) lists 10 must-cite groups and 9 nice-to-have groups that are not in references.bib\n- Re-verified today: 26 INSPIRE texkeys (BibTeX fetched straight from INSPIRE, identical to R4b's); 7 non-INSPIRE works checked on Crossref (Beals, Diaconis-Rockmore, Liu-Nocedal, Levenberg, Marquardt, Pedersen) and arXiv/Crossref (Wang 2008)\n- No duplicates: Bhanot:1981pj (PLB 108, 337, modified action) is a different paper from the existing Bhanot:1981xp (Bhanot-Rebbi PRD 24)\nWhat changes:\n- Appends the entries after Milul:2023nbc, the last entry of the file\n- Job:2023huu, Hoyer:1997qc, Kan:2021xfc are arXiv-only and stored as @misc as in the rest of the .bib (as @article, apsrev4-2 throws \"missing journal\" errors)\n- Creutz:1979zg: dropped the spurious INSPIRE \"editor\" field\n- Wang:2008fock keeps R4b's hand-written key so other drafters' cites match; INSPIRE key is Wang:2008zsn if preferred\n- Kingma:2014vow kept as INSPIRE gives it (ICLR, year 2014); venue is ICLR 2015 if someone wants to change it\n- Intro-level keys added for the intro drafter: Preskill:2018jim, Lloyd:1996aai, Crane:2024tlj, Liu:2024mbr, Gustafson:2021qbt, Popov:2023xft, Job:2023huu, Bornman:2024qdm, Nguyen:2023svc, Creutz:1979zg, Bhanot:1981pj, Ji:2022qvr, Alexandru:2019ozf, Beals:1997stoc, Diaconis:1990jams, Hoyer:1997qc\n- Resources-level keys: Schuster:2006vxu, Hastings:2016kwk, Campbell:2017rzl, Kueng:2016whe, Wang:2008fock, Heeres:2016ucv, Kan:2021xfc, Davoudi:2022xmb, Blais:2020wjs, Wang:2016rjg, Rosenblum:2017iut\n- Uncited entries do not print, so unused ones are harmless"
+ },
+ {
+  "id": "RB-03",
+  "kind": "edit",
+  "chapter": "Sec. II Qudits and the primitive gate set",
+  "flags": [
+   "cite"
+  ],
+  "note": "Cite sources for the generalized Paulis, the SNAP/displacement and ECD definitions, and the shared-transmon two-cavity coupling",
+  "why": "Finding:\n- R4b (D): generalized X_d, Z_d, H_d defined with no source; R4b (B l.220): Grassl is an odd source for qudit Paulis\n- R4b (D): SNAP and displacement definitions cite only Kurkcuoglu (for D|0>=|alpha>); ECD gate and the unselective rotation are uncited\n- R4b (D): \"ancilla transmon dispersively coupled to both cavities\" has no citation\nWhat changes:\n- \"...Pauli X and Z gates~\\cite{Gottesman:1998se,Wang:2020ife}.\" (Grassl left where it is)\n- \"SNAP and Displacement gates~\\cite{Krastanov:2015rkt,Heeres:2015cnj}, which are given by\"\n- \"...dispersively coupled to both cavities~\\cite{Wang:2016rjg,Rosenblum:2017iut,Xu:2020erx}, with cross-Kerr shifts ...\"\n- \"Let's introduce also the ECD gate~\\cite{Eickbusch:2021uod}\" (if a wording card rewrites \"Let's\", carry the cite over)\n- ECD citation dropped: SH-04 deletes the unused ECD definition."
+ },
+ {
+  "id": "RB-04",
+  "kind": "edit",
+  "chapter": "Sec. II Qudits and the primitive gate set",
+  "flags": [
+   "cite"
+  ],
+  "note": "Cite prior SNAP-displacement compilation (incl. Job d<=256, Bornman d=25), the leakage fidelity, Adam, L-BFGS and Levenberg-Marquardt",
+  "why": "Finding:\n- R4b (C3): large-d SNAP-D compilation exists (Job, analytic, up to d=256; Bornman, d up to 25) but the body never cites it; the intro novelty claim is the intro drafter's job\n- R4b (D): leakage-aware F=|Tr(U^dag P U_c P)|^2/d^2 has no source; Adam, L-BFGS and Levenberg-Marquardt are named with no citation\nWhat changes:\n- \"we alternate displacements with SNAP gates~\\cite{Krastanov:2015rkt,Fosel:2020oyj,Job:2023huu,Bornman:2024qdm,Kurkcuoglu:2024cfv} whose phases act ...\"\n- \"and $P$ projects on the logical levels (cf.\\ Ref.~\\cite{Pedersen:2007fid}).\" \"cf.\" because Pedersen's average fidelity adds a Tr(MM^dag) term; ours is the gate-overlap form\n- \"the Adam~\\cite{Kingma:2014vow} and L-BFGS~\\cite{Liu:1989lbfgs} optimizers\"\n- \"a Levenberg--Marquardt optimizer~\\cite{Levenberg:1944qam,Marquardt:1963siam}.\" "
+ },
+ {
+  "id": "RB-05",
+  "kind": "edit",
+  "chapter": "Sec. III Encoding on qudits",
+  "flags": [
+   "cite"
+  ],
+  "note": "Cite the strong generating set, reordering relations, irrep count, KS Hamiltonian and finite-group electric term; l.759 eigenvalue correction left unchanged",
+  "why": "Finding:\n- R4b (D): the strong generating set and the reordering relations EC=wCE, VC=EV, VE=C^2V come from Gustafson:2024kym, cited only later\n- R4b (D): \"The irreducible representations ... are 14\" uncited; the KS Hamiltonian and H_E=sum(1-L_gamma) over Gamma uncited\n- Not changed (Sec. VIII, l.759 of base): R4b found that Gustafson:2024kym (arXiv:2405.05973, latest version, Table VII) really does print lambda_{1,2}=2(9 +- sqrt3), so the correction targets a real statement. R4c checked Gamma independently: 18 elements, 9 with s=1 and 9 with s=3, which supports the corrected 24/12. Per the adversarial-check rule, confirm 24/12 with our own diagonalization before submission; the authors of 2405.05973 may want an erratum\nWhat changes:\n- \"Using the strong generating set of Ref.~\\cite{Gustafson:2024kym} we can write\"\n- \"...the group's algebra~\\cite{Gustafson:2024kym}\"\n- \"...are 14~\\cite{Grimus:2010ak,Gustafson:2024kym}.\" (R4c 24 rewords this sentence; keep the cite)\n- \"Kogut-Susskind Hamiltonian~\\cite{Kogut:1974ag}\"; \"$H_E=\\sum_{\\gamma\\in\\Gamma}(1-L_\\gamma)$~\\cite{Mariani:2023eix,Gustafson:2024kym}\" \n- The 14-irreps citation is carried by SH-05, which rewrites that sentence."
+ },
+ {
+  "id": "RB-06",
+  "kind": "edit",
+  "chapter": "Secs. IV and VII Generalized gates / Fourier transform",
+  "flags": [
+   "cite"
+  ],
+  "note": "Cite the non-Abelian QFT literature at the U_F definition and the subgroup-chain FFT (Diaconis-Rockmore, Moore et al.) in the FFT section",
+  "why": "Finding:\n- R4b (C5): Beals (first non-Abelian QFT) and Diaconis-Rockmore (classical subgroup-chain FFT, which the Z3 < Delta(27) < Delta(54) < Sigma tower follows) are missing; Hoyer is a nice-to-have\n- In the body, the group Fourier transform is defined with no citation\nWhat changes:\n- \"Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv}.\"\n- \"...realize it for the $ \\Delta(27) $ group, building the FFT along a chain of subgroups as in Refs.~\\cite{Diaconis:1990jams,Moore:2003icv}.\" "
+ }
+]

@@ -2,6 +2,11 @@
  "NU-03": [
   {
    "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{F} $ & 73 & 90 & 104 \\\\",
+   "new": "$ \\mathfrak{U}_{F} $ & 73 & 90 & 103 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
    "old": "one Trotter step costs 1941, 2226 and 2463 layers",
    "new": "one Trotter step costs 1941, 2220 and 2461 layers"
   },

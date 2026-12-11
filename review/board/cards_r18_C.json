@@ -1,0 +1,152 @@
+[
+ {
+  "id": "SH-01",
+  "kind": "edit",
+  "chapter": "Abstract",
+  "flags": [
+   "text"
+  ],
+  "note": "Rewrite the abstract so it states the results: five primitives, d=27⊗d=4 register, compiled costs, hardware, uncompiled two-cavity joint SNAP.",
+  "why": "Finding:\n- R4c 1: two sentences, no numbers; omits the phase gate, the compilation, the Trotter-step cost and the hardware estimate\n- R4c 2: the U× pieces controlled by a second d=27 register rest on a joint SNAP on two d=27 cavities that we did not compile; the abstract does not say so\n- grammar: \"the digital quantum simulations of 108-element … discrete gauge group\"\nWhat changes:\n- one paragraph, 7 sentences, about 170 words\n- numbers: 1941/2220/2461 layers at 0.1, 0.01, 10⁻³; fidelities on 120 Fock levels; error per layer ≈4×10⁻⁶ for 1% per step (text has 3.8×10⁻⁶)\n- \"milliseconds\" per step at the fastest measured SNAP (Table III: 1.1–1.4 ms)\n- one sentence discloses the uncompiled d=27⊗d=27 joint SNAP",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-02",
+  "kind": "edit",
+  "chapter": "Sec. I Introduction",
+  "flags": [
+   "text",
+   "cite"
+  ],
+  "note": "Intro motivation: fix logic and English, restore the qudit-LGT sentence with its citations, fix the SRF/SNAP contradiction.",
+  "why": "Finding:\n- R4c 13: reversed logic (\"Monte Carlo simulations are needed because of the large number of degrees of freedom\"), informal English (\"nowadays research\", \"we don't have\")\n- the qudit motivation and its six citations survive only in the commented itemize (R4b A/C1)\n- R4b B l.174: \"SRF cavities … controlled by SNAP\" contradicts \"no SNAP gate has yet been run on an SRF cavity\" (Sec. XI); Eickbusch is ECD, not SNAP\n- no citation for NISQ (C6) or Trotterization (C7); no oscillator-qubit gauge-field proposals (C2)\nWhat changes:\n- first paragraph rewritten: problem, Hamiltonian simulation, NISQ limits [Preskill]\n- \"approximated in various ways, for example by Trotterization [Lloyd, Nielsen]\"; discrete-subgroup sentence and five-primitive sentence in plain English\n- new paragraph after the 7/8-qubit counts: qudit motivation; trapped-ion processor [Ringbauer] and 2D LGT run [Meth]; proposals [Gustafson:2021qbt, Gonzalez-Cuadra, Zache, Popov, Calajò, Illa]\n- cavities: 3D cavities [Chakram, Roy, Kim]; SRF lifetimes up to seconds [Romanenko]; SNAP–D control in 3D cavities, ECD [Eickbusch]; hybrid oscillator-qubit gauge fields [Crane, Liu]\n- new .bib entries: Preskill:2018jim, Lloyd:1996aai, Popov:2023xft, Gustafson:2021qbt, Crane:2024tlj, Liu:2024mbr",
+  "cite_keys": [
+   "Preskill:2018jim",
+   "Lloyd:1996aai",
+   "Ringbauer:2021lhi",
+   "Meth:2023wzd",
+   "Gustafson:2021qbt",
+   "Gonzalez-Cuadra:2022hxt",
+   "Zache:2023cfj",
+   "Popov:2023xft",
+   "Calajo:2024qrc",
+   "Illa:2024kmf",
+   "Crane:2024tlj",
+   "Liu:2024mbr"
+  ]
+ },
+ {
+  "id": "SH-03",
+  "kind": "edit",
+  "chapter": "Sec. I Introduction",
+  "flags": [
+   "text",
+   "cite"
+  ],
+  "note": "Intro 'this work': state what is new vs Gustafson:2024kym and Murairi:2024xpc, qualify the d=27 compilation claim, disclose the uncompiled two-cavity joint SNAP.",
+  "why": "Finding:\n- R4c 6: prior Σ(36×3) work is listed but the new elements are never stated\n- R4b B l.176: \"extending … from d<10 to d=27\" ignores Job (analytic, to d=256) and Bornman (numerical, to d=25); Fösel is d=10\n- R4c 2: the uncompiled d=27⊗d=27 joint SNAP is disclosed only in Sec. XI\n- R4b C5: group-FFT references missing (Beals, Diaconis–Rockmore)\nWhat changes:\n- \"In this work we encode …\" now opens its own paragraph; the trace and phase gates are listed\n- new paragraph: Refs. [Gustafson:2024kym, Murairi:2024xpc] did qubits and mixed qutrit–qubit registers; new here: d=27/d=4 encoding, b-controlled conjugation compiled with joint SNAPs, trace/phase as one joint SNAP without ancilla, compiled costs and hardware estimates\n- \"Analytic SNAP–D constructions exist up to d=256 [Job], numerical benchmarks up to d=25 [Bornman]. We extend … from d≤10 to d=27, with the leakage counted in a 120-level mode.\"\n- last sentence: U× pieces controlled by a second d=27 register need a joint SNAP on two d=27 cavities, assumed but not compiled (Sec. XI)\n- no new cost-comparison numbers\n- new .bib entries: Beals:1997stoc, Diaconis:1990jams, Job:2023huu, Bornman:2024qdm",
+  "cite_keys": [
+   "Beals:1997stoc",
+   "Diaconis:1990jams",
+   "Job:2023huu",
+   "Bornman:2024qdm",
+   "Gustafson:2024kym",
+   "Murairi:2024xpc"
+  ]
+ },
+ {
+  "id": "SH-04",
+  "kind": "edit",
+  "chapter": "Sec. II Qudits",
+  "flags": [
+   "text"
+  ],
+  "note": "Sec. II cleanup: drop 'Let's', add 'mod d', ω→ω_d, delete the unused ECD and qubit-rotation definitions, move the ansatz before the method paragraph.",
+  "why": "Finding:\n- R4c 14: ECD (Eq. 8) and R(θ,φ) (Eq. 9) are defined but never used; ECD appears only by name in the Outlook, with its citation\n- Eq. (1) lacks mod d; ω=e^{2πi/d} clashes with the group element ω=e^{2πi/3}\n- \"Let's\" three times\n- the method paragraph refers to the ansatz equation, which comes after it\nWhat changes:\n- \"A qudit is the generalization of a qubit to d levels [Wang, Grassl]\"; one plain sentence replaces \"Let's introduce the proper gate set …\"\n- X_d|j⟩=|j+1 mod d⟩; Z_d and H_d use ω_d=e^{2πi/d}\n- the ansatz Eq. and the layer-count sentence move to just after Fig. 1, before \"In order to compile …\"\n- ECD and R(θ,φ) definitions deleted (equations renumber)\n- not done: splitting Sec. II into two sections (a single subsection reads oddly in revtex)",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-05",
+  "kind": "edit",
+  "chapter": "Secs. III–IV Encoding, generalized gates",
+  "flags": [
+   "text",
+   "cite"
+  ],
+  "note": "Secs. III–IV: drop the unused generalized reordering relations, irrep labels a,b → k,c with the map to λ_k, fix garbled sentences, define β_B, β_E.",
+  "why": "Finding:\n- R4c 15: Eqs. (13)–(18) (cubic-polynomial exponents) are never used\n- R4a 13 / R4c 15: irrep labels a, b clash with the registers |a⟩, |b⟩; Sec. IX uses λ_k, 3⊗λ_k\n- garbled: \"The irreducible representations … are 14. Starting with …\", \"faithful irrep of the fundamental irrep\", \"can be found in the following paper\", \"theory and hardware-agnostic way design\"\n- β_B, β_E undefined; Sec. IV lists four primitives, omits the phase gate\nWhat changes:\n- generalized relations deleted (equations renumber)\n- irreps: ρ^{(1)}_k, ρ^{(3)}_{k,c}, ρ^{(4)}_c (c=1: conjugate); checked numerically: ρ^{(1)}_k=λ_k, ρ^{(3)}_{k,0}=3⊗λ_k, ρ^{(3)}_{k,1}=3̄⊗λ_k; the map is stated where λ_k is defined (Sec. IX)\n- \"Σ(36×3) has 14 irreps [Grimus, Gustafson:2024kym]: …\" (cite inserted here, R4b D l.304)\n- \"ρ^{(3)}_{0,0} is the defining representation of SU(3) restricted to Σ(36×3)\"; \"The character table is given in Ref. [Grimus]\"\n- \"where β_B and β_E are the magnetic and electric couplings\"\n- Sec. IV opening rewritten (keeps [Lamm:2019bik]); primitive list includes U_phase; trace-sentence English",
+  "cite_keys": [
+   "Grimus:2010ak",
+   "Gustafson:2024kym",
+   "Lamm:2019bik"
+  ]
+ },
+ {
+  "id": "SH-06",
+  "kind": "edit",
+  "chapter": "Sec. V Inverse gate",
+  "flags": [
+   "text"
+  ],
+  "note": "Sec. V notation: coset representative, s'=-s mod 4, transposition convention, drop the unused F_27 state, rename 'Other gates', same labels for the U_conj⁻¹ map.",
+  "why": "Finding:\n- R4c 16 / R4a 13: \"t ∈ G/N\" (t is a coset representative); \"rules for qudit b are not controlled by qudit a …\" garbled\n- cycle lists written as overlapping transpositions without a convention\n- |α⟩=|α₀+α₁θ+α₂θ²⟩ with α∈F_27 is never used; the arithmetic is digit-wise\n- U_conj⁻¹ map uses relabeled variables (ω^pC^rE^q → …)\n- swap encoding (60 CX) is not compiled; \"Other gates\" is uninformative\nWhat changes:\n- \"s'=−s mod 4 depends only on s, while (p',q',r') depend on (p,q,r) and s\"; |b⟩₄, |a⟩₂₇ instead of bold a, b\n- \"We do not compile this direct construction.\"\n- \"t a representative of the coset Ng in G/N\"\n- \"Written as transpositions applied from right to left, the cycle decomposition is\" (checked: gives (1 6 2 3)(4 25 8 23)…)\n- F_27 state replaced by the digit convention a=9β₀+3β₁+β₂\n- subsection renamed \"Circuits for U_conj, U_conj⁻¹, and U⁻¹_{d=27}\"\n- U_conj⁻¹ steps in the labels of Eq. (V⁻¹hV): (p,q,r)→(p,2q,r)→(p,r,2q)→(p+2qr,r,2q); same circuit\n- not done: M_{(n0,n1,n2)} rename (labels appear in the circuit figures)",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-07",
+  "kind": "edit",
+  "chapter": "Sec. VIII Fourier transform",
+  "flags": [
+   "text"
+  ],
+  "note": "Sec. VIII: replace the unreadable composite one-line formulas by figure references, define the control notation at first use, fix the CZ wording and the finite-field remark.",
+  "why": "Finding:\n- R4c 17 / R4a 13: composite formulas with \"…\" are hard to parse and omit the FFT_Δ27 and DFT stages\n- control notation C^{a_0^0,b_1} used before it is defined\n- \"Z gate controlled by b₀\" vs the equation C^{b1}Z b₀\n- \"view the qudit in a finite field formalism, |a⟩∈F\" (digits are Z₃)\n- R4c 24: \"We already know how to realize …\"\nWhat changes:\n- \"The QFT for Σ(36×3) on a register of qutrits and qubits was given in Ref. [Murairi]\"\n- \"we write its levels in terms of the three digits\"\n- control notation defined after the first twiddle equation, removed from the Φ_Δ54 sentence\n- \"The final gate is a Z gate on b₀ controlled by b₁\"\n- composite formulas → \"The whole circuit/transformation is shown in Fig. 12/13\"\n- one sentence: Φ_Δ27, Φ_Δ54, Λ(S) and the final CZ are SNAP gates (one cavity or joint), exact; this keeps the only content of Sec. X (deleted in SH-09)\n- not done: renaming Z₂, S, U (they appear in the circuit figures)",
+  "cite_keys": [
+   "Murairi:2024xpc"
+  ]
+ },
+ {
+  "id": "SH-08",
+  "kind": "edit",
+  "chapter": "Sec. IX Phase gate",
+  "flags": [
+   "text"
+  ],
+  "note": "Phase gate: state U_F† U_phase(θ) U_F = e^{iθH_E}, so the kinetic step needs θ = −β_E δt.",
+  "why": "Finding:\n- R4a 13: the sign of θ is not stated; R4a check_phase.py finds U_F† U_phase(θ) U_F = e^{+iθH_E}\nWhat changes:\n- the check sentence now gives the identity and adds \"The kinetic term e^{−iβ_E H_E δt} of a Trotter step δt therefore requires θ=−β_E δt.\"\n- δt avoids a clash with the coset representative t",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-09",
+  "kind": "edit",
+  "chapter": "Secs. IX–X Repeated passages",
+  "flags": [
+   "text"
+  ],
+  "note": "Repeated joint-SNAP passage: cut the ancilla-transmon repeat in Sec. IX and delete Sec. X 'Gate-matrices'. (Denis's section; check with him)",
+  "why": "Finding:\n- R4c 18: the joint-SNAP/ancilla-transmon statement appears at Sec. II (full), Sec. VII, Sec. IX, Sec. X–XI; Sec. X repeats Sec. VIII in prose\nWhat changes:\n- keep the full statement in Sec. II (Eq. joint_snap) and the short back-references in Secs. VII and IX\n- delete \"In a cavity architecture this conditioning could be performed with an ancilla transmon …\" in Sec. IX\n- delete Sec. X (no \\cref to sec:matrices); its one useful fact moves to Sec. VIII (SH-07)\n- not here: the repeats in Sec. VI and Secs. X–XI (resources/hardware) belong to the other drafters",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-10",
+  "kind": "edit",
+  "chapter": "Source",
+  "flags": [
+   "text"
+  ],
+  "note": "Source cleanup: Italian comment, commented-out duplicate intro, \\iffalse Platform section (draft macros kept).",
+  "why": "Finding:\n- R4c 22: arXiv publishes the source; dead content: l.5 Italian comment, l.177–192 commented itemize, l.193–217 \\iffalse Platform section, \\fix, \\Denis, \\hank, \\aacom, \\bt, \\rt, \\gt, \\cc (none used)\nWhat changes:\n- delete exactly those lines and macro definitions; no change to the PDF\n- kept: \\todo, \\hl, \\outline (editing-note block), other unused math macros (harmless)\n- not hunks: old_trace_gate.tex, mainNotes.bib, matrices.tex in the folder; the commented equations in Sec. VI (other drafter)\n- Draft macros (\\Denis, \\hank, \\fix, \\aacom, \\bt, \\rt, \\gt, \\cc) are kept: Denis may be using them in Overleaf.",
+  "cite_keys": []
+ },
+ {
+  "id": "SH-11",
+  "kind": "edit",
+  "chapter": "Sec. II method, Data availability",
+  "flags": [
+   "text"
+  ],
+  "note": "Reproducibility: neutral placeholder for the repository URL, and the optimizer settings taken from the code.",
+  "why": "Finding:\n- R4c 7: a red TODO prints in the data statement; penalty weight, learning rate, iteration caps and LM damping are not given\n- values in the code: run_one.py/dualcomp.py (Adam 1500 steps, lr 0.02 cosine to 1e-4, L-BFGS ≤3000, wall penalty on top 4 levels, weight 1); polish/grow48/s48 (weight 0.01); lm_polish.py (μ₀=1e-6, /3 accept, ×4 reject)\nWhat changes:\n- \"\\todo{repository URL}\" → \"[repository URL to be added]\"\n- \"a penalty on the population of the four highest levels, with weight 1 in the first optimization of a circuit and 10⁻² in later refinements\"\n- \"Each start runs 1500 Adam steps with a learning rate of 0.02 and cosine decay, followed by up to 3000 L-BFGS iterations.\"\n- LM damping sentence\n- not done: max |α_k| and max ⟨n⟩ are not in the code (needs a scan of the stored circuits); preprint XXXX stays until Fermilab assigns it",
+  "cite_keys": []
+ }
+]

@@ -1,0 +1,131 @@
+[
+ {
+  "id": "CR-01",
+  "kind": "edit",
+  "chapter": "Compilation, Sec. VI, Hardware, Outlook",
+  "flags": [
+   "number",
+   "text"
+  ],
+  "note": "U_conj reaches 1-F<=1e-3 at N=20, not 26: four copies cost 80, not 104; joint circuit is 2 layers deeper",
+  "why": "Finding:\n- inverse_generalized.csv, conj_a: N=18 gives 3.1e-3, N=20 gives 6.6e-4 (R4a 1)\n- cuconj needs N=22 (2.9e-4), so it is 2 layers deeper than one U_conj, not shallower\nWhat changes:\n- N=26 -> N=20 in the compilation paragraph\n- 4x26=104 -> 4x20=80 in Sec. VI and the Outlook\n- Hardware: 'not deeper ... (22 versus 26)' -> 'only two layers deeper ... (22 versus 20)'",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-02",
+  "kind": "edit",
+  "chapter": "Compilation, Resources figure captions",
+  "flags": [
+   "number"
+  ],
+  "note": "Small quoted values match the CSVs: LM result 3e-9, cuconj tail >~7e-8, FFT_Z3 tail up to 2e-7",
+  "why": "Finding:\n- ctrl_p at N=76 after LM: 1-F=3.2e-9 (text 1e-8)\n- cuconj beyond N=32: lowest 7.5e-8 at N=38 (caption >~1e-7)\n- fft_z3 beyond N=48: 1.9e-8 to 1.7e-7 (caption 1e-8 to 1e-7)\nWhat changes:\n- 10^{-8} -> 3x10^{-9}\n- >~10^{-7} -> >~7x10^{-8} in Fig. infid_inverse\n- 10^{-7} -> 2x10^{-7} in Fig. infid_fft_delta27",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-03",
+  "kind": "edit",
+  "chapter": "Sec. VI, Resources",
+  "flags": [
+   "text"
+  ],
+  "note": "Multiplication text agrees with captions (joint C U_conj as is); say the SUM/PT d=27 circuit is not the compiled one",
+  "why": "Finding:\n- Resources text says U_x uses U_conj^{-1}; the captions say it uses the joint circuit as is (R4a 5)\n- Fig. mult_d27 (SUM, PT, SUM, SUM) is valid but the compiled pieces are value-controlled M_r, M_q, M_p (R4a 6, R4c 3)\nWhat changes:\n- Resources: U_x uses the joint circuit, which U_-1 uses inverted\n- Sec. VI: two sentences give the compiled decomposition (E, C, omega from the left, controlled by r, q, p)\n- Fig. infid_multiplication caption: the U_conj^{-1} series is for comparison and unused",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-04",
+  "kind": "edit",
+  "chapter": "Resources, Table I",
+  "flags": [
+   "text",
+   "number"
+  ],
+  "note": "State what Table I counts (copies, exact SNAP layers), flag the U_x joint-SNAP assumption, fix 'twelve' -> 36",
+  "why": "Finding:\n- Table I cannot be rebuilt from the text: U_x has 2 copies of each digit-controlled piece and 2 exact SNAPs, U_F 6 exact SNAPs (derive_costs.out sec. 9, R4a 4)\n- Per plaquette, 6 U_x hold 36 digit-controlled copies, not twelve\n- The U_x counts rest on uncompiled joint d=27 x d=27 circuits, said only in Sec. XII (R4c 2)\nWhat changes:\n- Three sentences after 'This gives the results in Table I' list the pieces and exact layers\n- Caption: one sentence on the U_x assumption with a pointer to the hardware section\n- 'twelve multiplication pieces' -> '36 digit-controlled multiplication pieces of its six U_x'",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-05",
+  "kind": "edit",
+  "chapter": "Resources, Outlook",
+  "flags": [
+   "text",
+   "number"
+  ],
+  "note": "Trotter step shares eps over all pieces, so it exceeds the Table I sum (1507/1883/2161); log growth holds for 1e-3..0.1",
+  "why": "Finding:\n- 6 U_-1 + 6 U_x + U_Tr + 4(2 U_F + U_phase) from Table I gives 1507/1883/2161, below 1941/2220/2461 (R4c 4)\n- Cost rises steeply near the floor, eps<1.1e-4 (R4a 11)\nWhat changes:\n- One sentence after the step numbers: the budget is shared, each piece is tighter, and the step exceeds the row sum\n- Outlook: 'grows only logarithmically' restricted to 1e-3<=eps<=0.1",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-06",
+  "kind": "edit",
+  "chapter": "Hardware, Outlook",
+  "flags": [
+   "text",
+   "number",
+   "cite"
+  ],
+  "note": "Hardware facts per R4b: 44-50 ns displacements, 2pi/chi 10-25 us, Fock level 17, Raman SNAP, You at 140 kHz, ECD, Champion; add cites",
+  "why": "Finding:\n- 72 ns is You (simulated); measured is 44 ns (Eickbusch) and 50 ns (Kudra)\n- chi/2pi=40-100 kHz gives 10-25 us, not 10-14 (R4a 2)\n- Kudra phases reach Fock level 17 (18 levels); Reinhold's SNAP is Raman-driven, path-independent\n- You simulate chi/2pi=140 kHz; ECD time ~|beta|/(chi alpha0), so it does depend on chi; Champion is a transmon qudit\nWhat changes:\n- Each clause reworded as in R4b (B); 'to our knowledge' on the SRF SNAP claim\n- New cites: Schuster (number splitting), Wang 2008 (n/T1 decay), Heeres 2016 (optimal control on a cavity)",
+  "cite_keys": [
+   "Schuster:2006vxu",
+   "Wang:2008fock",
+   "Heeres:2016ucv"
+  ]
+ },
+ {
+  "id": "CR-07",
+  "kind": "edit",
+  "chapter": "Hardware",
+  "flags": [
+   "number",
+   "text"
+  ],
+  "note": "Thresholds 4.4e-5/3.8e-6/3.3e-7; p values are inferred/estimated, with the estimate formula stated",
+  "why": "Finding:\n- Exact solve gives p<=4.4e-5, 3.8e-6, 3.3e-7 (text 4.5e-5, 3.8e-6, 3.5e-7) (R4a 3)\n- The 'measured' p values are ours: Kudra from the state-fidelity drop, the rest from p_est in plots/fig_error_budget.py (R4b B)\nWhat changes:\n- New thresholds\n- Kudra p 'inferred' from measured state fidelities\n- Landgraf, Kim, You 'estimated from the reported gate durations and coherence times' with p ~ t_S(1/2T1q+1/2T2q)+nbar(t_S+t_D)/T1c and a Heeres 2015 cite\n- 'measured values' -> 'values for measured gates'",
+  "cite_keys": [
+   "Heeres:2015cnj"
+  ]
+ },
+ {
+  "id": "CR-08",
+  "kind": "edit",
+  "chapter": "Hardware",
+  "flags": [
+   "text",
+   "number"
+  ],
+  "note": "Per-layer p must include photon loss of idle registers (3.6e-4 per layer); joint SNAP assumed to have the same p",
+  "why": "Finding:\n- p_est includes loss only in the active register; idle registers are left out (R4c 5)\n- 13 x 0.55 us / 20 ms = 3.6e-4 per layer, about 100 times the 3.8e-6 needed for E<=0.01\nWhat changes:\n- Four short sentences after the hardware comparison: idle loss, protection needed, same p for the joint SNAP",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-09",
+  "kind": "edit",
+  "chapter": "Hardware, Outlook",
+  "flags": [
+   "number",
+   "text"
+  ],
+  "note": "b-controlled compiled pieces need 35x4=140 joint lines (108 only for the exact diagonal gates)",
+  "why": "Finding:\n- Joint C U_conj puts SNAP phases on 35 levels, so it needs 140 lines; 108 is right only for U_Tr and U_phase (R4a 9)\n- The 945 count for d=27 x d=27 already includes guard levels\nWhat changes:\n- Hardware: 140 joint lines for compiled pieces, 108 for the diagonal gates\n- Outlook milestone: 140 joint lines with guard levels",
+  "cite_keys": []
+ },
+ {
+  "id": "CR-10",
+  "kind": "edit",
+  "chapter": "Hardware, Outlook",
+  "flags": [
+   "cite"
+  ],
+  "note": "Cite Kueng for coherent-error growth and Hastings/Campbell for random choice among compiled circuits",
+  "why": "Finding:\n- The worst-case M-fold growth of coherent errors has no cite (R4b D)\n- Random choice among inequivalent synthesis circuits is exactly Hastings 2016 and Campbell 2017; Wallman is the less direct ref (R4b C4)\nWhat changes:\n- Add Kueng:2016whe to the coherent-error sentence\n- Add Hastings:2016kwk, Campbell:2017rzl before Wallman:2015uzh",
+  "cite_keys": [
+   "Kueng:2016whe",
+   "Hastings:2016kwk",
+   "Campbell:2017rzl",
+   "Wallman:2015uzh"
+  ]
+ }
+]

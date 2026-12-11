@@ -1,0 +1,187 @@
+{
+ "CR-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=26$ rather than $N=90$.",
+   "new": "This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=20$ rather than $N=90$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "compared with $4\\times26=104$ for the first.",
+   "new": "compared with $4\\times20=80$ for the first."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "whose joint circuit is not deeper than the circuit of $\\Uc$ alone (22 versus 26 layers at $1-F\\le10^{-3}$).",
+   "new": "whose joint circuit is only two layers deeper than the circuit of $\\Uc$ alone (22 versus 20 layers at $1-F\\le10^{-3}$)."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "lowers its depth from 104 to 22 layers.",
+   "new": "lowers its depth from 80 to 22 layers."
+  }
+ ],
+ "CR-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "from $5.6\\times10^{-5}$ to $10^{-8}$.",
+   "new": "from $5.6\\times10^{-5}$ to $3\\times10^{-9}$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Deeper circuits did not converge within our optimization time and stay at $1-F\\gtrsim10^{-7}$.",
+   "new": "Deeper circuits did not converge within our optimization time and stay at $1-F\\gtrsim7\\times10^{-8}$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Deeper circuits did not converge within our optimization time and stay between $10^{-8}$ and $10^{-7}$.",
+   "new": "Deeper circuits did not converge within our optimization time and stay between $10^{-8}$ and $2\\times10^{-7}$."
+  }
+ ],
+ "CR-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "and the inverse of the conjugate that we have already used in the inverse gate (\\cref{fig:infid_multiplication}).",
+   "new": "and the joint circuit $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$, which the inverse gate uses inverted (\\cref{fig:infid_inverse,fig:infid_multiplication})."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and the gates that realize it are shown there.",
+   "new": "and the gates that realize it are shown there. This is not the circuit that we compile. In \\cref{sec:resources} we instead write $h\\,h'=\\omega^pC^qE^r\\,h'$ and multiply $\\ket{a'}_{27}$ from the left by $E$, $C$, and $\\omega$ in this order, each controlled by the value of the digit $r$, $q$, or $p$ of $\\ket{a}_{27}$. Both circuits realize the same map."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and $\\mathfrak{U}_{\\rm conj}^{-1}$, obtained by inverting compiled $\\mathfrak{U}_{\\rm conj}$ circuits.",
+   "new": "and, for comparison, $\\mathfrak{U}_{\\rm conj}^{-1}$, obtained by inverting compiled $\\mathfrak{U}_{\\rm conj}$ circuits, which no primitive uses."
+  }
+ ],
+ "CR-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "$\\mathfrak{U}_{\\rm phase}$ and $\\mathfrak{U}_{Tr}$ are exact and are each counted as one joint SNAP gate (see text).}",
+   "new": "$\\mathfrak{U}_{\\rm phase}$ and $\\mathfrak{U}_{Tr}$ are exact and are each counted as one joint SNAP gate (see text). The $\\mathfrak{U}_\\times$ entries assume that a piece controlled by a digit of a second $d=27$ register has the depth of the uncontrolled piece (\\cref{sec:hardware}).}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "This gives the results in \\cref{tab:data}.",
+   "new": "This gives the results in \\cref{tab:data}. $\\mathfrak{U}_{-1}$ contains one copy each of $U^{-1}_{d=27}$, the inverted joint $C\\Uc$ circuit, and $U^{-1}_{d=4}$. $\\mathfrak{U}_\\times$ contains the joint $C\\Uc$ circuit, $X_4$, $X_4^2$, and two copies of each of the three digit-controlled left multiplications, one for the digit value 1 and its inverse for the value 2. $\\mathfrak{U}_F$ contains the nine compiled stages of \\cref{sec:fourier}. Diagonal stages and the SNAP gates that fix the relative phases of controlled pieces, which \\cref{eq:fidelity} ignores, are exact and count as one layer each, two in $\\mathfrak{U}_\\times$ and six in $\\mathfrak{U}_F$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The plaquette term, through the twelve multiplication pieces controlled by the digits of $\\ket{a}_{27}$, accounts for most of the cost.",
+   "new": "The plaquette term, through the 36 digit-controlled multiplication pieces of its six $\\mathfrak{U}_\\times$, accounts for most of the cost."
+  }
+ ],
+ "CR-05": [
+  {
+   "file": "paper/main.tex",
+   "old": "one Trotter step costs 1941, 2220 and 2461 layers for $\\epsilon=0.1$, $0.01$ and $0.001$ (\\cref{fig:cost_vs_eps}).",
+   "new": "one Trotter step costs 1941, 2220 and 2461 layers for $\\epsilon=0.1$, $0.01$ and $0.001$ (\\cref{fig:cost_vs_eps}). Since the budget is now shared by all pieces of the step, each piece has a smaller infidelity than in \\cref{tab:data}, and the step costs more than the sum of the rows of \\cref{tab:data} (1507, 1883, and 2161 layers)."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The number of layers grows only logarithmically with $1/\\epsilon$ (\\cref{fig:cost_vs_eps}),",
+   "new": "For $10^{-3}\\le\\epsilon\\le0.1$ the number of layers grows only logarithmically with $1/\\epsilon$ (\\cref{fig:cost_vs_eps}),"
+  }
+ ],
+ "CR-06": [
+  {
+   "file": "paper/main.tex",
+   "old": "photon-number-resolved lines separated by $\\chi$~\\cite{Krastanov:2015rkt,Heeres:2015cnj},",
+   "new": "photon-number-resolved lines separated by $\\chi$~\\cite{Schuster:2006vxu,Krastanov:2015rkt,Heeres:2015cnj},"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "measured SNAP gates take 0.5--6~$\\mu$s and displacements take 44--72~ns~\\cite{Heeres:2015cnj,Kudra:2021gbu,Landgraf:2023ogf,Eickbusch:2021uod}.",
+   "new": "measured SNAP gates take 0.5--6~$\\mu$s~\\cite{Heeres:2015cnj,Kudra:2021gbu,Landgraf:2023ogf}. Displacements take 44--50~ns~\\cite{Eickbusch:2021uod,Kudra:2021gbu}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "of 2.4--4.6\\% for a SNAP gate on a logical qubit~\\cite{Reinhold:2019dqo},",
+   "new": "of 2.4--4.6\\% for a Raman-driven, path-independent SNAP gate on a logical qubit~\\cite{Reinhold:2019dqo},"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "while experiments have used nonzero phases on at most about 17 levels~\\cite{Kudra:2021gbu}.",
+   "new": "while experiments have used nonzero phases up to Fock level 17~\\cite{Kudra:2021gbu}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "so that $2\\pi/\\chi\\approx10$--$14~\\mu$s, and no SNAP gate has yet been run on an SRF cavity.",
+   "new": "so that $2\\pi/\\chi\\approx10$--$25~\\mu$s, and to our knowledge no SNAP gate has yet been run on an SRF cavity."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "reduce the duration to 1.5--10~$\\mu$s at these dispersive shifts~\\cite{You:2025efu}.",
+   "new": "reduce the duration to 1.5--10~$\\mu$s in simulations at $\\chi/2\\pi=140$~kHz, comparable to these dispersive shifts~\\cite{You:2025efu}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Since a Fock state $\\ket{n}$ decays at the rate $n/T_1$",
+   "new": "Since a Fock state $\\ket{n}$ decays at the rate $n/T_1$~\\cite{Wang:2008fock}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Pulse-level optimal control outperforms",
+   "new": "Pulse-level optimal control~\\cite{Heeres:2016ucv} outperforms"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The duration of ECD gates does not depend on $\\chi$~\\cite{Eickbusch:2021uod},",
+   "new": "The duration of ECD gates is not limited to $2\\pi/\\chi$~\\cite{Eickbusch:2021uod},"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Multi-tone spin rotations reach arbitrary qudit unitaries",
+   "new": "On a transmon qudit, multi-tone spin rotations reach arbitrary unitaries"
+  }
+ ],
+ "CR-07": [
+  {
+   "file": "paper/main.tex",
+   "old": "require $p\\le4.5\\times10^{-5}$, $3.8\\times10^{-6}$, and $3.5\\times10^{-7}$, respectively.",
+   "new": "require $p\\le4.4\\times10^{-5}$, $3.8\\times10^{-6}$, and $3.3\\times10^{-7}$, respectively."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Measured SNAP gates give $p\\approx3.5\\times10^{-2}$ and $4.7\\times10^{-2}$~\\cite{Kudra:2021gbu,Landgraf:2023ogf}, and a SNAP gate of duration $2\\pi/\\chi$ with the parameters of Ref.~\\cite{Kim:2025ywx} gives $p\\approx9\\times10^{-2}$. A simulated Floquet SNAP gate with optimal control and assumed coherence times reaches $p\\approx6\\times10^{-3}$~\\cite{You:2025efu}.",
+   "new": "From the measured state fidelities of Ref.~\\cite{Kudra:2021gbu} we infer $p\\approx3.5\\times10^{-2}$. For the other devices we estimate $p$ from the reported gate durations and coherence times as $p\\approx t_S(1/2T_1^q+1/2T_2^q)+\\bar n(t_S+t_D)/T_1^c$~\\cite{Heeres:2015cnj}, where $t_S$ and $t_D$ are the SNAP and displacement durations, $T_{1,2}^q$ are the transmon coherence times, $T_1^c$ is the cavity lifetime, and $\\bar n=13$. This gives $p\\approx4.7\\times10^{-2}$ for the measured SNAP gate of Ref.~\\cite{Landgraf:2023ogf} and $9\\times10^{-2}$ for a SNAP gate of duration $2\\pi/\\chi$ with the parameters of Ref.~\\cite{Kim:2025ywx}. A simulated Floquet SNAP gate with optimal control and assumed coherence times gives $p\\approx6\\times10^{-3}$~\\cite{You:2025efu}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "An error of $10^{-2}$ per step is thus about four orders of magnitude in $p$ away from the measured values,",
+   "new": "An error of $10^{-2}$ per step is thus about four orders of magnitude in $p$ away from the values for measured gates,"
+  }
+ ],
+ "CR-08": [
+  {
+   "file": "paper/main.tex",
+   "old": "and three orders away from the simulated one.",
+   "new": "and three orders away from the simulated one. These estimates include photon loss only in the register that is acted on. An idle $d=27$ register with $T_1=20$~ms loses a photon with probability $13\\,t_L/T_1\\approx3.6\\times10^{-4}$ during a layer of $t_L=0.55~\\mu$s, about 100 times more than the $3.8\\times10^{-6}$ needed for $E\\le0.01$. Idle registers must therefore be protected, for example by storing them in longer-lived modes or by error correction. We also assume that a joint SNAP gate has the same $p$ as a SNAP gate on one cavity."
+  }
+ ],
+ "CR-09": [
+  {
+   "file": "paper/main.tex",
+   "old": "The pieces controlled by $\\ket{b}_4$ need $27\\times4=108$ joint states.",
+   "new": "The compiled pieces controlled by $\\ket{b}_4$ apply SNAP phases on 35 levels of $\\ket{a}_{27}$ and need $35\\times4=140$ joint lines, while the exact diagonal gates need $27\\times4=108$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and a joint SNAP gate that resolves all 108 joint states of a $27\\times4$ register.",
+   "new": "and a joint SNAP gate that resolves all 140 joint lines of a $27\\times4$ register with its guard levels."
+  }
+ ],
+ "CR-10": [
+  {
+   "file": "paper/main.tex",
+   "old": "and in the worst case the infidelity of $M$ pieces with equal errors is $M$ times larger than $\\sum_i(1-F_i)$.",
+   "new": "and in the worst case the infidelity of $M$ pieces with equal errors is $M$ times larger than $\\sum_i(1-F_i)$~\\cite{Kueng:2016whe}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "may make these errors incoherent~\\cite{Wallman:2015uzh}.",
+   "new": "may make these errors incoherent~\\cite{Hastings:2016kwk,Campbell:2017rzl,Wallman:2015uzh}."
+  }
+ ]
+}
