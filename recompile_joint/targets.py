@@ -66,6 +66,9 @@ TARGETS = {
     "MP": [perm27(lambda p, q, r: (p + 1, q, r))],
     "MQ": [perm27(lambda p, q, r: (p, q + 1, r))],
     "MR": [perm27(lambda p, q, r: (p + q, q, r + 1))],
+    # round 19: joint SNAP on two d=27 cavities, MP controlled by the value of digit p of a second |a>_27:
+    # control levels with p = v get MP, the other 18 get the identity (shared displacements on the target cavity)
+    "CMP": [perm27(lambda p, q, r: (p + 1, q, r)), np.eye(27, dtype=complex)],
     "DFT27": [np.kron(np.kron(I3, I3), F)],
     "FFT_Z3": [-np.kron(np.kron(F, F), I3)],
     "T27": [perm27(lambda p, q, r: (p, q + p * r, r))],
