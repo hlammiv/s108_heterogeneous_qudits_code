@@ -1,0 +1,19 @@
+# paper/ is its own repo (GitHub hlammiv/s108_heterogeneous_qudits, synced with Overleaf)
+/paper/
+# coauthor's data and original archives (kept locally, not ours to version)
+/denis_data/
+/archive_paper_pre_github/
+*.zip
+# environments, caches, build products
+venv/
+__pycache__/
+*.pyc
+.stamp_*
+*.aux
+*.log
+*.out.tmp
+# raw optimizer output: large and regenerable; the exported circuits/ are tracked instead
+results*/
+logs/
+*.npy
+*.npz

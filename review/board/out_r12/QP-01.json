@@ -1,0 +1,15 @@
+{
+ "id": "QP-01",
+ "rev": 1,
+ "order": 73,
+ "kind": "edit",
+ "chapter": "Sec. Fourier transform (Figs. fft_delta27/54/sigma108)",
+ "file": "paper/main.tex",
+ "flags": [
+  "figure"
+ ],
+ "note": "Drop the qutrit+qubit top panels of the three FFT figures, cite Murairi:2024xpc, add the digit map a=9p+3q+r, b=2b₁+b₀.",
+ "why": "Finding:\n- Top panels reproduce Murairi:2024xpc. R1: the Φ_Δ(27) panel gives ω^{pqr} (text: ω^{2pqr}), and the Σ(36×3) panel puts Λ(S) on a=0, which the text says fails.\nWhat changes:\n- Remove the three top \\includegraphics and the \"Top:/Bottom:\" caption language; captions cite Ref. Murairi:2024xpc.\n- \"following figure\" / \"figure below\" sentences now cite Ref. Murairi:2024xpc and \\cref the qudit figures.\n- New digit map (checked in analysis/uf_assembly_check.py and Sec. trace, a=0,9,18 central): a=9p+3q+r, (a₀,a₁,a₂)=(p,q,r); b=s=2b₁+b₀, V^b=V^{2b₁}V^{b₀}.\nOpen:\n- R2: qudit panels draw no value controls (b₁=1 for T_Δ54, b₀=1 for Λ(U,V,V̄)). Annotate the panels?\n- circ_fft_*_qutrit*.pdf files become unused; keep or delete.",
+ "state": "needs",
+ "answer": ""
+}

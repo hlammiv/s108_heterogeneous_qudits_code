@@ -1,0 +1,14 @@
+{
+ "id": "EN-01",
+ "kind": "edit",
+ "chapter": "Sec. II / Sec. X entangling gates",
+ "file": "paper/main.tex",
+ "state": "drafting",
+ "flags": [
+  "number"
+ ],
+ "note": "Add the joint-SNAP entangling primitive and recompile the b-controlled gates as two-qudit gates (running on lenore).",
+ "rev": 1,
+ "answer": "",
+ "order": 8
+}

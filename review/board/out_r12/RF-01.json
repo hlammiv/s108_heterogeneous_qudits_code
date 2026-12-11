@@ -1,0 +1,13 @@
+{
+ "id": "RF-01",
+ "rev": 1,
+ "order": 81,
+ "kind": "edit",
+ "chapter": "Sec. I Introduction",
+ "file": "paper/main.tex",
+ "flags": [],
+ "note": "Qubit count: 7 qubits suffice; 8 (148 unused) is the factorized encoding.",
+ "why": "Finding (R1 #5):\n- \"108 elements need 8 qubits, with 148 unused states\": 2⁷ = 128 ≥ 108, so 7 qubits suffice (20 unused).\n- 8 qubits / 148 unused is the factorized encoding (2 qubits each for p, q, r, s).\nCheck:\n- Arithmetic: 256 − 108 = 148, 128 − 108 = 20; 3 × 2 + 2 = 8 qubits per digit.\nWhat changes:\n- One sentence in the intro; citations kept.",
+ "state": "needs",
+ "answer": ""
+}

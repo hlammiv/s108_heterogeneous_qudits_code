@@ -1,0 +1,15 @@
+{
+ "id": "RP-01",
+ "kind": "edit",
+ "chapter": "Data availability",
+ "file": "paper/main.tex",
+ "flags": [],
+ "note": "Fill the data-availability placeholder.",
+ "why": "Lists what exists now: circuit sources, plot scripts and CSVs, and the analysis scripts (phase-gate spectrum, trace classes, swap counts, Table I check). The repository URL is still a \\todo.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 7,
+ "current": "\\todo{State where the circuit sources, plotting scripts, and compilation data are deposited (e.g.\\ a public GitHub repository).}",
+ "proposed": "The circuit sources, the plotting scripts with their data, and the scripts that check the group-theoretic results of this paper (the electric-term spectrum of the phase gate, the trace classes, the swap counts, and Table~\\ref{tab:data}) are available at \\todo{repository URL}."
+}

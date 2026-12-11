@@ -1,0 +1,9 @@
+{
+ "FP-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "of the levels of $\\ket{a}_{27}$, and it will be the most costly gate in terms of its decomposition in SNAP and displacement gates compared to the others.",
+   "new": "of the levels of $\\ket{a}_{27}$."
+  }
+ ]
+}

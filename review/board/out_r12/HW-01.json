@@ -1,0 +1,15 @@
+{
+ "id": "HW-01",
+ "rev": 1,
+ "order": 71,
+ "kind": "edit",
+ "chapter": "New Sec. Hardware considerations (before Outlook)",
+ "file": "paper/main.tex",
+ "flags": [
+  "number"
+ ],
+ "note": "New section before Outlook: SNAP/D times, SRF χ, wall-clock table for the single-plaquette step, error budget p, joint SNAP, leakage and coherent errors.",
+ "why": "Finding:\n- R3 A1–A7: no hardware section, no wall-clock, two-cavity control and coherent errors not discussed.\nWhat changes:\n- New \\section{Hardware considerations}\\label{sec:hardware} + Table tab:walltime (1970/2248/2520 layers × (t_SNAP + 50 ns), all marked estimates).\n- Error budget: p ≤ 4.5e-5 / 3.8e-6 / 3.1e-7; present p 3.5e-2, 4.7e-2, 9e-2 (meas./SRF), 6e-3 (sim.); cites \\cref{fig:error_budget} (other card).\n- Says plainly U× digit control (27×27 joint SNAP or other scheme) is not costed in Table I.\n- 6 new bib entries (INSPIRE BibTeX for arXiv ids in the verified report).\nOpen:\n- Gap stated as ~4 orders (measured) and 3 (simulated Floquet), not 4–5: 3.5e-2/3.8e-6 ≈ 9e3. OK?\n- Confirm the p values for Landgraf (4.7e-2) and Kim/Roy (9e-2) and how they were derived.\n- 0.7 photons lost per ms per d=27 register (13/T1, T1 = 20 ms) is our estimate.\n- p values: from plots/fig_error_budget.py (p = t_S(1/2T1q+1/2T2q) + n̄ t_L/T1c, n̄=13; Kudra measured).",
+ "state": "needs",
+ "answer": ""
+}

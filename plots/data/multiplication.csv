@@ -1,0 +1,194 @@
+# Built by plots/data/build_inv_mult_csvs.py on 2026-12-11; do not edit by hand, rerun the script.
+# fidelity = F = (|sum_b Tr(T_b^dag V_b[:N,:N])|/(N n_b))^2 of the stored circuit, recomputed from its gate list
+#   (plots/data/fast_circuit.py) at 120 Fock levels (physical cavity; SNAP phases 0 above the stored N+8); plots show 1-F.
+#   F_stored column = F at the stored dimension N+8 (diagnostic only). n_b = 1 except cuconj (n_b = 4, F over all 108 states).
+# Targets rebuilt in the script from analysis/s108.py; U_conj(h) = V h V^-1 as in the paper (card CJ-01), h^-1 true inverse (IN-01).
+# source = circuit with the best F at that depth: recompile_joint (multi-restart compiler, card CP-01), recompile (Denis's
+#   compiler and settings, correct target), Denis archive (his circuits; target checked equal), 'inverted' = a circuit for the
+#   inverse piece with its gate list inverted (same F), compile_powers = analysis/resources/compile_powers.py (Denis's compiler).
+#   Archive multiplication and ququart pieces: only at the depths Denis plotted.
+# ctrl_p: U_x controlled by p: left multiplication by w, (p,q,r) -> (p+1,q,r). Candidates from Denis archive, recompile_joint; plotted points from recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 13/20/26.
+# ctrl_q: U_x controlled by q: left multiplication by C, (p,q,r) -> (p,q+1,r). Candidates from Denis archive, recompile_joint; plotted points from recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 9/12/14.
+# ctrl_r: U_x controlled by r: left multiplication by E, (p,q,r) -> (p+q,q,r+1). Candidates from Denis archive, recompile_joint; plotted points from Denis archive, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 13/19/24.
+# shift_cd_ab: X_4^2: b' -> b'+2 mod 4 (archive multiplication_ququart_shift_cd_ab; recompiled with compile_powers.py). Candidates from Denis archive, compile_powers (Denis's compiler), recompile_joint; plotted points from compile_powers (Denis's compiler), recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 4/5/5.
+# shift_p1: X_4: b' -> b'+1 mod 4 (analysis/resources/compile_powers.py, Denis's compiler). Candidates from compile_powers (Denis's compiler), recompile_joint; plotted points from compile_powers (Denis's compiler), recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 4/5/5.
+# inv_conj: U_conj^-1 = V^-1 h V: the U_conj circuits of the inverse figure, inverted and rescored. Candidates from Denis archive, Denis archive, inverted, recompile (Denis's compiler), recompile (Denis's compiler), inverted, recompile_joint; plotted points from Denis archive, recompile (Denis's compiler), recompile (Denis's compiler), inverted, recompile_joint, inverted. First depth with 1-F <= 0.1/0.01/0.001: 12/18/20.
+series,n_gates,fidelity,source,F_stored
+ctrl_p,2,0.14270030904038744,recompile_joint,0.13236967060647983
+ctrl_p,3,0.2069983756176284,recompile_joint,0.20745587497750378
+ctrl_p,4,0.36323622070466427,recompile_joint,0.3754571686125337
+ctrl_p,5,0.44441507176233613,recompile_joint,0.4656665730615124
+ctrl_p,6,0.5268749553396583,recompile_joint,0.5210965572373277
+ctrl_p,7,0.6318530181690009,recompile_joint,0.5260010782194675
+ctrl_p,8,0.6799812026599065,recompile_joint,0.6800272082170599
+ctrl_p,9,0.743095261950471,recompile_joint,0.7043967928499899
+ctrl_p,10,0.8003463977312933,recompile_joint,0.7511805351261852
+ctrl_p,11,0.8189671923653657,recompile_joint,0.7989931918680141
+ctrl_p,12,0.8846285186527498,recompile_joint,0.8282363368565725
+ctrl_p,13,0.9340943216990145,recompile_joint,0.8565739223421193
+ctrl_p,14,0.9509017193490502,recompile_joint,0.8811517669862491
+ctrl_p,15,0.9577797723455185,recompile_joint,0.8795201126180061
+ctrl_p,16,0.9628385400719323,recompile_joint,0.8935096616119366
+ctrl_p,17,0.973089639493898,recompile_joint,0.9717701853872807
+ctrl_p,18,0.9757313404595191,recompile_joint,0.9744722521853703
+ctrl_p,19,0.9828290135047976,recompile_joint,0.9686507910113786
+ctrl_p,20,0.9902990367184876,recompile_joint,0.9830004033640969
+ctrl_p,22,0.9971858864750469,recompile_joint,0.9963872083360863
+ctrl_p,24,0.9983084182924963,recompile_joint,0.9966517156397267
+ctrl_p,26,0.9994090642796241,recompile_joint,0.9933485813391966
+ctrl_p,28,0.9998333834581578,recompile_joint,0.9968998519507278
+ctrl_p,30,0.999988695159018,recompile_joint,0.9991209605166984
+ctrl_p,32,0.9999974443696599,recompile_joint,0.99947266152135
+ctrl_p,34,0.9999990461124814,recompile_joint,0.9986387601263799
+ctrl_p,36,0.9999997505545906,recompile_joint,0.9991336334685403
+ctrl_p,38,0.9999997746128864,recompile_joint,0.9994248186500527
+ctrl_p,40,0.9999999977053728,recompile_joint,0.9999191815801856
+ctrl_p,44,0.9999999992060242,recompile_joint,0.9999576943700567
+ctrl_p,45,0.9999999997010705,recompile_joint,0.9999715243909965
+ctrl_p,46,0.9999999989647637,recompile_joint,0.9999343429298089
+ctrl_p,48,0.9999999584149823,recompile_joint,0.9997223289749606
+ctrl_p,50,0.9999999604142014,recompile_joint,0.9997293180220791
+ctrl_p,54,0.9999999561352955,recompile_joint,0.9997228083137062
+ctrl_p,56,0.9999999558710786,recompile_joint,0.9997220614793837
+ctrl_p,58,0.9999999804246481,recompile_joint,0.9993536090859929
+ctrl_p,60,0.9999999942985698,recompile_joint,0.9995743123429013
+ctrl_p,64,0.9999999915107449,recompile_joint,0.9994999028047514
+ctrl_p,66,0.9999999980247196,recompile_joint,0.9997123231780628
+ctrl_p,68,0.9999999914654727,recompile_joint,0.9994952155629224
+ctrl_p,76,0.9999999967575022,recompile_joint,0.9996479284736259
+ctrl_p,84,0.9999999886458406,recompile_joint,0.9994430266849037
+ctrl_p,92,0.9999999956194925,recompile_joint,0.9996116588404428
+ctrl_p,104,0.9999999951642042,recompile_joint,0.9995989771507526
+ctrl_p,116,0.9999999949787854,recompile_joint,0.999593717859765
+ctrl_q,2,0.17295356021942218,recompile_joint,0.17320207025273068
+ctrl_q,3,0.2877726240776374,recompile_joint,0.2877734503693269
+ctrl_q,4,0.4450151546632445,recompile_joint,0.4450379939050489
+ctrl_q,5,0.5891188210153795,recompile_joint,0.5891311048587744
+ctrl_q,6,0.7284183263569093,recompile_joint,0.7288074380684083
+ctrl_q,7,0.8373437207828393,recompile_joint,0.8371952264451633
+ctrl_q,8,0.8821874104911852,recompile_joint,0.877671130547796
+ctrl_q,9,0.9347600729535819,recompile_joint,0.9336161902039017
+ctrl_q,10,0.9750698333165049,recompile_joint,0.9741859731773787
+ctrl_q,11,0.9857369532615571,recompile_joint,0.98491333172493
+ctrl_q,12,0.9963714579803024,recompile_joint,0.9962592459552583
+ctrl_q,13,0.9982485656590673,recompile_joint,0.9980267787714572
+ctrl_q,14,0.9996928833233927,recompile_joint,0.9996864493205238
+ctrl_q,15,0.9999083414013823,recompile_joint,0.9998929208171048
+ctrl_q,16,0.9999756072555196,recompile_joint,0.9999731240697001
+ctrl_q,17,0.9999950948397536,recompile_joint,0.9999945515852818
+ctrl_q,18,0.999999262639113,recompile_joint,0.9999991775101899
+ctrl_q,19,0.999999938130257,recompile_joint,0.9999998440245476
+ctrl_q,20,0.9999999700983497,recompile_joint,0.9999999605036487
+ctrl_q,22,0.9999999864216318,recompile_joint,0.999999777755718
+ctrl_q,24,0.999999999659571,recompile_joint,0.9999999932260306
+ctrl_q,26,0.9999999995462578,recompile_joint,0.9999999444490354
+ctrl_q,28,0.9999999996555782,recompile_joint,0.999999938691839
+ctrl_q,30,0.999999999804879,recompile_joint,0.9999998642811124
+ctrl_q,32,0.9999999992136821,recompile_joint,0.9999997624925409
+ctrl_q,36,0.9999999990700592,recompile_joint,0.9999996174774649
+ctrl_q,40,0.9999999998308691,recompile_joint,0.9999998712697779
+ctrl_q,44,0.9999999998220201,recompile_joint,0.9999998676635234
+ctrl_q,48,0.99999999981052,recompile_joint,0.9999998653587695
+ctrl_q,56,0.9999999998083862,recompile_joint,0.9999998650409169
+ctrl_q,64,0.9999999998083196,recompile_joint,0.999999864924071
+ctrl_q,76,0.9999999998072908,recompile_joint,0.999999864700947
+ctrl_q,88,0.9999999998067077,recompile_joint,0.9999998646150025
+ctrl_r,2,0.10188386225557147,recompile_joint,0.1018751174049625
+ctrl_r,3,0.2100482876865681,recompile_joint,0.21004833849208634
+ctrl_r,4,0.3294936024837721,recompile_joint,0.3295295949266916
+ctrl_r,5,0.362356494109799,recompile_joint,0.3695060824171755
+ctrl_r,6,0.469468838264607,recompile_joint,0.4709257901573943
+ctrl_r,7,0.5841236106132567,recompile_joint,0.5890153981618531
+ctrl_r,8,0.648866741209042,recompile_joint,0.6442614020083587
+ctrl_r,9,0.7090814089161261,recompile_joint,0.7102281086524161
+ctrl_r,10,0.7581807985010298,recompile_joint,0.7037045049601145
+ctrl_r,11,0.8473657817052096,recompile_joint,0.8460512933369984
+ctrl_r,12,0.8762930790667984,recompile_joint,0.8341136121110939
+ctrl_r,13,0.9256446679478664,recompile_joint,0.9194156644144282
+ctrl_r,14,0.9635002778913068,recompile_joint,0.9604878881854301
+ctrl_r,15,0.975271517863451,recompile_joint,0.974037761320059
+ctrl_r,16,0.9807539894527068,recompile_joint,0.9789182720170959
+ctrl_r,17,0.9851004894950254,recompile_joint,0.9845301656176001
+ctrl_r,18,0.9891782775534786,recompile_joint,0.9877166010830636
+ctrl_r,19,0.993977114843144,recompile_joint,0.9861205258340849
+ctrl_r,20,0.9966378490044511,recompile_joint,0.9917590790781134
+ctrl_r,22,0.998584848882274,recompile_joint,0.998031232536787
+ctrl_r,24,0.9997763570349442,recompile_joint,0.9996450177200332
+ctrl_r,26,0.9998916538860511,recompile_joint,0.9900347579644799
+ctrl_r,28,0.9999726133215102,recompile_joint,0.9963449200642036
+ctrl_r,30,0.9999987968992733,recompile_joint,0.9997639580980558
+ctrl_r,32,0.9999999418888008,recompile_joint,0.9998028085909733
+ctrl_r,34,0.9999999830432219,recompile_joint,0.9998823777830844
+ctrl_r,36,0.9999999991539541,recompile_joint,0.9999239904050439
+ctrl_r,38,0.9999999854253392,recompile_joint,0.999952637071282
+ctrl_r,40,0.9999999856428585,recompile_joint,0.9998972200136105
+ctrl_r,44,0.999999997839125,recompile_joint,0.9999405447798788
+ctrl_r,45,0.9999999979228205,recompile_joint,0.9979760054317789
+ctrl_r,46,0.9999999995481355,recompile_joint,0.9998298824468698
+ctrl_r,48,0.9999999997672977,recompile_joint,0.9998646845067104
+ctrl_r,50,0.9999999996850295,recompile_joint,0.9997456838926344
+ctrl_r,54,0.9999999909293762,recompile_joint,0.9995682772762865
+ctrl_r,55,0.9999999924361278,recompile_joint,0.9654320868356039
+ctrl_r,56,0.999999989403632,recompile_joint,0.9638554521167989
+ctrl_r,58,0.9999999936286381,recompile_joint,0.9653438956239038
+ctrl_r,60,0.9999999904459611,recompile_joint,0.9631940515327907
+ctrl_r,66,0.9999999916892046,recompile_joint,0.9632258108266003
+ctrl_r,70,0.9999999907344312,recompile_joint,0.965581577246639
+ctrl_r,74,0.9999999929566958,recompile_joint,0.9653727208282344
+ctrl_r,78,0.9999999928863725,recompile_joint,0.965370150097447
+ctrl_r,80,0.9990599703054265,Denis archive,0.9991487893675187
+ctrl_r,82,0.9999999928104959,recompile_joint,0.965392538460924
+ctrl_r,86,0.9999999928236691,recompile_joint,0.9653786072162586
+ctrl_r,90,0.9999999926909242,recompile_joint,0.9653992934671703
+ctrl_r,100,0.9991647299675226,Denis archive,0.9991781298054375
+ctrl_r,102,0.9999999928647567,recompile_joint,0.9653793743251244
+ctrl_r,114,0.9999999926200571,recompile_joint,0.965408064754593
+shift_cd_ab,2,0.4539409560288776,recompile_joint,0.4539419798468695
+shift_cd_ab,3,0.7919472280489319,recompile_joint,0.791947288718423
+shift_cd_ab,4,0.97313346619253,compile_powers (Denis's compiler),0.9731392890056809
+shift_cd_ab,5,0.9996682691039299,compile_powers (Denis's compiler),0.9996683196804849
+shift_cd_ab,6,0.9999962644653593,compile_powers (Denis's compiler),0.999997276970073
+shift_cd_ab,7,0.9999999807342169,recompile_joint,0.9999999818833946
+shift_cd_ab,8,0.9999999999543896,recompile_joint,0.9999999981514263
+shift_cd_ab,9,0.9999999999899996,recompile_joint,0.9999999999893456
+shift_cd_ab,10,0.9999999999899996,recompile_joint,0.9999999999108646
+shift_p1,2,0.6237061860058983,recompile_joint,0.6237061887264019
+shift_p1,3,0.7986793385809706,recompile_joint,0.7986865809186593
+shift_p1,4,0.9878665741101543,recompile_joint,0.9878667147423768
+shift_p1,5,0.9998815744842187,compile_powers (Denis's compiler),0.9998828333096976
+shift_p1,6,0.999987059211153,recompile_joint,0.9999870590107149
+shift_p1,7,0.9999999943572171,recompile_joint,0.9999999926308913
+shift_p1,8,0.9999999999454516,recompile_joint,0.9999999996510287
+shift_p1,9,0.999999999989994,recompile_joint,0.9999999999351132
+shift_p1,10,0.9999999999899993,recompile_joint,0.999999999498455
+shift_p1,11,0.9999999999900262,recompile_joint,0.9999999999842011
+shift_p1,12,0.999999999990002,recompile_joint,0.9999999999673199
+inv_conj,2,0.10218814539892168,Denis archive,0.10218821179058495
+inv_conj,4,0.32797125289228035,"recompile_joint, inverted",0.3279759774951649
+inv_conj,5,0.37553563881789676,Denis archive,0.37553567108455677
+inv_conj,6,0.5450321255430286,"recompile_joint, inverted",0.5442162468731186
+inv_conj,7,0.5644743854868222,recompile (Denis's compiler),0.5646437281491957
+inv_conj,8,0.6993195771824313,"recompile_joint, inverted",0.6993239949619738
+inv_conj,10,0.8353479138068238,"recompile_joint, inverted",0.8342962780962857
+inv_conj,12,0.9431942905956274,"recompile_joint, inverted",0.9406782027181867
+inv_conj,14,0.9592450073764672,"recompile_joint, inverted",0.9586115673034175
+inv_conj,16,0.9846725816542824,"recompile_joint, inverted",0.9817570788685053
+inv_conj,18,0.996920359056052,"recompile_joint, inverted",0.9968925168708478
+inv_conj,20,0.9993408966642848,"recompile_joint, inverted",0.9991039686197898
+inv_conj,22,0.999917955016729,"recompile_joint, inverted",0.9998785322320226
+inv_conj,24,0.9999280564095884,"recompile_joint, inverted",0.9970092835635146
+inv_conj,26,0.9999991068046734,"recompile_joint, inverted",0.9999836600739376
+inv_conj,28,0.9999999098367307,"recompile_joint, inverted",0.9999990335391268
+inv_conj,30,0.9999999397859289,"recompile_joint, inverted",0.9999660834901893
+inv_conj,32,0.9999999967244209,"recompile_joint, inverted",0.9999990043989566
+inv_conj,34,0.9999999995235338,"recompile_joint, inverted",0.999999361599339
+inv_conj,36,0.9999999985763661,"recompile_joint, inverted",0.9999815460129465
+inv_conj,38,0.9999999361701409,"recompile_joint, inverted",0.9999869498357675
+inv_conj,40,0.9999999815776336,"recompile_joint, inverted",0.9999911199978918
+inv_conj,45,0.9999999634914708,"recompile_joint, inverted",0.9999881369322311
+inv_conj,50,0.9999999939414981,"recompile_joint, inverted",0.9999960614910908
+inv_conj,60,0.9999999868790099,"recompile_joint, inverted",0.9999926361267122
+inv_conj,70,0.991125846633087,Denis archive,0.9914938743985037
+inv_conj,80,0.9983818716108664,Denis archive,0.9987443357445039
+inv_conj,90,0.9996663611709301,"recompile (Denis's compiler), inverted",0.9997796607414856
+inv_conj,100,0.9995421944465303,Denis archive,0.9997724620373787

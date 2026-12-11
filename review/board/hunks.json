@@ -1,0 +1,107 @@
+{
+ "NM-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "Let's define here a qudit \\cite{Wang:2020ife, Grassl:2002lsw} which is a generalization of a two-level state called qubit.",
+   "new": "Let's define here a qudit \\cite{Wang:2020ife, Grassl:2002lsw} which is a generalization of a two-level state called qubit.\nSince several dimensions appear in this work, we name each qudit by its dimension with the Greek numeral: the register $\\ket{b}_4$ is a ququart ($d=4$), the trace ancilla $\\ket{c}_7$ is a quheptit ($d=7$), and the register $\\ket{a}_{27}$ is a quheptacosadit ($d=27$)."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "qudit (d=27) and ququart register.",
+   "new": "quheptacosadit and ququart register."
+  }
+ ],
+ "TR-02": [
+  {
+   "file": "circuits/circ_trace.tex",
+   "old": "{$\\times 35$} & & \\ctrl{2}\\gategroup[3,steps=1,style={grp=oiblue},background,label style={grplbl}]{$\\times 35$} & \\\\",
+   "new": "{$\\times 72$} & & \\ctrl{2}\\gategroup[3,steps=1,style={grp=oiblue},background,label style={grplbl}]{$\\times 72$} & \\\\"
+  },
+  {
+   "file": "circuits/circ_trace.tex",
+   "old": "\\lstick{$\\ket{2}_{8}^{c}$}",
+   "new": "\\lstick{$\\ket{6}_{7}$}"
+  },
+  {
+   "file": "circuits/circ_trace.tex",
+   "old": "\\rstick{$\\ket{2}_{8}^{c}$}",
+   "new": "\\rstick{$\\ket{6}_{7}$}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\caption{Trace gate: 35 value-controlled $X_7$ gates write the trace class of $(a,b)$ into the ancilla $\\ket{c}_7$ (initialized in $\\ket{2}$)",
+   "new": "\\caption{Trace gate: 72 value-controlled $X_7$ gates write the trace class of $(a,b)$ into the ancilla $\\ket{c}_7$ (initialized in $\\ket{6}$, the 36-element class)"
+  }
+ ],
+ "TB-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "The number of required $ CX^{(2)} _{i,j} $ gates for such an inverse is 60.",
+   "new": "The number of required $ CX^{(2)} _{i,j} $ gates on $\\ket{a}_{27}$, each controlled by the value of $\\ket{b}_4$, is 60 (13, 19, 9, and 19 for $b=0,1,2,3$), plus a single $X^{(2)}_{1,3}$ on $\\ket{b}_4$."
+  }
+ ],
+ "RP-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\todo{State where the circuit sources, plotting scripts, and compilation data are deposited (e.g.\\ a public GitHub repository).}",
+   "new": "The circuit sources, the plotting scripts with their data, and the scripts that check the group-theoretic results of this paper (the electric-term spectrum of the phase gate, the trace classes, the swap counts, and Table~\\ref{tab:data}) are available at \\todo{repository URL}."
+  }
+ ],
+ "IN-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "$ h^{-1}=\\omega^{p+qr}C^qE^r=\\omega^{2p+qr}C^{2r}E^{2q}$",
+   "new": "$ h^{-1}=\\omega^{2p+qr}C^{2q}E^{2r}$"
+  }
+ ],
+ "IN-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "realizing $\\omega^pC^qE^r\\to\\omega^{2p+2qr}C^{2q}E^{2r}$",
+   "new": "realizing $\\omega^pC^qE^r\\to\\omega^{2p+qr}C^{2q}E^{2r}$"
+  }
+ ],
+ "TR-01r2": [
+  {
+   "file": "paper/main.tex",
+   "old": "Re(Tr(g)) =(3,-3/2,-1,-\\frac{1}{2},0,1,\\frac{1}{2}).",
+   "new": "Re(Tr(g)) =(3,-3/2,0,-1,\\frac{1}{2},1,-\\frac{1}{2})."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "H'=diag(3,-3/2,-1,-1/2,0,1,1/2).",
+   "new": "H'=diag(3,-3/2,0,-1,1/2,1,-1/2)."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\vec\\theta_k=\\theta(3,-3/2,-1,-1/2,0,1,1/2)",
+   "new": "\\vec\\theta_k=\\theta(3,-3/2,0,-1,1/2,1,-1/2)"
+  }
+ ],
+ "MT-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\label{fig:snap_displacement}\n\\end{figure}",
+   "new": "\\label{fig:snap_displacement}\n\\end{figure}\nIn order to compile a target unitary $U$ on the $d$ logical levels of a cavity, we simulate the mode on $d+8$ Fock levels, so that the circuit can use levels above $d-1$ while it acts, and we maximize the gate fidelity\n\\begin{equation}\n    F=\\frac{1}{d^2}\\left|\\mathrm{Tr}\\left(U^{\\dagger}PU_cP\\right)\\right|^2 \\, ,\n    \\label{eq:fidelity}\n\\end{equation}\nwhere $U_c$ is the compiled circuit and $P$ projects on the logical levels. Population left above level $d-1$ at the end of the circuit therefore counts as an error. Every circuit reported here was re-evaluated with 120 Fock levels, and its fidelity changed by less than $10^{-3}$, so the results do not rely on the truncation of the mode. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but fails on the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize all $N$ layers at once from ⟨16⟩ random starting points and keep the best circuit. This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=⟨26⟩$ rather than $N=⟨90⟩$."
+  }
+ ],
+ "EN-01r2": [
+  {
+   "file": "paper/main.tex",
+   "old": "the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .",
+   "new": "the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .\nFor two cavities we will also use the joint SNAP\n\\begin{equation}\n    S(\\vec\\theta)=\\sum_{a=0}^{d_a-1}\\sum_{b=0}^{d_b-1} e^{i\\theta_{a,b}}\\ket{a}\\bra{a}\\otimes\\ket{b}\\bra{b} \\, ,\n    \\label{eq:joint_snap}\n\\end{equation}\nwhose phases depend on the Fock numbers of both modes. A SNAP on one cavity controlled by the value of the other is the special case $\\theta_{a,b}=\\theta_a\\delta_{b,b_0}$. Alternating joint SNAPs with displacements $D(\\alpha_k)$ on the first cavity produces $\\sum_b\\ket{b}\\bra{b}\\otimes U_b$, so a gate controlled by the value of the second cavity can be compiled as a single circuit in which the four $U_b$ share the displacements. This requires an ancilla transmon dispersively coupled to both cavities, with cross-Kerr shifts large enough to resolve every pair $(a,b)$; we assume this throughout."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The control register $\\ket{g}$ is not changed.",
+   "new": "The control register $\\ket{g}$ is not changed. The first step, $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$, can be compiled either as three value-controlled powers $\\Uc$, $\\Uc^2$ and $\\Uc^{-1}$, which costs four compiled copies of $\\Uc$, or as a single circuit with the joint SNAP of \\cref{eq:joint_snap}. The second option reaches $1-F\\le10^{-3}$ at $N=⟨26⟩$ layers, compared with $4\\times⟨26⟩$ for the first."
+  }
+ ],
+ "VP-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\section{The trace gate}\\label{sec:trace}\nThe trace gate\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)\\ket{g}=e^{i\\theta\\,\\Re\\Tr g}\\ket{g}\n\\end{equation}\nis diagonal in the group-element basis. The 14 conjugacy classes of $\\ds$~\\cite{Grimus:2010ak} take only seven values of $\\Re\\Tr g$, listed in \\cref{tab:trace}. On a register of qubits a diagonal phase on all 108 elements is costly, and in Ref.~\\cite{Gustafson:2024kym} the trace class is first written into an ancilla, where a single phase gate acts. On the qudit register this is not needed. For each value of $b$, $\\Re\\Tr g$ is a function of $a$ alone, so\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)=\\sum_{b=0}^{3}\\ket{b}\\bra{b}_b\\otimes S\\big(\\theta\\,\\vec\\tau^{(b)}\\big)\\,,\\qquad \\tau^{(b)}_a=\\Re\\Tr g(a,b)\\,,\n\\end{equation}\nwhere $g(a,b)$ is the element encoded on $\\ket{a}_{27}\\ket{b}_4$ and $S$ is the SNAP gate of \\cref{sec:qudits}. This is four SNAP gates on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$ (\\cref{fig:trace}), the same structure as the phase gate of \\cref{sec:phase}. No ancilla and no displacements are needed, so $\\mathfrak{U}_{Tr}$ is exact. For $b=0$ only the three central elements $a=0,9,18$ have nonzero trace, with $\\Re\\Tr g=3,-3/2,-3/2$. For $b=2$, $\\tau^{(2)}_a\\in\\{-1,1/2\\}$, and for $b=1$ and $b=3$, $\\tau^{(b)}_a\\in\\{1,-1/2\\}$ on different sets of levels.\n",
+   "new": "\\section{The trace gate}\\label{sec:trace}\nIn this section we construct the trace gate\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)\\ket{g}=e^{i\\theta\\,\\Re\\Tr g}\\ket{g}\n\\end{equation}\nwhich is diagonal in the group-element basis. The 14 conjugacy classes of $\\ds$~\\cite{Grimus:2010ak} take only seven values of $\\Re\\Tr g$, and we list them in \\cref{tab:trace}. On a register of qubits a diagonal phase on all 108 elements is costly. For this reason, in Ref.~\\cite{Gustafson:2024kym} the trace class is first written into an ancilla, where a single phase gate acts. On the qudit register this step is not needed. Note that for each value of $b$, $\\Re\\Tr g$ is a function of $a$ alone, so we can write\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)=\\sum_{b=0}^{3}\\ket{b}\\bra{b}_b\\otimes S\\big(\\theta\\,\\vec\\tau^{(b)}\\big)\\,,\\qquad \\tau^{(b)}_a=\\Re\\Tr g(a,b)\\,,\n\\end{equation}\nwhere $g(a,b)$ is the element encoded on $\\ket{a}_{27}\\ket{b}_4$ and $S$ is the SNAP gate of \\cref{sec:qudits}. This is four SNAP gates on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$ (\\cref{fig:trace}), the same structure as the phase gate of \\cref{sec:phase}. Since neither an ancilla nor displacements are needed, $\\mathfrak{U}_{Tr}$ is exact. For $b=0$ only the three central elements $a=0,9,18$ have nonzero trace, with $\\Re\\Tr g=3,-3/2,-3/2$. For $b=2$, $\\tau^{(2)}_a\\in\\{-1,1/2\\}$, and for $b=1$ and $b=3$, $\\tau^{(b)}_a\\in\\{1,-1/2\\}$ on different sets of levels.\n"
+  }
+ ]
+}

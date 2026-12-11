@@ -1,0 +1,114 @@
+# Built by plots/data/build_inv_mult_csvs.py on 2026-12-11; do not edit by hand, rerun the script.
+# fidelity = F = (|sum_b Tr(T_b^dag V_b[:N,:N])|/(N n_b))^2 of the stored circuit, recomputed from its gate list
+#   (plots/data/fast_circuit.py) at 120 Fock levels (physical cavity; SNAP phases 0 above the stored N+8); plots show 1-F.
+#   F_stored column = F at the stored dimension N+8 (diagnostic only). n_b = 1 except cuconj (n_b = 4, F over all 108 states).
+# Targets rebuilt in the script from analysis/s108.py; U_conj(h) = V h V^-1 as in the paper (card CJ-01), h^-1 true inverse (IN-01).
+# source = circuit with the best F at that depth: recompile_joint (multi-restart compiler, card CP-01), recompile (Denis's
+#   compiler and settings, correct target), Denis archive (his circuits; target checked equal), 'inverted' = a circuit for the
+#   inverse piece with its gate list inverted (same F), compile_powers = analysis/resources/compile_powers.py (Denis's compiler).
+#   Archive multiplication and ququart pieces: only at the depths Denis plotted.
+# conj_a: U_conj = V h V^-1 on |a>_27 (paper definition; card CJ-01). Candidates from Denis archive, Denis archive, inverted, recompile (Denis's compiler), recompile (Denis's compiler), inverted, recompile_joint; plotted points from Denis archive, inverted, recompile (Denis's compiler), recompile (Denis's compiler), inverted, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 12/18/20.
+# inv_a: U^-1_{d=27}: h -> h^-1 on |a>_27 (card IN-01). Candidates from recompile (Denis's compiler), recompile_joint; plotted points from recompile (Denis's compiler), recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 12/18/22.
+# inv_b: U^-1_{d=4}: b -> -b mod 4 on |b>_4. Candidates from Denis archive, recompile_joint; plotted points from recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 3/4/5.
+# cuconj: C U_conj = sum_b |b><b| (x) U_conj^b, one joint circuit with b-dependent SNAPs; F over all 108 states. Candidates from recompile_joint; plotted points from recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 12/18/22.
+series,n_gates,fidelity,source,F_stored
+conj_a,2,0.10218814539892151,"Denis archive, inverted",0.10218821179058499
+conj_a,4,0.32797125289228046,recompile_joint,0.32797597749516477
+conj_a,5,0.3755356388178966,"Denis archive, inverted",0.3755356710845566
+conj_a,6,0.5450321255430285,recompile_joint,0.5442162468731184
+conj_a,7,0.5644743854868224,"recompile (Denis's compiler), inverted",0.5646437281491962
+conj_a,8,0.6993195771824318,recompile_joint,0.6993239949619741
+conj_a,10,0.8353479138068238,recompile_joint,0.8342962780962857
+conj_a,12,0.9431942905956276,recompile_joint,0.9406782027181867
+conj_a,14,0.9592450073764677,recompile_joint,0.9586115673034166
+conj_a,16,0.9846725816542822,recompile_joint,0.9817570788685048
+conj_a,18,0.9969203590560523,recompile_joint,0.9968925168708473
+conj_a,20,0.9993408966642844,recompile_joint,0.9991039686197905
+conj_a,22,0.9999179550167294,recompile_joint,0.9998785322320228
+conj_a,24,0.9999280564095886,recompile_joint,0.9970092835635153
+conj_a,26,0.9999991068046747,recompile_joint,0.9999836600739374
+conj_a,28,0.9999999098367305,recompile_joint,0.9999990335391268
+conj_a,30,0.9999999397859292,recompile_joint,0.9999660834901891
+conj_a,32,0.9999999967244202,recompile_joint,0.9999990043989566
+conj_a,34,0.9999999995235329,recompile_joint,0.9999993615993394
+conj_a,36,0.999999998576367,recompile_joint,0.9999815460129461
+conj_a,38,0.9999999361701407,recompile_joint,0.9999869498357675
+conj_a,40,0.9999999815776327,recompile_joint,0.9999911199978931
+conj_a,45,0.9999999634914715,recompile_joint,0.9999881369322322
+conj_a,50,0.9999999939414976,recompile_joint,0.9999960614910917
+conj_a,60,0.9999999868790104,recompile_joint,0.9999926361267115
+conj_a,70,0.9911258466330874,"Denis archive, inverted",0.9914938743985041
+conj_a,80,0.9983818716108671,"Denis archive, inverted",0.9987443357445055
+conj_a,90,0.9996663611709301,recompile (Denis's compiler),0.9997796607414872
+conj_a,100,0.9995421944465291,"Denis archive, inverted",0.9997724620373794
+inv_a,4,0.30221478152480824,recompile_joint,0.3025560664139558
+inv_a,6,0.46706634942993874,recompile_joint,0.4696624922184935
+inv_a,8,0.647128196610181,recompile_joint,0.6430242672240142
+inv_a,10,0.7172936683572438,recompile_joint,0.7166952444697113
+inv_a,12,0.9090015604876551,recompile_joint,0.9035700005754845
+inv_a,14,0.9429298599949346,recompile_joint,0.9416627932050395
+inv_a,15,0.8253638815368094,recompile (Denis's compiler),0.8261322619642488
+inv_a,16,0.9772749896078098,recompile_joint,0.9759438639973963
+inv_a,18,0.9931468911288851,recompile_joint,0.9930779086999444
+inv_a,20,0.9967634000187788,recompile_joint,0.9947494428425576
+inv_a,22,0.9997631326991718,recompile_joint,0.9997029086830778
+inv_a,24,0.9998653640509074,recompile_joint,0.9996062727094006
+inv_a,25,0.8536958565309732,recompile (Denis's compiler),0.8551333549316383
+inv_a,26,0.999998752084677,recompile_joint,0.9999750503200148
+inv_a,28,0.9999999560251556,recompile_joint,0.9999963372185903
+inv_a,30,0.9999999627288153,recompile_joint,0.9999994145914168
+inv_a,32,0.9999999938096775,recompile_joint,0.9999995820124824
+inv_a,34,0.9999999968892623,recompile_joint,0.9999992455339279
+inv_a,36,0.9999999995270625,recompile_joint,0.9999995382944795
+inv_a,38,0.9999999981337293,recompile_joint,0.9999986502799276
+inv_a,40,0.9999999993751645,recompile_joint,0.9999993974404613
+inv_a,42,0.9999999991448576,recompile_joint,0.9999992394858637
+inv_a,44,0.9999999989647852,recompile_joint,0.9999991256294116
+inv_a,45,0.9999999990367143,recompile_joint,0.9999991642019349
+inv_a,46,0.9999999989770989,recompile_joint,0.9999990923972076
+inv_a,48,0.999999998848573,recompile_joint,0.999999038054699
+inv_a,50,0.9999999994481958,recompile_joint,0.9999994450441834
+inv_a,54,0.9999999994310751,recompile_joint,0.9999994334249372
+inv_a,60,0.999999999433064,recompile_joint,0.9999994338754814
+inv_a,62,0.999999999412382,recompile_joint,0.9999994201669499
+inv_a,70,0.9999999994001012,recompile_joint,0.9999994127267918
+inv_a,82,0.9999999993958011,recompile_joint,0.9999994094515866
+inv_a,94,0.9999999993951467,recompile_joint,0.9999994089497063
+inv_b,2,0.6028599178188154,recompile_joint,0.6028599179487729
+inv_b,3,0.9160266594523145,recompile_joint,0.9160266595175269
+inv_b,4,0.9987314277405333,recompile_joint,0.9987314278125335
+inv_b,5,0.9999276294622024,recompile_joint,0.9999276294459292
+inv_b,6,0.9999999634219962,recompile_joint,0.9999999633804756
+inv_b,7,0.9999999998962141,recompile_joint,0.9999999998490967
+inv_b,8,0.9999999999900135,recompile_joint,0.9999999999891234
+inv_b,9,0.9999999999900278,recompile_joint,0.9999999999905029
+inv_b,10,0.9999999999900098,recompile_joint,0.9999999999902363
+inv_b,11,0.9999999999901756,recompile_joint,0.9999999999763318
+cuconj,4,0.5248402737309588,recompile_joint,0.5248558447136943
+cuconj,6,0.6952847392368472,recompile_joint,0.6952946647066912
+cuconj,8,0.8254826632747349,recompile_joint,0.8254427765870956
+cuconj,10,0.8969879256468956,recompile_joint,0.8848890098313011
+cuconj,12,0.9415745060880567,recompile_joint,0.935470162272457
+cuconj,14,0.9764368784247768,recompile_joint,0.9751287105156059
+cuconj,16,0.9868634346145309,recompile_joint,0.9822538799402051
+cuconj,18,0.9948666212336436,recompile_joint,0.9940979224125625
+cuconj,20,0.9984906128927731,recompile_joint,0.9983989436981661
+cuconj,22,0.9997069969789757,recompile_joint,0.999211371454695
+cuconj,24,0.9999402466858194,recompile_joint,0.999786621471487
+cuconj,26,0.9999769470259409,recompile_joint,0.9998283535077606
+cuconj,28,0.9999998185803634,recompile_joint,0.9999100855203131
+cuconj,30,0.9999998840702122,recompile_joint,0.9999531344157998
+cuconj,32,0.9999999481863138,recompile_joint,0.9999674898297214
+cuconj,34,0.9999998745946609,recompile_joint,0.9999669243097516
+cuconj,36,0.9999997628206118,recompile_joint,0.9997536695364931
+cuconj,38,0.999999924922003,recompile_joint,0.9999814270097743
+cuconj,40,0.9999998826056019,recompile_joint,0.9999087888300315
+cuconj,44,0.9999996330563662,recompile_joint,0.9999588456231135
+cuconj,45,0.9999981535273824,recompile_joint,0.9996597331231302
+cuconj,46,0.9999984660906962,recompile_joint,0.9999402741843729
+cuconj,49,0.9999975414685273,recompile_joint,0.9996292864663813
+cuconj,50,0.9999985053121793,recompile_joint,0.9999413657533607
+cuconj,52,0.9999984675084879,recompile_joint,0.9999403481281751
+cuconj,53,0.999997490474808,recompile_joint,0.999579554631676
+cuconj,60,0.9999984147119158,recompile_joint,0.9999393283620239
+cuconj,61,0.9999972745671868,recompile_joint,0.9996188366025531

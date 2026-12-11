@@ -1,0 +1,60 @@
+{
+ "LY-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\FloatBarrier\n",
+   "new": ""
+  }
+ ],
+ "TB-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{-1} $ & 32 & 44 & 56 \\\\",
+   "new": "$ \\mathfrak{U}_{-1} $ & 32 & 42 & 49 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{\\times} $ & 125 & 163 & 239 \\\\",
+   "new": "$ \\mathfrak{U}_{\\times} $ & 122 & 151 & 173 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{F} $ & 74 & 98 & 128 \\\\",
+   "new": "$ \\mathfrak{U}_{F} $ & 74 & 91 & 104 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "We then decompose these unitaries into SNAP and displacement gates, with few layers, up to fidelities equal to $ F=0.999 $.",
+   "new": "We then decompose these unitaries into SNAP and displacement gates and keep the best circuit found at each depth."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The second option reaches $1-F\\le10^{-3}$ at $N=24$ layers, compared with $4\\times26=104$ for the first.",
+   "new": "The second option reaches $1-F\\le10^{-3}$ at $N=22$ layers, compared with $4\\times26=104$ for the first."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Applying the same rule to all the compiled pieces, one plaquette costs 1239 (1719) layers for $\\epsilon=0.1$ ($0.01$), and one link costs 165 (219, 320) layers for $\\epsilon=0.1$ ($0.01$, $0.001$). On a periodic lattice in 2+1 dimensions, with two links and one plaquette per site, a Trotter step costs 1697 (2455) layers per site for $\\epsilon=0.1$ ($0.01$) per site. A budget of $\\epsilon=10^{-3}$ per site cannot be reached with the present circuits: even the best circuit for each piece gives $\\sum_i(1-F_i)=2.5\\times10^{-3}$, and the largest contribution comes from the twelve multiplication pieces controlled by $p$.",
+   "new": "As a benchmark we take the smallest closed system, a single plaquette with its four links. Distributing the budget $\\epsilon$ over all the compiled pieces of the step with the same rule, one Trotter step costs 1970, 2248 and 2520 layers for $\\epsilon=0.1$, $0.01$ and $0.001$ (\\cref{fig:cost_vs_eps}). The plaquette term alone costs 1162 (1332, 1497) layers and one link 164 (193, 219) layers. On a periodic lattice in 2+1 dimensions, with two links and one plaquette per site, a Trotter step costs 1561 (1787, 2006) layers per site. The cost grows slowly as $\\epsilon$ decreases: going from $\\epsilon=0.1$ to $10^{-3}$ adds about 30\\% to the single-plaquette step, and budgets down to $\\epsilon\\approx10^{-4}$ can be reached with the present circuits. The plaquette term, through the twelve multiplication pieces controlled by the digits of $\\ket{a}_{27}$, accounts for most of the cost."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "%$ U_{d=27}^{-1} $ & 25 & 30 & 50 \\\\\n%$ C\\Uc $ & 60 & 70  & 90 \\\\\n%$ U_{d=4}^{-1} $   & 3 & 4 & 5 \\\\\n",
+   "new": ""
+  }
+ ],
+ "MT-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "During the optimization we compute $F$ on 48 levels, which agrees with 120 levels to about $1\\%$ in $1-F$, and we add a small penalty on population in the highest levels. Truncating the mode at $d+8$ levels instead overestimates $F$: the optimizer then finds circuits that rely on the truncation, and their infidelity in the full cavity is several times larger. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but fails on the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize all $N$ layers at once from 16 random starting points and keep the best circuit. Deeper circuits are then started from the best shallower one, with near-identity layers inserted. This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=26$ rather than $N=90$.",
+   "new": "During the optimization we compute $F$ on 48 to 64 levels and add a small penalty on population in the highest levels. Truncating the mode at $d+8$ levels instead overestimates $F$: the optimizer then finds circuits that rely on the truncation, and their infidelity in the full cavity is several times larger. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but exchanges two levels of the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize all $N$ layers at once from 16 random starting points with the Adam and L-BFGS optimizers, and keep the best circuit. Deeper circuits are then started from the best shallower one, with near-identity layers inserted. This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=26$ rather than $N=90$.\n\nIn a last step we refine every stored circuit with a Levenberg--Marquardt optimizer. It minimizes the squared norm of the residual $U_cP-e^{i\\phi}UP$ over all levels of a 64-level mode, which equals $1-F$ to leading order and includes the population that leaks out of the logical levels. The Jacobian is computed analytically in one forward and one backward pass through the circuit. At fixed depth this lowers $1-F$ by one to three orders of magnitude compared with L-BFGS; for the multiplication piece controlled by $p$ at $N=76$, for example, from $5.6\\times10^{-5}$ to $10^{-8}$. We have checked the final circuits independently by rebuilding them from their gate lists on 120 and 200 levels. Note that the infidelities of consecutive pieces add: for the circuits we have composed, the infidelity of the product equals $\\sum_i(1-F_i)$ to better than $1\\%$. We use this in \\cref{sec:resources} to distribute a budget $\\epsilon$ over the pieces of a primitive."
+  }
+ ],
+ "FG-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{infid_inverse}",
+   "new": "\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{cost_vs_eps}\n\\caption{Number of SNAP--displacement layers for one Trotter step versus the budget $\\epsilon=\\sum_i(1-F_i)$ on the infidelities of all compiled pieces: single plaquette with its four links, per site of a periodic 2+1-dimensional lattice, the plaquette term ($6\\,\\mathfrak{U}_{-1}+6\\,\\mathfrak{U}_\\times+\\mathfrak{U}_{Tr}$), and one link ($\\mathfrak{U}_F^\\dagger\\mathfrak{U}_{\\rm phase}\\mathfrak{U}_F$). Below $\\epsilon\\approx10^{-4}$ the present circuits cannot meet the budget.}\n\\label{fig:cost_vs_eps}\n\\end{figure}\n\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{error_budget}\n\\caption{Total error $E=1-(1-\\epsilon)e^{-N(\\epsilon)p}$ of one Trotter step of the single plaquette, with $N(\\epsilon)$ the layer count of \\cref{fig:cost_vs_eps} and $p$ the hardware error per layer. (a) $E$ versus $\\epsilon$ for fixed $p$; markers show the optimal budget. (b) $E$ at the optimal $\\epsilon$ versus $p$. The shaded band and markers are estimates of $p$ for present devices (\\cref{sec:hardware}); the top axis gives the coherence time needed for a $1\\,\\mu$s layer.}\n\\label{fig:error_budget}\n\\end{figure}\n\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{infid_inverse}"
+  }
+ ]
+}

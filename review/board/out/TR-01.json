@@ -1,0 +1,30 @@
+{
+ "id": "TR-01",
+ "kind": "question",
+ "chapter": "Sec. VII Trace gate",
+ "file": "paper/main.tex",
+ "flags": [
+  "denis",
+  "number",
+  "script"
+ ],
+ "note": "Table II (trace classes) does not match the H′ ordering.",
+ "answer": "analysis/trace_gate_check.py builds all 108 elements. The counts by Re Tr g are: 3 → 1, −3/2 → 2, −1 → 9, −1/2 → 36, 0 → 24, 1 → 18, 1/2 → 18. Table II pairs |c⟩ = 0..6 with N = 1, 2, 24, 9, 18, 18, 36, while H′ = diag(3, −3/2, −1, −1/2, 0, 1, 1/2) uses the order 3, −3/2, −1, −1/2, … So the row with 24 elements is labeled Re Tr = −1 (true value 0), the 9 is labeled −1/2 (true −1), and the 36 is labeled 1/2 (true −1/2). The text's \"72 controlled X gates starting from |6⟩\" is right only if |6⟩ is the 36-element class, which matches the table's labeling, not H′'s.",
+ "why": "Either reorder H′ (and the Re Tr list in Eq. above Table II) to match the table, or keep H′ and regroup the table. The class column (Grimus labels) and which of the two 18-element rows is Re Tr = 1 versus 1/2 need Denis to check against Ref. Grimus:2010ak.",
+ "options": [
+  {
+   "key": "A",
+   "label": "Reorder H′ to match Table II: H′ = diag(3, −3/2, 0, −1, ·, ·, −1/2); keep |6⟩ and 72",
+   "short": "reorder H′",
+   "recommended": true
+  },
+  {
+   "key": "B",
+   "label": "Keep H′; fix Table II to N = 1, 2, 9, 36, 24, 18, 18 and start the ancilla in |3⟩",
+   "short": "fix the table"
+  }
+ ],
+ "rev": 1,
+ "state": "needs",
+ "order": 2
+}

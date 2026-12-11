@@ -1,0 +1,9 @@
+{
+ "PL-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "pieces of the generalized inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, and $U^{-1}_{d=4}$ on $\\ket{b}_4$.}",
+   "new": "pieces of the generalized inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, $U^{-1}_{d=4}$ on $\\ket{b}_4$, and $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$ compiled as a single circuit whose SNAP phases depend on $b$ (fidelity over all 108 states).}"
+  }
+ ]
+}

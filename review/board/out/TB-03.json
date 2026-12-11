@@ -1,0 +1,17 @@
+{
+ "id": "TB-03",
+ "kind": "question",
+ "chapter": "Sec. X Resource cost (Table I)",
+ "file": "paper/main.tex",
+ "flags": [
+  "denis",
+  "number",
+  "script"
+ ],
+ "note": "Table I rows for 𝔘_×, 𝔘_F and the 15063 total cannot be rebuilt from the plotted data.",
+ "answer": "analysis/table1_from_data.py, first gate count with 1−F ≤ 0.1 / 0.01 / 0.001 per piece, all copies = 1:\n𝔘_×: 87, 165, 301 (paper 154, 473, 702).\n𝔘_F: 229, 262, 283 (paper 221, 267, 313).\n𝔘₋₁: 88, 104, 145 matches, but only with the commented-out C𝔘_conj values 60, 70, 90; the plotted 𝔘_conj reaches 1−F ≤ 0.1 at 70.\nNo combination of the four rows with fewer than 60 total gates reproduces 15063.",
+ "why": "Needs from Denis: the number of copies of each piece in each generalized gate, the C𝔘_conj data behind 60/70/90, and the formula for the 15063 total.",
+ "rev": 1,
+ "state": "needs",
+ "order": 6
+}

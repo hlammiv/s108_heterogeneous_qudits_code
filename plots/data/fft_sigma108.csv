@@ -1,0 +1,119 @@
+# Built by plots/data/build_fft_csvs.py on 2026-12-11; do not edit by hand, rerun the script.
+# fidelity = F = (|Tr(T^dag V[:N,:N])|/N)^2 of the stored circuit, recomputed from its gate list (plots/data/fast_circuit.py)
+#   at 120 Fock levels (physical cavity; SNAP phases 0 above the stored N+8); plots show 1-F. F_stored column = F at N+8 (diagnostic).
+# Targets: the CORRECTED stages (analysis/uf_assembly_check.py, review/adversarial/fft/VERDICT.md), rebuilt in the script.
+# source = circuit that gives the best F at that depth: recompile_fft (Denis's compiler and settings, corrected target,
+#   seed 0; 'seed 1' = recompile_fft/circuits_seeds), recompile_joint (multi-restart compiler, card CP-01),
+#   Denis archive (his own circuits; used only where his stored target equals the correct one, at his plotted depths),
+#   Denis archive+SNAP phase fix (Lambda(V), Lambda(Vbar) only: his target = correct target times a diagonal, so his
+#   circuit with that diagonal added to its last SNAP is a circuit for the correct target at the same depth and F).
+# dft: DFT_Sigma(36x3): H on b_lo of |b>_4. Candidates from Denis archive, recompile_joint; plotted points from Denis archive, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 2/3/4.
+# twiddle_U: Lambda(U) block: (q,r) -> (r,-q) iff p = 0. Candidates from recompile_fft, recompile_joint; plotted points from recompile_fft, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 4/7/8.
+# twiddle_V: Lambda(V) block: iV = F3 on q iff p = 1. Candidates from Denis archive+SNAP phase fix, recompile_fft, recompile_fft seed 1, recompile_joint; plotted points from Denis archive+SNAP phase fix, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 4/7/10.
+# twiddle_Vinv: Lambda(Vbar) block: i Vbar = -conj(F3) on q iff p = 2. Candidates from Denis archive+SNAP phase fix, recompile_fft, recompile_fft seed 1, recompile_joint; plotted points from Denis archive+SNAP phase fix, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 5/8/9.
+series,n_gates,fidelity,source,F_stored
+dft,1,0.7214352666446966,Denis archive,0.7214352666446977
+dft,2,0.9464977749277242,recompile_joint,0.946497774927924
+dft,3,0.9985829917799592,recompile_joint,0.9985829917799757
+dft,4,0.9999677613819867,recompile_joint,0.9999677613827868
+dft,5,0.9999997493226265,recompile_joint,0.99999974932264
+dft,6,0.9999999999293019,recompile_joint,0.9999999999293754
+dft,7,0.9999999999900064,recompile_joint,0.9999999999899949
+dft,8,0.9999999999899929,recompile_joint,0.9999999999899711
+dft,9,0.9999999999903093,recompile_joint,0.9999999999899498
+twiddle_U,1,0.49706289728795017,recompile_fft,0.497062897287951
+twiddle_U,2,0.663956264933427,recompile_joint,0.6639562649334583
+twiddle_U,3,0.8003359279867422,recompile_joint,0.800335934392281
+twiddle_U,4,0.9093711405587863,recompile_joint,0.9093713757437016
+twiddle_U,5,0.9689488606657229,recompile_joint,0.9689547297513748
+twiddle_U,6,0.9885148764127558,recompile_joint,0.9885285707004609
+twiddle_U,7,0.9954406090112545,recompile_joint,0.9954469758406337
+twiddle_U,8,0.9995686178857631,recompile_joint,0.999568325094023
+twiddle_U,9,0.9997660953670067,recompile_joint,0.9997629268251979
+twiddle_U,10,0.9999254173862343,recompile_joint,0.9999248238048823
+twiddle_U,11,0.9999898450178818,recompile_joint,0.9999826768676584
+twiddle_U,12,0.9999995853976035,recompile_joint,0.9999994822038434
+twiddle_U,13,0.999999914776551,recompile_joint,0.9999999064942036
+twiddle_U,14,0.9999999969320517,recompile_joint,0.999999981283806
+twiddle_U,15,0.9999999999048403,recompile_joint,0.9999999918025675
+twiddle_U,16,0.9999999976881087,recompile_joint,0.9999999948573248
+twiddle_U,18,0.999999999806773,recompile_joint,0.9999999688739054
+twiddle_U,20,0.9999999998106717,recompile_joint,0.9999999980270584
+twiddle_U,22,0.9999999998805464,recompile_joint,0.9999999988922139
+twiddle_U,24,0.9999999996889548,recompile_joint,0.9999992631652629
+twiddle_U,26,0.9999999999027847,recompile_joint,0.9999999943629394
+twiddle_U,28,0.999999999987673,recompile_joint,0.9999999991439725
+twiddle_U,30,0.9999999997773865,recompile_joint,0.9999993693818329
+twiddle_U,32,0.9999999997487907,recompile_joint,0.999999977041239
+twiddle_U,36,0.9999999998245224,recompile_joint,0.9999985452285471
+twiddle_U,40,0.9999999998763021,recompile_joint,0.9999999764106587
+twiddle_U,42,0.9999999999899574,recompile_joint,0.9999999992818072
+twiddle_U,44,0.9999999999899591,recompile_joint,0.9999999992644584
+twiddle_U,46,0.9999999999139495,recompile_joint,0.9999997208403634
+twiddle_U,50,0.9999999997927107,recompile_joint,0.9999997864957136
+twiddle_U,54,0.9999999990266961,recompile_joint,0.9999842326198646
+twiddle_U,60,0.9999999999899387,recompile_joint,0.9999999992648203
+twiddle_V,1,0.7380816011213145,Denis archive+SNAP phase fix,0.738081601121315
+twiddle_V,2,0.8069519515832677,recompile_joint,0.806951951583268
+twiddle_V,3,0.8528983337625206,recompile_joint,0.8528983342970824
+twiddle_V,4,0.9015468690306232,recompile_joint,0.9015466290059122
+twiddle_V,5,0.9381014539159823,recompile_joint,0.9381014213396933
+twiddle_V,6,0.9730262275376613,recompile_joint,0.9730262211830475
+twiddle_V,7,0.9905877564875104,recompile_joint,0.9905867314677032
+twiddle_V,8,0.9951365473930261,recompile_joint,0.9951277053195791
+twiddle_V,9,0.9980967957834559,recompile_joint,0.9980955806080704
+twiddle_V,10,0.9998913636417905,recompile_joint,0.9998820047718787
+twiddle_V,11,0.9999907412643722,recompile_joint,0.9999828423801601
+twiddle_V,12,0.9999994583486246,recompile_joint,0.9999991940151588
+twiddle_V,13,0.9999999236400666,recompile_joint,0.9999998408529821
+twiddle_V,14,0.9999999914116289,recompile_joint,0.9999999030741412
+twiddle_V,15,0.9999999983654189,recompile_joint,0.9999998525926116
+twiddle_V,16,0.9999999997823494,recompile_joint,0.9999999706660434
+twiddle_V,18,0.9999999999356988,recompile_joint,0.9999999962440722
+twiddle_V,20,0.9999999999422531,recompile_joint,0.9999999965650337
+twiddle_V,22,0.9999999992962771,recompile_joint,0.9999999842074371
+twiddle_V,24,0.9999999999711049,recompile_joint,0.9999999903456172
+twiddle_V,26,0.9999999999580806,recompile_joint,0.9999999908917143
+twiddle_V,28,0.9999999999493896,recompile_joint,0.999999992469228
+twiddle_V,30,0.9999999998242501,recompile_joint,0.9999999910925896
+twiddle_V,32,0.9999999997185651,recompile_joint,0.9999999885746289
+twiddle_V,36,0.9999999999731826,recompile_joint,0.999999990632702
+twiddle_V,40,0.9999999995638329,recompile_joint,0.9999999868267593
+twiddle_V,42,0.9999999995101663,recompile_joint,0.9999999864061819
+twiddle_V,44,0.9999999994341753,recompile_joint,0.9999999858940058
+twiddle_V,46,0.9999999994567093,recompile_joint,0.9999999859024358
+twiddle_V,50,0.999999999384322,recompile_joint,0.999999985186838
+twiddle_V,54,0.9999999993744535,recompile_joint,0.9999999852380757
+twiddle_V,60,0.9999999994367226,recompile_joint,0.9999999857493564
+twiddle_Vinv,1,0.7380816011213146,Denis archive+SNAP phase fix,0.7380816011213143
+twiddle_Vinv,2,0.8161774455918347,recompile_joint,0.8161774457401103
+twiddle_Vinv,3,0.8761077960128842,recompile_joint,0.8761078469647782
+twiddle_Vinv,4,0.8948139212684424,recompile_joint,0.8948194715323672
+twiddle_Vinv,5,0.9624751629475583,recompile_joint,0.9624752029976956
+twiddle_Vinv,6,0.9794768736486249,recompile_joint,0.9794769351860472
+twiddle_Vinv,7,0.9879159378889307,recompile_joint,0.9879159591423631
+twiddle_Vinv,8,0.9921011534683772,recompile_joint,0.9920934386865581
+twiddle_Vinv,9,0.999019383533391,recompile_joint,0.9990194641658892
+twiddle_Vinv,10,0.9997401245151604,recompile_joint,0.9997394853772448
+twiddle_Vinv,11,0.9998662290767432,recompile_joint,0.9998660032402308
+twiddle_Vinv,12,0.9999956663404321,recompile_joint,0.9999956530429148
+twiddle_Vinv,13,0.9999992140932802,recompile_joint,0.9999991885953669
+twiddle_Vinv,14,0.9999998390876814,recompile_joint,0.9999998388553062
+twiddle_Vinv,15,0.9999998659725351,recompile_joint,0.9999998644647011
+twiddle_Vinv,16,0.9999999995726487,recompile_joint,0.9999999995332503
+twiddle_Vinv,18,0.9999999999436373,recompile_joint,0.9999999998724913
+twiddle_Vinv,20,0.9999999999799354,recompile_joint,0.9999999998785964
+twiddle_Vinv,22,0.9999999999899793,recompile_joint,0.9999999999189684
+twiddle_Vinv,24,0.9999999999890601,recompile_joint,0.9999999999491589
+twiddle_Vinv,26,0.9999999991083026,recompile_joint,0.9999999672264215
+twiddle_Vinv,28,0.9999999995687598,recompile_joint,0.9999999197227866
+twiddle_Vinv,30,0.9999999999757709,recompile_joint,0.9999999518006714
+twiddle_Vinv,32,0.9999999999463365,recompile_joint,0.9999999411784357
+twiddle_Vinv,36,0.9999999999049325,recompile_joint,0.9999999421125847
+twiddle_Vinv,40,0.9999999998767892,recompile_joint,0.9999999280045249
+twiddle_Vinv,42,0.9999999998333047,recompile_joint,0.9999999295412819
+twiddle_Vinv,44,0.9999999998458884,recompile_joint,0.9999999312771329
+twiddle_Vinv,46,0.9999999998574185,recompile_joint,0.9999998568453414
+twiddle_Vinv,50,0.9999999999794216,recompile_joint,0.9999999297980754
+twiddle_Vinv,54,0.9999999999716054,recompile_joint,0.999999922700041
+twiddle_Vinv,60,0.9999999999597533,recompile_joint,0.9999999173375077

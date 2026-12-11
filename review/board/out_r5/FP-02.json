@@ -1,0 +1,17 @@
+{
+ "id": "FP-02",
+ "kind": "edit",
+ "chapter": "Sec. Gate-matrices (Δ(27) FFT paragraph)",
+ "file": "paper/main.tex",
+ "flags": [
+  "number"
+ ],
+ "note": "'T_Δ(27) will be the most costly gate' is false for the corrected target: it reaches 1−F ≤ 10⁻³ at 15 layers, FFT_Z3 needs 50.",
+ "why": "Finding:\n- The claim came from Denis's T_Δ27 series (1−F ≤ 10⁻³ first at L = 110), which was a bare digit shift, not q → q+pr (VERDICT.md C2).\n- Corrected T_Δ27 (recompile_fft, his compiler): 1−F = 1.2e-4 at L = 15, the shallowest depth compiled.\n- FFT_Z3 reaches 10⁻³ at L = 50; DFT_Δ27 is only compiled from L = 58 so far.\nWhat changes:\n- Drop the cost claim; keep the definition of T_Δ(27).\n- Which stage is most costly is settled once the lenore run (FFT_Z3 and DFT27 at L = 2..60, T27 at L = 2..30) lands; a sentence can be added then.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 2,
+ "current": "of the levels of $\\ket{a}_{27}$, and it will be the most costly gate in terms of its decomposition in SNAP and displacement gates compared to the others.",
+ "proposed": "of the levels of $\\ket{a}_{27}$."
+}

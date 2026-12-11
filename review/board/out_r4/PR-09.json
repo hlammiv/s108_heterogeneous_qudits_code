@@ -1,0 +1,17 @@
+{
+ "id": "PR-09",
+ "kind": "edit",
+ "chapter": "Sec. X Gate-matrices",
+ "file": "paper/main.tex",
+ "flags": [
+  "script"
+ ],
+ "note": "Φ_Δ(54) is said to act on |a⟩_4, T_Δ(27) is described via an undefined χ gate, and Λ(S) is listed as one of four controlled twiddle gates although it is a single-qudit phase on |b⟩_4. Plus 'adcting', 'costful', 'Snap', stray \\newline.",
+ "why": "VERIFIED (analysis/uf_assembly_check.py): Φ_Δ(54) is a ±1 diagonal on the 27 levels of |a⟩ applied for b∈{2,3}, i.e. one SNAP on |a⟩_27 controlled by |b⟩_4 (|a⟩_4 does not exist). T_Δ(27) is the permutation q → q+pr of the levels of |a⟩_27, with no χ gate defined anywhere. Λ(S) = diag(1,1,1,i) on |b⟩_4 for every a (Sec. VIII and Fig. fft_sigma108 caption), so the twiddle has three controlled blocks plus one single-qudit phase. DFT_Δ(27) acts on r, which is a tensor product with H₃ as stated, unchanged. Cost claims ('most costly') are left as they are pending TB-03.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 9,
+ "current": "so it's realizable with a Snap gate acting on $ \\ket{a}_{27} $.\n…\n$ T_{\\Delta(27)} $ can also be realized with a $ \\chi $ gate defined above controlled by the so called $ p,r $  and it will be the most costful gate in terms of its decompositions in snap and displacement compared to the other.\n\\newline\n\n…\nthe $ DFT$ gate is just adcting on $ \\ket{b}_4 $\n…\nwhich means that it's one single Snap controlled gate acting on $ \\ket{a}_4 $. \n\\newline\n\n…\nThe more costful block of the $ FFT $ over $ \\Sigma(36\\times 3) $ is Twiddle gate, which is realized by 4 different controlled gate as in the Fig.\\ref{fig:fft_sigma108} $ \\Lambda(S) , \\Lambda(U), \\Lambda(V), \\Lambda(\\bar V) $.  Then the $ DFT $ and $ \\Phi $ blocks are just acting on register $ \\ket{b} $  and are very cheap in terms of Snap and Displacement.",
+ "proposed": "so it can be realized exactly with a SNAP gate acting on $ \\ket{a}_{27} $.\n…\n$ T_{\\Delta(27)} $ is the permutation $q\\rightarrow q+pr$ of the levels of $\\ket{a}_{27}$, and it will be the most costly gate in terms of its decomposition in SNAP and displacement gates compared to the others.\n\n…\nthe $ DFT$ gate is just acting on $ \\ket{b}_4 $\n…\nwhich means that it is one single SNAP gate on $ \\ket{a}_{27} $ controlled by the value of $ \\ket{b}_4 $.\n\n…\nThe most costly block of the $ FFT $ over $ \\Sigma(36\\times 3) $ is the twiddle gate, which is realized by the three controlled gates $ \\Lambda(U), \\Lambda(V), \\Lambda(\\bar V) $ and the single-qudit phase $ \\Lambda(S) $ on $ \\ket{b}_4 $, as in \\cref{fig:fft_sigma108}.  Then the $ DFT $ and $ \\Phi $ blocks are just acting on register $ \\ket{b} $  and are very cheap in terms of SNAP and displacement gates."
+}

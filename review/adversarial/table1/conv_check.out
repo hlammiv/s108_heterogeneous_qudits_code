@@ -1,0 +1,6 @@
+MP      recompile_joint/circuits/MP/L45.json          F35 0.999898  F120 0.999618  F200 0.999618
+MP      recompile_joint/circuits/MP/L60.json          F35 0.999919  F120 0.999646  F200 0.999646
+MR      recompile_joint/circuits/MR/L36.json          F35 0.999849  F120 0.999669  F200 0.999669
+FFT_Z3  recompile_joint/circuits/FFT_Z3/L34.json      F35 0.999707  F120 0.999338  F200 0.999338
+CUCONJ  recompile_joint/circuits/cuconj/L40.json      F35 0.999914  F120 0.999870  F200 0.999870
+INV27   recompile_joint/circuits/inv27/L30.json       F35 0.999592  F120 0.999169  F200 0.999169

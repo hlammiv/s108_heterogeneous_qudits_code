@@ -1,0 +1,11 @@
+% Multiplication g g' via U_conj^{-1}: registers g=(a,b), g'=(a',b')
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{b}_{4}$}    & \ctrl{3}                     &                & \ctrl{2} & \\
+\lstick{$\ket{a}_{27}$}   &                              & \ctrl{2}       &          & \\
+\lstick{$\ket{b'}_{4}$}   &                              &                & \gate[style={fill=flaggray!20}]{\Ux} & \\
+\lstick{$\ket{a'}_{27}$}  & \gate[style={fill=oiblue!25}]{\Uc^{\,b}} & \gate[style={fill=flaggray!20}]{\Ux} &  &
+\end{quantikz}
+\end{document}

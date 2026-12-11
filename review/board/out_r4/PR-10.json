@@ -1,0 +1,15 @@
+{
+ "id": "PR-10",
+ "kind": "edit",
+ "chapter": "Sec. XI Resource cost (prose only)",
+ "file": "paper/main.tex",
+ "note": "Typos and notation in the resource prose: 'Let's us', 'resources cost', Σ(108), T_{Σ_(36×3)}, V⁻¹ for V̄, the multiplication pieces are controlled by |a⟩ (the text says a′), 'generealized', Snap, Fig.\\ref → \\cref. Table I and the 15063 total are NOT touched (TB-03).",
+ "why": "Typos and consistency only. 'controlled by p, q, r of |a⟩' matches the Fig. infid_multiplication caption and Sec. VI (a is the control). Σ(108) is not the paper's name for the group (\\ds elsewhere). The twiddle pieces are U, V, V̄ in Fig. fft_sigma108.",
+ "rev": 1,
+ "state": "needs",
+ "flags": [],
+ "answer": "",
+ "order": 10,
+ "current": "Let's us start to evaluate the resources cost of the generalized gates written before.\n…\nFor the inverse generalized gate you can see the resources in the Fig.\\ref{fig:infid_inverse}. For the multiplication generalized gate we have used three different decomposition for the control on levels p,q,r of the 27 dimensional qudit $a'$,\n…\nwe've used already in the inverse gate Fig.\\ref{fig:infid_multiplication}.\n…\n$ \\Delta(27), \\Delta(54) $ and $ \\Sigma(108) $ in which\n…\nT_{\\Sigma_(36\\times 3)}:(U, V, V^{-1})$ (Fig.\\ref{fig:infid_fft_delta27},\\ref{fig:infid_fft_delta54},\\ref{fig:infid_fft_sigma108}).\n…\nfor a different value of infidelities and summing them up for the four generealized gates we were looking at we obtain the following results Tab.\\ref{tab:data}.\n…\nFinally, we have estimated the total resources cost in terms of number of layers of Snap and Displacement gates.",
+ "proposed": "Let us start to evaluate the resource cost of the generalized gates written before.\n…\nFor the inverse generalized gate you can see the resources in \\cref{fig:infid_inverse}. For the multiplication generalized gate we have used three different decompositions for the control on the digits p,q,r of the 27 dimensional qudit $\\ket{a}_{27}$,\n…\nwe have used already in the inverse gate (\\cref{fig:infid_multiplication}).\n…\n$ \\Delta(27), \\Delta(54) $ and $ \\ds $ in which\n…\nT_{\\ds}:(U, V, \\bar V)$ (\\cref{fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108}).\n…\nfor different values of the infidelity, and summing them up for the four generalized gates we obtain the results in \\cref{tab:data}.\n…\nFinally, we have estimated the total resource cost in terms of number of layers of SNAP and displacement gates."
+}

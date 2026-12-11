@@ -1,0 +1,8 @@
+% U_conj on the d=27 qudit (main.tex, Sec. A, conjugate gate)
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$} & \gate{P_{\rm SWAP(1,2)}}\gategroup[1,steps=3,style={grp=oiblue},background,label style={grplbl}]{$\Uc$} & \gate{M_{(0,2,0)}} & \gate{PT} &
+\end{quantikz}
+\end{document}

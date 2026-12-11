@@ -1,0 +1,16 @@
+{
+ "id": "FP-01",
+ "rev": 2,
+ "order": 1,
+ "kind": "edit",
+ "chapter": "Sec. Resource cost: Figs. infid_fft_delta27/54/sigma108",
+ "file": "paper/main.tex",
+ "flags": [
+  "figure",
+  "script"
+ ],
+ "note": "The three FFT infidelity figures plot verified circuits of the corrected stage targets (best of recompile_fft, recompile_joint and the archive per depth), now including the finished CP-01b run; captions unchanged.",
+ "why": "Finding:\n- Six of Denis's archive series were compiled for wrong targets. F(his stored target, correct target): T_Δ27 0.000, DFT_Δ27 0.012, T_Δ54 0.309, Λ(U) 0.549, Λ(V) 0.556, Λ(V̄) 0.556 (build_fft_csvs.py §1; review/adversarial/fft/VERDICT.md C2).\n- FFT_Z3, H on b_hi, H on b_lo: his targets are correct. His circuits stay where they win; FFT_Z3 L = 25, 35, 40 fail the 120-level check.\n- Λ(V), Λ(V̄): his circuits with the diagonal phase put into the last SNAP are valid. They still win at L = 15 (Λ(V)) and L = 1, 10 (Λ(V̄)).\n- New since rev 1: recompile_joint FFT_Z3, DFT27, T27 (L = 2–60), and Denis's compiler on DFT27 at L = 3, 5, 7, 10 (F = 0.92290, 0.99485, 0.99980, 0.99992, the same at 120 levels).\n- recompile_joint FFT_Z3 L = 24, 28 fail the 120-level check and are dropped.\nWhat changes:\n- plots/data/fft_*.csv rebuilt by plots/data/build_fft_csvs.py. First depth with 1−F ≤ 0.1/0.01/0.001, archive → now:\n- T_Δ27 110/110/110 → 6/10/12 (recompile_joint at L ≤ 14 and 16–24; recompile_fft at 15, 20, ≥ 30). Rev 1 had 15/15/15.\n- DFT_Δ27 60/70/70 → 3/5/7 (recompile_joint; Denis's compiler at L = 5, 10, ≥ 58; his compiler alone gives the same 3/5/7). Rev 1 had 58/58/58.\n- FFT_Z3 25/35/40 → 20/26/32 (recompile_joint only). Rev 1 had 30/50/50.\n- T_Δ54 6/8/15 → 6/8/12; Λ(U) 5/10/15 → 4/7/10; Λ(V) 12/12/15 → 4/7/11; Λ(V̄) 5/10/10 → 5/8/10 (same as rev 1).\n- DFT_Δ54 4/4/4 and DFT_Σ 2/3/4 unchanged (archive).\n- Σ(36×3) legend: Λ(U), Λ(V) block iV, Λ(V̄) block iV̄ (was T: U, V, V⁻¹).\n- Captions checked: they say 'compiled stages' only, still true. No caption hunk.\nRelated:\n- FP-02's evidence is out of date (FFT_Z3 at 50, DFT_Δ27 from 58). FFT_Z3 (32) is now the costliest Δ(27) stage at 10⁻³ (T_Δ27 12, DFT_Δ27 7). FP-02's hunk itself still stands.\n- Table I and derive_costs.py are not touched here.",
+ "state": "needs",
+ "answer": ""
+}

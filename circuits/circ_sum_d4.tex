@@ -1,0 +1,9 @@
+% Multiplication on the d=4 qudit: SUM(b,b') = |b>|b'+b>
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{b}_{4}$}  & \gate[2]{\mathrm{SUM}} & \rstick{$\ket{b}_{4}$} \\
+\lstick{$\ket{b'}_{4}$} &                        & \rstick{$\ket{b+b'}_{4}$}
+\end{quantikz}
+\end{document}

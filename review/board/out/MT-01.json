@@ -1,0 +1,18 @@
+{
+ "id": "MT-01",
+ "kind": "edit",
+ "chapter": "Sec. II Qudits (compilation method)",
+ "file": "paper/main.tex",
+ "state": "drafting",
+ "flags": [
+  "number",
+  "script"
+ ],
+ "note": "Add a methods paragraph: how gates are compiled, how fidelity is defined and checked, and why the hardest permutations need all-layer multi-start optimization. Numbers in ⟨⟩ get filled from the verified recompile (CP-01).",
+ "why": "The paper never says how the compiled circuits were obtained or checked. The archive compiler adds layers one at a time from a near-identity start; for 𝔘_conj it stalls at F≈(25/27)² from 30 to 80 layers (review/adversarial/conj_trap/VERDICT.md: 53 of 56 seeds stuck, failure always on the cycle 4→25→8→23→4). Optimizing all layers jointly from random starts escapes it. Readers need this to reproduce the depths, and it explains why the new 𝔘_conj, inverse and Λ(V̄) numbers differ from the earlier data.",
+ "rev": 1,
+ "answer": "",
+ "order": 14,
+ "current": "\\label{fig:snap_displacement}\n\\end{figure}",
+ "proposed": "\\label{fig:snap_displacement}\n\\end{figure}\nIn order to compile a target unitary $U$ on the $d$ logical levels of a cavity, we simulate the mode on $d+8$ Fock levels, so that the circuit can use levels above $d-1$ while it acts, and we maximize the gate fidelity\n\\begin{equation}\n    F=\\frac{1}{d^2}\\left|\\mathrm{Tr}\\left(U^{\\dagger}PU_cP\\right)\\right|^2 \\, ,\n    \\label{eq:fidelity}\n\\end{equation}\nwhere $U_c$ is the compiled circuit and $P$ projects on the logical levels. Population left above level $d-1$ at the end of the circuit therefore counts as an error. Every circuit reported here was re-evaluated with 120 Fock levels, and its fidelity changed by less than $10^{-3}$, so the results do not rely on the truncation of the mode. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but fails on the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize all $N$ layers at once from ⟨16⟩ random starting points and keep the best circuit. This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=⟨26⟩$ rather than $N=⟨90⟩$."
+}

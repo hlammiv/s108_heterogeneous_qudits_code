@@ -1,0 +1,182 @@
+====================================================================================================
+1. Pieces: archive/recompiled target vs the unitary the decomposition needs
+====================================================================================================
+  UCONJ   N=27  target: equal                                    data: recompile_joint/circuits/uconj/L*.json (F recomputed from gates at 120 levels)
+          depths/F: 4:0.32797, 6:0.54503, 8:0.69932, 10:0.83535, 12:0.94319, 14:0.95925, 16:0.98467, 18:0.99692, 20:0.99934, 22:0.99992, 24:0.99993, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 34:1.00000, 36:1.00000, 38:1.00000, 40:1.00000, 45:1.00000, 50:1.00000, 60:1.00000
+  INV27   N=27  target: equal                                    data: recompile_joint/circuits/inv27/L*.json (F recomputed from gates at 120 levels)
+          depths/F: 4:0.30221, 6:0.46707, 8:0.64713, 10:0.71729, 12:0.90900, 14:0.94293, 16:0.97727, 18:0.99315, 20:0.99676, 22:0.99976, 24:0.99987, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 34:1.00000, 36:1.00000, 38:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 45:1.00000, 46:1.00000, 48:1.00000, 50:1.00000, 54:1.00000, 60:1.00000, 62:1.00000, 70:1.00000, 82:1.00000, 94:1.00000
+  INV4    N= 4  target: equal                                    data: archive circuits Calcolo_inversa/Calcolo inversa h ququart/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depths/F: 3:0.91603, 4:0.99873, 5:0.99977, 6:1.00000, 7:1.00000, 10:1.00000, 15:1.00000, 20:1.00000, 25:1.00000
+  MP      N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/MP/L*.json (F recomputed from gates at 120 levels); archive circuits Calcolo Multiplication gate/controlled by p/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 44, 45, 46, 48, 50, 54, 56, 58, 60, 64, 66, 68, 76, 84, 92, 104, 116]
+          depths/F: 2:0.14270, 3:0.20700, 4:0.36324, 5:0.44442, 6:0.52687, 7:0.63185, 8:0.67998, 9:0.74310, 10:0.80035, 11:0.81897, 12:0.88463, 13:0.93409, 14:0.95090, 15:0.95778, 16:0.96284, 17:0.97309, 18:0.97573, 19:0.98283, 20:0.99030, 22:0.99719, 24:0.99831, 26:0.99941, 28:0.99983, 30:0.99999, 32:1.00000, 34:1.00000, 36:1.00000, 38:1.00000, 40:1.00000, 44:1.00000, 45:1.00000, 46:1.00000, 48:1.00000, 50:1.00000, 54:1.00000, 56:1.00000, 58:1.00000, 60:1.00000, 64:1.00000, 66:1.00000, 68:1.00000, 76:1.00000, 84:1.00000, 92:1.00000, 104:1.00000, 116:1.00000
+  MQ      N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/MQ/L*.json (F recomputed from gates at 120 levels); archive circuits Calcolo Multiplication gate/controlle by q/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 32, 36, 40, 44, 48, 56, 64, 76, 88]
+          depths/F: 2:0.17295, 3:0.28777, 4:0.44502, 5:0.58912, 6:0.72842, 7:0.83734, 8:0.88219, 9:0.93476, 10:0.97507, 11:0.98574, 12:0.99637, 13:0.99825, 14:0.99969, 15:0.99991, 16:0.99998, 17:1.00000, 18:1.00000, 19:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 44:1.00000, 48:1.00000, 56:1.00000, 64:1.00000, 76:1.00000, 88:1.00000
+  MR      N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/MR/L*.json (F recomputed from gates at 120 levels); archive circuits Calcolo Multiplication gate/controlled by r/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 44, 45, 46, 48, 50, 54, 55, 56, 58, 60, 66, 70, 74, 78, 82, 86, 90, 102, 114]; archive [80, 100]
+          depths/F: 2:0.10188, 3:0.21005, 4:0.32949, 5:0.36236, 6:0.46947, 7:0.58412, 8:0.64887, 9:0.70908, 10:0.75818, 11:0.84737, 12:0.87629, 13:0.92564, 14:0.96350, 15:0.97527, 16:0.98075, 17:0.98510, 18:0.98918, 19:0.99398, 20:0.99664, 22:0.99858, 24:0.99978, 26:0.99989, 28:0.99997, 30:1.00000, 32:1.00000, 34:1.00000, 36:1.00000, 38:1.00000, 40:1.00000, 44:1.00000, 45:1.00000, 46:1.00000, 48:1.00000, 50:1.00000, 54:1.00000, 55:1.00000, 56:1.00000, 58:1.00000, 60:1.00000, 66:1.00000, 70:1.00000, 74:1.00000, 78:1.00000, 80:0.99906, 82:1.00000, 86:1.00000, 90:1.00000, 100:0.99916, 102:1.00000, 114:1.00000
+  X4      N= 4  target: equal (compiled here)                    data: analysis/resources/compiled/X4p1_L*.json (compile_powers.py, F recomputed at 120 levels)
+          depths/F: 1:0.00000, 2:0.34534, 3:0.79868, 4:0.98783, 5:0.99988, 6:0.99992, 7:0.99998, 8:1.00000
+  X4SQ    N= 4  target: equal                                    data: archive circuits Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depths/F: 3:0.00000, 4:0.93933, 5:0.09410, 6:0.99999
+  FFT_Z3  N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/FFT_Z3/L*.json (F recomputed from gates at 120 levels); archive circuits Calcolo_FFT_27/FFT_Z3/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 44, 45, 46, 48, 50, 54, 56, 58, 60, 66, 70, 72, 74, 80, 82, 90, 98, 110, 122]; archive [25, 35]
+          depths/F: 2:0.21816, 3:0.25003, 4:0.27782, 5:0.33902, 6:0.39699, 7:0.46363, 8:0.50847, 9:0.57747, 10:0.66076, 11:0.67825, 12:0.72655, 13:0.75956, 14:0.82306, 15:0.83599, 16:0.86555, 17:0.89948, 18:0.92355, 19:0.95020, 20:0.95832, 22:0.98008, 24:0.99254, 25:0.91811, 26:0.99887, 28:0.99939, 30:0.99994, 32:0.99997, 34:1.00000, 35:0.99552, 36:1.00000, 38:1.00000, 40:1.00000, 44:1.00000, 45:1.00000, 46:1.00000, 48:1.00000, 50:1.00000, 54:1.00000, 56:1.00000, 58:1.00000, 60:1.00000, 66:1.00000, 70:1.00000, 72:1.00000, 74:1.00000, 80:1.00000, 82:1.00000, 90:1.00000, 98:1.00000, 110:1.00000, 122:1.00000
+  T27     N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/T27/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/tw27/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 24, 30]; recompile_fft [40, 50, 60, 70, 75, 90, 100, 105, 110, 120]
+          depths/F: 2:0.44498, 3:0.60493, 4:0.77506, 5:0.87472, 6:0.94010, 7:0.98542, 8:0.99440, 9:0.99787, 10:0.99984, 11:0.99998, 12:0.99995, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 17:1.00000, 18:1.00000, 19:1.00000, 20:1.00000, 24:1.00000, 30:1.00000, 40:0.99999, 50:0.99999, 60:0.99999, 70:0.99999, 75:0.99999, 90:0.99999, 100:1.00000, 105:1.00000, 110:1.00000, 120:1.00000
+  DFT27   N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/DFT27/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/dft27/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 26, 28, 30, 32, 34, 36, 40, 45, 50, 60, 70, 75, 80]; recompile_fft [5, 58, 59, 65]
+          depths/F: 2:0.82373, 3:0.92823, 4:0.97707, 5:0.99485, 6:0.99882, 7:0.99988, 8:0.99999, 9:1.00000, 10:1.00000, 11:1.00000, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 17:1.00000, 18:1.00000, 19:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 34:1.00000, 36:1.00000, 40:1.00000, 45:1.00000, 50:1.00000, 58:1.00000, 59:1.00000, 60:1.00000, 65:1.00000, 70:1.00000, 75:1.00000, 80:1.00000
+  T54     N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/tw54/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/tw54/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_joint [2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 24, 26, 28, 30, 32, 36, 40, 42, 44, 46, 50, 54, 60]; recompile_fft [6, 8]
+          depths/F: 2:0.31146, 3:0.62681, 4:0.80000, 5:0.89765, 6:0.95830, 7:0.98268, 8:0.99627, 9:0.99927, 10:0.99996, 11:0.99999, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
+  H54     N= 4  target: equal                                    data: archive circuits Calcolo_FFT_54/dft (on ququart: Hadamard)/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depths/F: 1:0.50000, 2:0.50000, 3:0.50000, 4:0.99939, 5:0.99987, 6:1.00000, 8:1.00000
+  HS      N= 4  target: equal                                    data: archive circuits Calcolo_FFT_108/dft ququart gate hadamard/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
+          depths/F: 1:0.72144, 2:0.94650, 3:0.99858, 4:0.99994, 5:1.00000, 6:1.00000, 8:1.00000, 10:1.00000, 20:1.00000
+  LU      N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/LU/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/U/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_fft [1]; recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 24, 26, 28, 30, 32, 36, 40, 42, 44, 46, 50, 54, 60]
+          depths/F: 1:0.49706, 2:0.66396, 3:0.80034, 4:0.90937, 5:0.96895, 6:0.98851, 7:0.99544, 8:0.99957, 9:0.99977, 10:0.99993, 11:0.99999, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
+  LV      N=27  target: equal                                    data: recompile_joint/circuits/LV/L*.json (F recomputed from gates at 120 levels)
+          depths/F: 2:0.80695, 3:0.85290, 4:0.90155, 5:0.93810, 6:0.97303, 7:0.99059, 8:0.99514, 9:0.99810, 10:0.99989, 11:0.99999, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
+  LVB     N=27  target: equal                                    data: recompile_joint/circuits/LVB/L*.json (F recomputed from gates at 120 levels)
+          depths/F: 2:0.81618, 3:0.87611, 4:0.89481, 5:0.96248, 6:0.97948, 7:0.98792, 8:0.99210, 9:0.99902, 10:0.99974, 11:0.99987, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
+  CUCONJ  N=108  target: equal                                    data: recompile_joint/circuits/cuconj/L*.json (F recomputed from gates at 120 levels)
+          depths/F: 4:0.52484, 6:0.69528, 8:0.82548, 10:0.89699, 12:0.94157, 14:0.97644, 16:0.98686, 18:0.99487, 20:0.99849, 22:0.99971, 24:0.99994, 26:0.99998, 28:1.00000, 30:1.00000, 32:1.00000, 34:1.00000, 36:1.00000, 38:1.00000, 40:1.00000, 44:1.00000, 45:1.00000, 46:1.00000, 49:1.00000, 50:1.00000, 52:1.00000, 53:1.00000, 60:1.00000, 61:1.00000
+
+====================================================================================================
+2. Group formulas in the text
+====================================================================================================
+  h^-1 = w^{2p+qr} C^{2q} E^{2r}   (Sec. IV.B, Fig. 9 caption)       True
+  h^-1 = w^{-p-qr} C^{-q} E^{-r}   (Eqs. after Fig. 7)               False
+  h^-1 via circ_uinv_d27 D020,D200,PT,D002 -> (2p+2qr,2q,2r)         False
+  V h V^-1 = w^{p+2qr} C^{2r} E^q  (= circ_uconj)                    True
+  V^-1 h V = w^{p+2qr} C^r E^{2q} (= circ_uconj_inv)                 True
+  h h_prime = w^{p+p_prime+r q_prime} ... (correct form)             True
+  h h_prime = w^{p+p_prime+r_prime q} ... (Sec. V text, Fig. 13 caption) False
+
+====================================================================================================
+3. U_-1 |g> = |g^-1>  on (a,b)
+====================================================================================================
+  decomposition: U^-1_27(a); U_conj^-1(a | b0=1); U_conj^-2 = 2 x U_conj^-1 (a | b1=1); [phase fix]; U^-1_4(b)
+  equals U_-1 exactly: True   with compiled phases + fixes: True
+  copies: {'INV27': 1, 'UCONJ': 3, 'INV4': 1}   exact SNAP layers: 1 (phase fixes [1, 0])
+  joint form (paper Fig. circ_inverse_full): U^-1_27(a); C U_conj^-1 = sum_b |b><b| (x) U_conj^-b (one joint circuit, inverted); U^-1_4(b)
+  equals U_-1 exactly: True   with compiled phases + fixes: True
+  copies: {'INV27': 1, 'CUCONJ': 1, 'INV4': 1}   exact SNAP layers: 0 (phase fixes [0])   <- used for Table I
+  paper figure, U_conj^b with U_conj = V h V^-1 (paper)                 : equals U_-1: False
+  paper figure, U_conj^b with U_conj = V^-1 h V (archive 'coniugata')   : equals U_-1: True
+  -> with g = h V^s, g^-1 = U_conj^-s(h^-1) V^-s.  The figure needs U_conj^-b (or the archive's V^-1 h V convention).
+     Single-level controls (b = 1, 2, 3 separately) would need 4 conjugation copies instead of 3.
+
+====================================================================================================
+4. U_x |g>|g'> = |g>|g g'>  on (a,b,a',b')  [11664 states]
+====================================================================================================
+  g g' = h V^s h' V^s' = [h . U_conj^s(h')] V^{s+s'}:
+  U_conj(a'|b0=1); U_conj^2 = 2 x U_conj (a'|b1=1); M_r(a'|r=1), M_r^-1(a'|r=2); M_q, M_q^-1 (q=1,2);
+  M_p, M_p^-1 (p=1,2); X_4(b'|b0=1); X_4^2(b'|b1=1); [phase fix on a and b]   (M_r must act before M_q)
+  equals U_x exactly: True   with compiled phases + fixes: True
+  copies: {'UCONJ': 3, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2
+  joint form: C U_conj (a' | value of b, one joint circuit) instead of the 3 controlled copies: equals U_x: True   with compiled phases + fixes: True
+  copies: {'CUCONJ': 1, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2   <- used for Table I
+  same pieces with M_q before M_r: equals U_x: False
+  paper Fig. (circ_mult_full: U_conj^-b' on the CONTROL a, then U_x^27, U_x^4): = U_x: False; = |g>|g'g>: False
+  -> it changes the control register a and never restores it; the conjugation must act on the target a'.
+  -> the archive piece shift_ba_dc = (01)(23) is XOR on two bits, not addition in Z4: SUM on |b>_4 needs +1 (X_4)
+     and +2 (cd_ab). X_4 has no archive data; compiled here. relation(ba_dc target, X_4) = WRONG
+
+====================================================================================================
+5. U_F on (a,b): stages of the paper's Figs. (fft_delta27/54/sigma108), corrected as in uf_assembly_check.py
+====================================================================================================
+  FFT_Z3, T_D27, DFT_D27 (a); Phi_D27 (SNAP a); T_D54 (a | b1=1); [fix]; H on b1; Phi_D54 (SNAP a | b1=1);
+  Lambda(S) = diag(1,1,1,i) (SNAP b); Lambda(U), Lambda(V), Lambda(Vbar) (a | b0=1); [fix]; H on b0; CZ (SNAP b)
+  with compiled phases + fixes = ideal product: True   (Lambda(V), Lambda(Vbar) archive targets V, Vbar differ from the needed iV, iVbar by a diagonal: absorbed in the fix)
+  U_F block-diagonalizes L_g and R_g for all 108 g into 1x4, 3x24, 4x8: True
+  copies: {'FFT_Z3': 1, 'T27': 1, 'DFT27': 1, 'T54': 1, 'H54': 1, 'LU': 1, 'LV': 1, 'LVB': 1, 'HS': 1}   exact SNAP layers: 6 (stage SNAPs 4, phase fixes [1, 1, 0])
+  U_F^dag: the same pieces inverted in reverse order: same copies and depths.
+
+====================================================================================================
+6. U_phase (paper Sec. VIII) and the kinetic term U_F^dag U_phase U_F
+====================================================================================================
+  4 SNAPs on a controlled by b = 0..3 (paper's form):  U_F^dag U_phase U_F = e^(-18 i th) e^(+i th H_E): True   exact layers: 4
+  counted as 1 joint-SNAP layer (4 if only value-controlled single-cavity SNAPs are available)
+
+====================================================================================================
+7. U_Tr(th)|g> = e^{i th Re Tr g}|g>: four SNAPs on |a> controlled by b = 0..3 (exact, no ancilla)
+====================================================================================================
+  = diag(e^(i th Re Tr g)) on all 108 g: True   compiled copies: {}   exact layers: 4   (the X_7 ancilla scheme and its pieces are no longer used)
+  counted as 1 joint-SNAP layer (4 if only value-controlled single-cavity SNAPs are available)
+
+====================================================================================================
+8. Lamm:2019bik Fig. 1 plaquette circuit, on Sigma(36x3) (random 20000 link configurations)
+====================================================================================================
+  registers restored and phase = Re Tr(U13^-1 U34^-1 U24 U12): True;  primitives per plaquette: {'U_-1': 6, 'U_x': 6, 'U_Tr': 1}
+  kinetic term (Eq. 12): U_F U_phase U_F^dag on every link.
+
+====================================================================================================
+9. Table I: min layers with sum_i (1 - F_i) <= eps over all compiled copies of the primitive
+====================================================================================================
+  primitive                          copies per primitive
+  U_-1                               {'INV27': 1, 'CUCONJ': 1, 'INV4': 1} + 0 exact SNAP layers
+  U_x                                {'CUCONJ': 1, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1} + 2 exact SNAP layers
+  U_F                                {'FFT_Z3': 1, 'T27': 1, 'DFT27': 1, 'T54': 1, 'H54': 1, 'LU': 1, 'LV': 1, 'LVB': 1, 'HS': 1} + 6 exact SNAP layers
+  U_phase                            {} + 1 exact SNAP layers
+  U_Tr                               {} + 1 exact SNAP layers
+
+  primitive                          eps=0.1       eps=0.01      eps=0.001      provisional pieces
+  U_-1                               32            42            49             -
+  U_x                                121           151           173            -
+  U_F                                73            90            103            -
+  U_phase                            1             1             1              -
+  U_Tr                               1             1             1              -
+  paper Table I (current main.tex): U_-1 88/104/145, U_x 154/473/702, U_F 221/267/313, U_Tr 4/4/4
+  U_-1 (3 x U_conj ctrl on b0, b1)   67            82            94             (alternative, not used)
+  U_x (3 x U_conj ctrl on b0, b1)    159           191           218            (alternative, not used)
+  choices at eps = 0.1:
+    U_-1                               1xCUCONJ@14, 1xINV27@14, 1xINV4@4  sum(1-F)=0.0819
+    U_x                                1xCUCONJ@14, 2xMP@20, 2xMQ@12, 2xMR@15, 1xX4@5, 1xX4SQ@6  sum(1-F)=0.0998
+    U_F                                1xDFT27@5, 1xFFT_Z3@19, 1xH54@4, 1xHS@3, 1xLU@6, 1xLV@7, 1xLVB@7, 1xT27@8, 1xT54@8  sum(1-F)=0.0993
+  choices at eps = 0.01:
+    U_-1                               1xCUCONJ@20, 1xINV27@18, 1xINV4@4  sum(1-F)=0.0096
+    U_x                                1xCUCONJ@22, 2xMP@22, 2xMQ@14, 2xMR@22, 1xX4@5, 1xX4SQ@6  sum(1-F)=0.0095
+    U_F                                1xDFT27@6, 1xFFT_Z3@26, 1xH54@4, 1xHS@3, 1xLU@8, 1xLV@9, 1xLVB@9, 1xT27@10, 1xT54@9  sum(1-F)=0.0085
+  choices at eps = 0.001:
+    U_-1                               1xCUCONJ@22, 1xINV27@22, 1xINV4@5  sum(1-F)=0.0008
+    U_x                                1xCUCONJ@24, 1xMP@28, 1xMP@30, 2xMQ@15, 2xMR@24, 1xX4@5, 1xX4SQ@6  sum(1-F)=0.0010
+    U_F                                1xDFT27@7, 1xFFT_Z3@30, 1xH54@5, 1xHS@4, 1xLU@10, 1xLV@10, 1xLVB@10, 1xT27@11, 1xT54@10  sum(1-F)=0.0009
+
+====================================================================================================
+10. One Trotter step (Lamm:2019bik): per link U_F + U_phase + U_F^dag; per plaquette 6 U_-1 + 6 U_x + 1 U_Tr
+====================================================================================================
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.1   : 1941 layers  (compiled 1876 + exact 65, sum(1-F) = 0.0994)
+     choice: 12xCUCONJ@20, 8xDFT27@7, 8xFFT_Z3@26, 8xH54@4, 8xHS@4, 6xINV27@22, 6xINV4@5, 8xLU@8, 8xLV@10, 8xLVB@10, 12xMP@22, 12xMQ@14, 12xMR@22, 8xT27@10, 8xT54@10, 6xX4@5, 6xX4SQ@6
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.01  : 2220 layers  (compiled 2155 + exact 65, sum(1-F) = 0.0099)
+     choice: 12xCUCONJ@24, 8xDFT27@8, 8xFFT_Z3@30, 8xH54@6, 8xHS@4, 6xINV27@22, 6xINV4@6, 8xLU@10, 8xLV@11, 8xLVB@12, 6xMP@28, 6xMP@30, 11xMQ@15, 1xMQ@16, 12xMR@24, 8xT27@11, 8xT54@10, 6xX4@5, 6xX4SQ@6
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.001 : 2461 layers  (compiled 2396 + exact 65, sum(1-F) = 0.0010)
+     choice: 6xCUCONJ@26, 6xCUCONJ@28, 8xDFT27@8, 8xFFT_Z3@34, 8xH54@6, 8xHS@5, 6xINV27@26, 6xINV4@6, 8xLU@11, 8xLV@11, 8xLVB@12, 12xMP@30, 12xMQ@17, 12xMR@30, 8xT27@11, 8xT54@11, 6xX4@8, 6xX4SQ@6
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.1   : 1545 layers  (compiled 1506 + exact 39, sum(1-F) = 0.0992)
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.01  : 1772 layers  (compiled 1733 + exact 39, sum(1-F) = 0.0099)
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.001 : 1976 layers  (compiled 1937 + exact 39, sum(1-F) = 0.0010)
+  coauthor's counts {U_-1 6, U_x 12, U_F 2, U_Tr 1} with these decompositions, budget 0.1: 2338
+  paper: 15063;  coauthor notebook's own choice: 14583 (analysis/table1_from_minimization.py)
+  per link   (U_F + U_phase + U_F^dag)       eps=0.1: 160  eps=0.01: 186  eps=0.001: 213
+  per plaquette (6 U_-1 + 6 U_x + U_Tr)      eps=0.1: 1153  eps=0.01: 1329  eps=0.001: 1494
+
+provisional pieces (target not yet the needed unitary): 
+
+====================================================================================================
+11. Reproducing the paper's Table I and 15063 from the coauthor's own data
+====================================================================================================
+  rule used below: each piece at its smallest depth with 1-F <= eps on its own (no shared budget)
+  U_-1  pieces (U_conj, U^-1_27, U^-1_4) x (1,1,1): [np.int64(98), np.int64(104), np.int64(145)]   paper 88/104/145
+        = the commented-out rows (60,70,90)+(25,30,50)+(3,4,5) = 88/104/145; but U_conj at 60 layers has 1-F = 0.143 > 0.1
+  U_x   pieces (ctrl p,q,r, cd_ab, ba_dc, U_conj^-1) x (1,1,1,2,2,4): [np.int64(154), np.int64(475), np.int64(702)]   paper 154/473/702 (0.01 entry is 2 lower: one shift piece taken at a depth with 1-F > 0.01)
+  U_Tr  X_7 depths: notebook arrays [np.int64(4), np.int64(7), np.int64(8)] (no 5, 6), plotted/archive data [4, 6, 8];  36 L + 1 = [145, 217, 289]  paper 145/217/289
+        i.e. 36 X_7 in total, not 72 compute + 72 uncompute; and each value-controlled X_7^k counted as one X_7
+  U_F   no copy vector with plausible counts reproduces 221/267/313 (exhaustive search, copies 0..3 per stage); the row equals 129 + 23 L with the same L = [4, 6, 8] as the trace row
+  15063: the notebook's printed choice gives sum w n = 14583, sum w (1-F) = 0.09998785.  15063 is not a reachable total
+        of these weights and depths at all: False
+  trace weight 144 (72 + 72 controlled X_7 (text)): the notebook's chosen set has sum w (1-F) = 0.2929 > 0.1
+  trace weight 622 (the same, counted as single +1 shifts (Table II labels)): the notebook's chosen set has sum w (1-F) = 0.9378 > 0.1

@@ -1,0 +1,53 @@
+# Built by plots/data/build_fft_csvs.py on 2026-12-11; do not edit by hand, rerun the script.
+# fidelity = F = (|Tr(T^dag V[:N,:N])|/N)^2 of the stored circuit, recomputed from its gate list (plots/data/fast_circuit.py)
+#   at 120 Fock levels (physical cavity; SNAP phases 0 above the stored N+8); plots show 1-F. F_stored column = F at N+8 (diagnostic).
+# Targets: the CORRECTED stages (analysis/uf_assembly_check.py, review/adversarial/fft/VERDICT.md), rebuilt in the script.
+# source = circuit that gives the best F at that depth: recompile_fft (Denis's compiler and settings, corrected target,
+#   seed 0; 'seed 1' = recompile_fft/circuits_seeds), recompile_joint (multi-restart compiler, card CP-01),
+#   Denis archive (his own circuits; used only where his stored target equals the correct one, at his plotted depths),
+#   Denis archive+SNAP phase fix (Lambda(V), Lambda(Vbar) only: his target = correct target times a diagonal, so his
+#   circuit with that diagonal added to its last SNAP is a circuit for the correct target at the same depth and F).
+# dft: DFT_Delta(54): H on b_hi of |b>_4. Candidates from Denis archive, recompile_joint; plotted points from recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 3/4/4.
+# twiddle: T_Delta(54): q -> -q, and r -> -r iff p = 0. Candidates from recompile_fft, recompile_joint; plotted points from recompile_fft, recompile_joint. First depth with 1-F <= 0.1/0.01/0.001: 6/8/9.
+series,n_gates,fidelity,source,F_stored
+dft,1,0.4999999999999996,recompile_joint,0.5000000000000002
+dft,2,0.7806099331528729,recompile_joint,0.7816011756537437
+dft,3,0.9787737959414071,recompile_joint,0.9787738580453249
+dft,4,0.9993869528899471,recompile_joint,0.9993869539241413
+dft,5,0.9999963779415135,recompile_joint,0.9999963780525496
+dft,6,0.9999998015582919,recompile_joint,0.9999998015729222
+dft,7,0.999999999990026,recompile_joint,0.9999999999908016
+dft,8,0.9999999999900153,recompile_joint,0.9999999999570259
+dft,9,0.9999999999900293,recompile_joint,0.9999999999626787
+dft,10,0.9999999999900053,recompile_joint,0.9999999998457361
+twiddle,2,0.3114583460607637,recompile_joint,0.3114583460648848
+twiddle,3,0.6268131790806974,recompile_joint,0.6268131811587502
+twiddle,4,0.8000043775665285,recompile_joint,0.8000047929369162
+twiddle,5,0.8976535001039926,recompile_joint,0.8976699141476968
+twiddle,6,0.9582969613234167,recompile_fft,0.9583032500185039
+twiddle,7,0.9826802812736645,recompile_joint,0.9826856096422729
+twiddle,8,0.9962683037732223,recompile_fft,0.9962687254452494
+twiddle,9,0.999271541566165,recompile_joint,0.9992713161699998
+twiddle,10,0.9999624294850226,recompile_joint,0.9999624059251636
+twiddle,11,0.9999925251176224,recompile_joint,0.9999925058944893
+twiddle,12,0.9999994128373655,recompile_joint,0.9999993707424175
+twiddle,13,0.9999999730393161,recompile_joint,0.9999999726349134
+twiddle,14,0.9999999992496489,recompile_joint,0.9999999992128865
+twiddle,15,0.9999999961811126,recompile_joint,0.999999995725805
+twiddle,16,0.9999999995361188,recompile_joint,0.9999999995132247
+twiddle,18,0.9999999998720261,recompile_joint,0.9999999998539186
+twiddle,20,0.9999999998191518,recompile_joint,0.9999999997896489
+twiddle,22,0.9999999994039215,recompile_joint,0.9999994320762502
+twiddle,24,0.9999999991154693,recompile_joint,0.9999998177608734
+twiddle,26,0.9999999997696076,recompile_joint,0.999999981844579
+twiddle,28,0.9999999998266302,recompile_joint,0.9999998835649978
+twiddle,30,0.999999999611102,recompile_joint,0.9999997853745792
+twiddle,32,0.9999999996469069,recompile_joint,0.9999996252788244
+twiddle,36,0.9999999999469837,recompile_joint,0.9999999505927016
+twiddle,40,0.9999999995094926,recompile_joint,0.9999995607172211
+twiddle,42,0.9999999999141895,recompile_joint,0.9999999276289115
+twiddle,44,0.9999999999079596,recompile_joint,0.9999999244520311
+twiddle,46,0.9999999998941478,recompile_joint,0.999999917895478
+twiddle,50,0.9999999998825428,recompile_joint,0.9999999110880728
+twiddle,54,0.9999999998849154,recompile_joint,0.9999999120851136
+twiddle,60,0.9999999998602727,recompile_joint,0.9999999007729625

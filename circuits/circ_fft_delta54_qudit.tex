@@ -1,0 +1,9 @@
+% Delta(54) FFT on |a>_27 |b>_4
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$} & \gate[style={fill=flaggray!15}]{\mathrm{FFT}_{\Delta(27)}} & \gate[style={fill=vermil!30}]{T_{\Delta(54)}} & & \gate[2,style={fill=oiyellow!40}]{\Phi_{\Delta(54)}} & \\
+\lstick{$\ket{b}_{4}$}  & & \bitctrl{b_1{=}1}\wire[u][1]{q} & \gate[style={fill=blugrn!30}]{\mathrm{DFT}_{\Delta(54)}} & &
+\end{quantikz}
+\end{document}

@@ -1,0 +1,50 @@
+{
+ "TB-03r3": [
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{-1} $ & 88 & 104 & 145     \\\\\n\n\\hline\n$ \\mathfrak{U}_{\\times} $ & 154 &  473 & 702 \\\\\n\\hline\n$ \\mathfrak{U}_{F} $ & 221 & 267 & 313 \\\\\n\\hline\n$ \\mathfrak{U}_{Tr} $ & 4 & 4 & 4    \\\\\n\\hline\\hline\n\\end{tabular}\n\\caption{Gate cost}",
+   "new": "$ \\mathfrak{U}_{-1} $ & 32 & 44 & 56 \\\\\n\\hline\n$ \\mathfrak{U}_{\\times} $ & 125 & 163 & 239 \\\\\n\\hline\n$ \\mathfrak{U}_{F} $ & 74 & 98 & 128 \\\\\n\\hline\n$ \\mathfrak{U}_{\\rm phase} $ & 4 & 4 & 4 \\\\\n\\hline\n$ \\mathfrak{U}_{Tr} $ & 4 & 4 & 4 \\\\\n\\hline\\hline\n\\end{tabular}\n\\caption{Number of SNAP--displacement layers of each primitive gate when the infidelities of all its compiled pieces add up to at most the value in the header, $\\sum_i(1-F_i)\\le\\epsilon$. Fidelities are evaluated in a 120-level cavity. $\\mathfrak{U}_{\\rm phase}$ and $\\mathfrak{U}_{Tr}$ consist of SNAP gates only and are exact.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "We have computed the number of layers decomposing each of these blocks of gates for different values of the infidelity, and summing them up for the four generalized gates we obtain the results in \\cref{tab:data}.\nFinally, we have estimated the total resource cost in terms of number of layers of SNAP and displacement gates. We have evaluated for $ \\epsilon=0.1 $ a number of 15063 layers  of Snap and Displacement gates for a real time simulation.",
+   "new": "For each primitive we choose the depth of every compiled piece such that the total number of layers is minimal while the infidelities of all its pieces add up to at most $\\epsilon$, $\\sum_i(1-F_i)\\le\\epsilon$. This gives the results in \\cref{tab:data}.\nFinally, we have estimated the cost of one Trotter step. Following Ref.~\\cite{Lamm:2019bik}, each plaquette requires six $\\mathfrak{U}_{-1}$, six $\\mathfrak{U}_\\times$ and one $\\mathfrak{U}_{Tr}$, and each link requires $\\mathfrak{U}_F$, $\\mathfrak{U}_{\\rm phase}$ and $\\mathfrak{U}_F^\\dagger$. Applying the same rule to all the compiled pieces, one plaquette costs 1239 (1719) layers for $\\epsilon=0.1$ ($0.01$), and one link costs 165 (219, 320) layers for $\\epsilon=0.1$ ($0.01$, $0.001$). On a periodic lattice in 2+1 dimensions, with two links and one plaquette per site, a Trotter step costs 1697 (2455) layers per site for $\\epsilon=0.1$ ($0.01$) per site. A budget of $\\epsilon=10^{-3}$ per site cannot be reached with the present circuits: even the best circuit for each piece gives $\\sum_i(1-F_i)=2.5\\times10^{-3}$, and the largest contribution comes from the twelve multiplication pieces controlled by $p$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "; these are the three rows under $\\mathfrak{U}_{-1}$ in \\cref{tab:data}.}",
+   "new": "; their compiled costs add up to the $\\mathfrak{U}_{-1}$ row of \\cref{tab:data}.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The most costly gate is the Fourier transform in our case, which is in agreement with other constructions.",
+   "new": "The most costly gate is the multiplication gate $\\mathfrak{U}_\\times$, followed by the Fourier transform."
+  }
+ ],
+ "MT-01r2": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\label{fig:snap_displacement}\n\\end{figure}",
+   "new": "\\label{fig:snap_displacement}\n\\end{figure}\nIn order to compile a target unitary $U$ on the $d$ logical levels of a cavity, we alternate displacements with SNAP gates whose phases act on the lowest $d+8$ Fock levels, and we maximize the gate fidelity\n\\begin{equation}\n    F=\\frac{1}{d^2}\\left|\\mathrm{Tr}\\left(U^{\\dagger}PU_cP\\right)\\right|^2 \\, ,\n    \\label{eq:fidelity}\n\\end{equation}\nwhere $U_c$ is the compiled circuit acting on the cavity and $P$ projects on the logical levels. Population left above level $d-1$ at the end of the circuit therefore counts as an error. All fidelities reported in this paper are evaluated with the circuit acting on 120 Fock levels, which agrees with 200 levels to $10^{-6}$. During the optimization we compute $F$ on 48 levels, which agrees with 120 levels to about $1\\%$ in $1-F$, and we add a small penalty on population in the highest levels. Truncating the mode at $d+8$ levels instead overestimates $F$: the optimizer then finds circuits that rely on the truncation, and their infidelity in the full cavity is several times larger. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but fails on the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize all $N$ layers at once from 16 random starting points and keep the best circuit. Deeper circuits are then started from the best shallower one, with near-identity layers inserted. This reaches $1-F\\le10^{-3}$ for $\\Uc$ at $N=26$ rather than $N=90$."
+  }
+ ],
+ "EN-01r3": [
+  {
+   "file": "paper/main.tex",
+   "old": "the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .",
+   "new": "the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .\nFor two cavities we will also use the joint SNAP\n\\begin{equation}\n    S(\\vec\\theta)=\\sum_{a=0}^{d_a-1}\\sum_{b=0}^{d_b-1} e^{i\\theta_{a,b}}\\ket{a}\\bra{a}\\otimes\\ket{b}\\bra{b} \\, ,\n    \\label{eq:joint_snap}\n\\end{equation}\nwhose phases depend on the Fock numbers of both modes. A SNAP on one cavity controlled by the value of the other is the special case $\\theta_{a,b}=\\theta_a\\delta_{b,b_0}$. Alternating joint SNAPs with displacements $D(\\alpha_k)$ on the first cavity produces $\\sum_b\\ket{b}\\bra{b}\\otimes U_b$, so a gate controlled by the value of the second cavity can be compiled as a single circuit in which the four $U_b$ share the displacements. This requires an ancilla transmon dispersively coupled to both cavities, with cross-Kerr shifts large enough to resolve every pair $(a,b)$; we assume this throughout."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The control register $\\ket{g}$ is not changed.",
+   "new": "The control register $\\ket{g}$ is not changed. The first step, $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$, can be compiled either as three value-controlled powers $\\Uc$, $\\Uc^2$ and $\\Uc^{-1}$, which costs four compiled copies of $\\Uc$, or as a single circuit with the joint SNAP of \\cref{eq:joint_snap}. The second option reaches $1-F\\le10^{-3}$ at $N=24$ layers, compared with $4\\times26=104$ for the first."
+  }
+ ],
+ "PL-01r2": [
+  {
+   "file": "paper/main.tex",
+   "old": "pieces of the generalized inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, and $U^{-1}_{d=4}$ on $\\ket{b}_4$.}",
+   "new": "pieces of the generalized inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, $U^{-1}_{d=4}$ on $\\ket{b}_4$, and $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$ compiled as a single circuit whose SNAP phases depend on $b$ (fidelity over all 108 states).}"
+  }
+ ]
+}

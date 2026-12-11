@@ -1,0 +1,34 @@
+{
+ "NU-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "one Trotter step costs 1941, 2226 and 2463 layers",
+   "new": "one Trotter step costs 1941, 2220 and 2461 layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "one link 160 (186, 214) layers",
+   "new": "one link 160 (186, 213) layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "a Trotter step costs 1545 (1774, 1978) layers per site",
+   "new": "a Trotter step costs 1545 (1772, 1976) layers per site"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "with its four links (1941, 2226, and 2463 layers)",
+   "new": "with its four links (1941, 2220, and 2461 layers)"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "requires 1941, 2226, and 2463 layers",
+   "new": "requires 1941, 2220, and 2461 layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "1.5~$\\mu$s (simulated~\\cite{You:2025efu}) & 3.0 & 3.5 & 3.8 \\\\",
+   "new": "1.5~$\\mu$s (simulated~\\cite{You:2025efu}) & 3.0 & 3.4 & 3.8 \\\\"
+  }
+ ]
+}

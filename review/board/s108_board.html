@@ -1,0 +1,451 @@
+<title>Sigma(36x3) Paper Markup</title>
+<meta name="claude:search" content="A review board for a physics paper draft. Each card shows one proposed text change with the current and proposed LaTeX side by side, and the reader accepts, rejects, defers or comments on it. Tabs filter the cards by status, like an editorial markup queue.">
+<meta name="claude:search" content="A review board of markup cards for a physics paper draft. Each card shows a reviewer note, the current LaTeX, a proposed change with word-level differences, and the reason, with Accept, Reject, Later and Comment buttons. Filters by state and section. Similar to a code-review queue or an editorial issue tracker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
+<style>
+/* Layout: one reading column of margin-note cards under a sticky filter bar, like working through a marked-up PDF. */
+:root {
+  --bg: #f3f5f7; --surface: #ffffff; --fg: #1b2530; --muted: #5c6b7a; --line: #d7dee5;
+  --accent: #0b5fa5; --accent-fg: #ffffff; --accent-soft: #e2eef8;
+  --note: #fff4c2; --note-fg: #4d3f00;
+  --del-bg: #fbe0dd; --del-fg: #8e1f14; --ins-bg: #d9f2df; --ins-fg: #125c2a;
+  --warn: #9a5b00; --warn-bg: #fdefd5; --ok: #17693a; --ok-bg: #dcf3e4; --bad: #8e1f14; --bad-bg: #fbe0dd;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+  --serif: "Newsreader", Georgia, serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12181e; --surface: #1b232b; --fg: #e4e9ee; --muted: #9aa8b5; --line: #2e3a45;
+  --accent: #6db3ee; --accent-fg: #0d1a26; --accent-soft: #1d3346;
+  --note: #3d3512; --note-fg: #f5e6a6;
+  --del-bg: #4a211c; --del-fg: #ffb9b0; --ins-bg: #173d25; --ins-fg: #a9ecbf;
+  --warn: #f0bc6d; --warn-bg: #40300f; --ok: #8fe0ad; --ok-bg: #173d25; --bad: #ffb9b0; --bad-bg: #4a211c;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12181e; --surface: #1b232b; --fg: #e4e9ee; --muted: #9aa8b5; --line: #2e3a45;
+  --accent: #6db3ee; --accent-fg: #0d1a26; --accent-soft: #1d3346;
+  --note: #3d3512; --note-fg: #f5e6a6;
+  --del-bg: #4a211c; --del-fg: #ffb9b0; --ins-bg: #173d25; --ins-fg: #a9ecbf;
+  --warn: #f0bc6d; --warn-bg: #40300f; --ok: #8fe0ad; --ok-bg: #173d25; --bad: #ffb9b0; --bad-bg: #4a211c;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.bar .wrap { padding-block: 10px; display: flex; flex-direction: column; gap: 8px; }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; }
+#status { color: var(--muted); font-size: 13px; min-width: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+button, select { font: 500 13px/1.2 var(--sans); border-radius: 5px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 6px 10px; cursor: pointer; }
+button:hover { border-color: var(--accent); }
+button:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tab[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--fg); }
+.tab b { font-weight: 600; font-variant-numeric: tabular-nums; margin-left: 3px; }
+#sendBtn, #newPill { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+main.wrap { padding-block: 16px 64px; display: flex; flex-direction: column; gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.head .where { min-width: 0; }
+.id { font: 500 12px var(--mono); }
+.pill { font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--fg); white-space: nowrap; }
+.pill.needs { background: var(--note); color: var(--note-fg); }
+.pill.ok { background: var(--ok-bg); color: var(--ok); }
+.pill.bad { background: var(--bad-bg); color: var(--bad); }
+.pill.flag { background: var(--warn-bg); color: var(--warn); }
+.note { background: var(--note); color: var(--note-fg); font: italic 400 16px/1.4 var(--serif); padding: 7px 11px; border-radius: 4px; overflow-wrap: anywhere; white-space: pre-wrap; }
+.note small { display: block; font: 12px var(--sans); opacity: .8; margin-top: 3px; }
+.answer, .why { overflow-wrap: anywhere; max-width: 72ch; white-space: pre-wrap; }
+.why.blocks { white-space: normal; display: flex; flex-direction: column; gap: 8px; }
+.why.blocks p { margin: 0; }
+.why.blocks ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.why.blocks h4 { margin: 4px 0 0; font-size: 13px; font-weight: 600; }
+.opts { display: flex; flex-direction: column; gap: 8px; max-width: 72ch; }
+.opt { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; display: flex; flex-direction: column; gap: 4px; }
+.opt.rec { border-color: var(--ok); }
+.opt .ot { font-weight: 600; }
+.opt .ot .k { font: 500 12px var(--mono); margin-right: 6px; }
+.opt.chosen { background: var(--ok-bg); }
+.label { font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.diff { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+.diff > div { min-width: 0; }
+.tex { font: 12.5px/1.55 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 8px 10px; max-height: 340px; overflow: auto; }
+del { background: var(--del-bg); color: var(--del-fg); text-decoration: line-through; }
+ins { background: var(--ins-bg); color: var(--ins-fg); text-decoration: none; }
+math { font-size: 1.12em; }
+.tex math { font-size: 1.2em; }
+.empty { color: var(--muted); font-style: italic; }
+.preview { display: block; width: 100%; max-width: 760px; background: #ffffff; border: 1px solid var(--line); border-radius: 4px; padding: 6px; box-sizing: border-box; }
+details { font-size: 13px; color: var(--muted); }
+details .prev { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.actions .msg { font-size: 13px; color: var(--muted); }
+.act-accept { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+.act-reject { color: var(--bad); }
+.composer { display: flex; flex-direction: column; gap: 6px; flex-basis: 100%; }
+textarea { font: 14px/1.45 var(--sans); width: 100%; min-height: 76px; resize: vertical; padding: 7px 9px; border: 1px solid var(--line); border-radius: 5px; background: var(--bg); color: var(--fg); box-sizing: border-box; }
+.notice { font-size: 13px; color: var(--warn); }
+.intro { color: var(--muted); max-width: 66ch; padding-block: 28px; }
+.endrow { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+#error { color: var(--bad); font-size: 13px; }
+</style>
+
+<div class="bar"><div class="wrap">
+  <div class="top"><h1>Sigma(36x3) qudit paper markup</h1><span id="status" aria-live="polite">Loading the issues.</span></div>
+  <div class="controls" id="tabs"></div>
+  <div id="error" hidden></div>
+</div></div>
+<main class="wrap" id="list"><p class="intro" id="intro">Issues from your notes in <code>main.pdf</code> will appear here, each with the current text, a proposed change and the reason. Nothing has been loaded yet.</p></main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+(function () {
+  "use strict";
+  var FILTERS = [["needs", "Needs you"], ["claude", "With Claude"], ["later", "Later"], ["applied", "Applied"], ["rejected", "Rejected"], ["all", "All"]];
+  var CHOICE = { accept: "Accepted", reject: "Rejected", later: "Saved for later", comment: "Comment sent" };
+  var issues = new Map(), decisions = new Map();
+  var visible = [], unseen = new Set(), cards = new Map(), composers = new Set();
+  var filter = "needs", chapter = "", loaded = false, db = null, room = null, canSend = "off", statusDoc = null;
+
+  function store(key, val) {
+    try { if (val === undefined) return localStorage.getItem(key); if (val === null) localStorage.removeItem(key); else localStorage.setItem(key, val); } catch (e) {}
+    return null;
+  }
+  filter = store("mk.filter") || filter;
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function el(id) { return document.getElementById(id); }
+
+  /* A decision counts until Claude records it by copying its time to handled_at, or a new revision replaces it. */
+  function openDecision(i) {
+    var d = decisions.get(i.id);
+    return d && d.rev === i.rev && d.at !== i.handled_at ? d : null;
+  }
+  function children(id) { var out = []; issues.forEach(function (c) { if (c.group === id) out.push(c); }); return out; }
+  function bucket(i) {
+    if (i.kind === "sweep") {
+      var kids = children(i.id);
+      if (i.state === "drafting") return "claude";
+      if (kids.some(function (c) { return bucket(c) === "needs"; }) || !kids.length) return "needs";
+      if (kids.some(function (c) { return bucket(c) === "claude"; })) return "claude";
+      return "applied";
+    }
+    var d = openDecision(i);
+    if (d && d.choice === "reopen") return "needs";
+    if (d && d.choice === "later") return "later";
+    if (d) return "claude";
+    switch (i.state) {
+      case "drafting": case "applying": return "claude";
+      case "applied": return "applied";
+      case "rejected": return "rejected";
+      case "later": return "later";
+      default: return "needs";
+    }
+  }
+  function matches(i) { return (filter === "all" || bucket(i) === filter) && (!chapter || i.chapter === chapter); }
+  function sorted(ids) {
+    return ids.slice().sort(function (a, b) { var x = issues.get(a), y = issues.get(b); return (x.order || 0) - (y.order || 0) || (a < b ? -1 : 1); });
+  }
+
+  /* Word-level diff. */
+  /* A $...$ formula is one token, so a changed formula is marked whole and can be rendered. */
+  function tokens(s) { return String(s || "").match(/\$(?:\\[\s\S]|[^$\\])+\$|\s+|(?:\\[\s\S]|[^\s$\\])+|\\|\$/g) || []; }
+  var mathOn = store("mk.math") !== "0";
+  function rich(s) {
+    s = String(s == null ? "" : s);
+    if (!mathOn || !window.katex) return esc(s);
+    var out = "", last = 0, re = /\\[\s\S]|\$((?:\\[\s\S]|[^$\\])+)\$/g, m;
+    while ((m = re.exec(s))) {
+      if (m[1] === undefined || m[1].length > 400 || m[1].indexOf("\n\n") >= 0) continue;
+      out += esc(s.slice(last, m.index)); last = re.lastIndex;
+      try { out += window.katex.renderToString(m[1], { output: "mathml", throwOnError: true, strict: false }); }
+      catch (e) { out += esc(m[0]); }
+    }
+    return out + esc(s.slice(last));
+  }
+  /* Structured text: blank line = new paragraph, lines starting "- " = bullets, a line ending with ":" alone = small heading. */
+  function blocks(s) {
+    var out = "", para = [], items = [];
+    function fp() { if (para.length) { out += "<p>" + para.map(rich).join("<br>") + "</p>"; para = []; } }
+    function fl() { if (items.length) { out += "<ul>" + items.map(function (x) { return "<li>" + rich(x) + "</li>"; }).join("") + "</ul>"; items = []; } }
+    String(s || "").split("\n").forEach(function (line) {
+      var t = line.trim();
+      if (!t) { fp(); fl(); return; }
+      var m = t.match(/^[-*\u2022]\s+(.*)$/);
+      if (m) { fp(); items.push(m[1]); return; }
+      fl();
+      if (/^[^.]{1,60}:$/.test(t) && !para.length) { out += "<h4>" + rich(t.slice(0, -1)) + "</h4>"; return; }
+      para.push(t);
+    });
+    fp(); fl();
+    return out;
+  }
+  function optLabel(i, key) {
+    var o = (i.options || []).filter(function (x) { return x.key === key; })[0];
+    return o ? "(" + o.key + ") " + o.label : key;
+  }
+  function diff(a, b) {
+    var A = tokens(a), B = tokens(b), n = A.length, m = B.length;
+    if (n * m > 4000000) return [[{ t: 0, s: a }], [{ t: 0, s: b }]];
+    var w = m + 1, L = new Uint32Array((n + 1) * w), i, j;
+    for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--)
+      L[i * w + j] = A[i] === B[j] ? L[(i + 1) * w + j + 1] + 1 : Math.max(L[(i + 1) * w + j], L[i * w + j + 1]);
+    var left = [], right = []; i = 0; j = 0;
+    while (i < n || j < m) {
+      if (i < n && j < m && A[i] === B[j]) { left.push([0, A[i]]); right.push([0, B[j]]); i++; j++; }
+      else if (j < m && (i === n || L[i * w + j + 1] >= L[(i + 1) * w + j])) { right.push([1, B[j++]]); }
+      else { left.push([1, A[i++]]); }
+    }
+    return [left, right];
+  }
+  function marks(parts, tag) {
+    var out = "", run = "", on = false;
+    function flush() { if (run) out += on ? "<" + tag + ">" + rich(run) + "</" + tag + ">" : rich(run); run = ""; }
+    parts.forEach(function (p) {
+      if (Array.isArray(p)) { if (!!p[0] !== on) { flush(); on = !!p[0]; } run += p[1]; }
+      else { run += p.s; }
+    });
+    flush();
+    return out;
+  }
+  function diffHtml(i) {
+    var hasCur = !!i.current, hasNew = !!i.proposed;
+    if (!hasCur && !hasNew) return "";
+    var d = diff(i.current || "", i.proposed || "");
+    return '<div class="diff"><div><div class="label">Current</div><div class="tex">' +
+      (hasCur ? marks(d[0], "del") : '<span class="empty">No existing text. This adds new text.</span>') +
+      '</div></div><div><div class="label">Proposed</div><div class="tex">' +
+      (hasNew ? marks(d[1], "ins") : '<span class="empty">Delete this text.</span>') + "</div></div></div>";
+  }
+
+  function stateLabel(i) {
+    var b = bucket(i), d = openDecision(i);
+    if (i.kind === "sweep") {
+      var kids = children(i.id), done = kids.filter(function (c) { return ["applied", "rejected"].indexOf(bucket(c)) >= 0; }).length;
+      return ['<span class="pill">Sweep: ' + done + " of " + kids.length + " done</span>"];
+    }
+    if (d && CHOICE[d.choice] && b !== "later") return ['<span class="pill">' + (d.option ? "Chose (" + esc(d.option) + ")" : CHOICE[d.choice]) + ", queued</span>"];
+    if (i.state === "drafting") return ['<span class="pill">Drafting</span>'];
+    if (i.state === "applying") return ['<span class="pill">Applying</span>'];
+    if (i.state === "applied") return ['<span class="pill ok">Applied' + (i.commit ? " in " + esc(i.commit) : "") + "</span>"];
+    if (i.state === "rejected") return ['<span class="pill bad">Rejected</span>'];
+    if (b === "later") return ['<span class="pill">Later</span>'];
+    if (i.state === "failed") return ['<span class="pill bad">Could not apply</span>'];
+    return ['<span class="pill needs">' + (i.rev > 1 ? "New proposal, needs you" : "Needs you") + "</span>"];
+  }
+  var FLAG = { number: "Changes a number", ch11_12: "Ch. 11 or 12: one-time exception", citation: "Adds a citation", model: "Also needs a model or checker change", denis: "Needs input from Denis", figure: "Changes a figure", script: "Backed by an analysis script" };
+
+  function bodyHtml(i) {
+    var h = '<div class="head"><span class="id">' + esc(i.id) + "</span>" + stateLabel(i).join("") +
+      (i.flags || []).map(function (f) { return '<span class="pill flag">' + esc(FLAG[f] || f) + "</span>"; }).join("") +
+      '<span class="where">' + esc([i.chapter, i.page ? "PDF p. " + i.page : "", i.file, i.where].filter(Boolean).join(" · ")) + "</span></div>";
+    if (i.group_title) h += '<div class="head">Part of the sweep: ' + esc(i.group_title) + "</div>";
+    if (i.note) h += '<div class="note">' + rich(i.note) + (i.note_context ? "<small>" + esc(i.note_context) + "</small>" : "") + "</div>";
+    if (i.state === "drafting") return h + '<div class="empty">Claude is drafting a proposal for this note.</div>';
+    if (i.state_note) h += '<div class="notice">' + esc(i.state_note) + "</div>";
+    if (i.answer) h += '<div><div class="label">Answer</div>' + (i.answer.indexOf("\n") >= 0 ? '<div class="why blocks">' + blocks(i.answer) + "</div>" : '<div class="answer">' + rich(i.answer) + "</div>") + "</div>";
+    if (i.image) h += '<img class="preview" alt="Preview of the proposed figure" src="' + esc(i.image) + '">';
+    h += diffHtml(i);
+    if (i.why) h += '<div><div class="label">Why</div>' + (i.why.indexOf("\n") >= 0 ? '<div class="why blocks">' + blocks(i.why) + "</div>" : '<div class="why">' + rich(i.why) + "</div>") + "</div>";
+    if (i.options && i.options.length) {
+      var dd = openDecision(i), chosen = dd && dd.option;
+      h += '<div><div class="label">Options</div><div class="opts">' + i.options.map(function (o) {
+        return '<div class="opt' + (o.recommended ? " rec" : "") + (chosen === o.key ? " chosen" : "") + '"><div class="ot"><span class="k">(' + esc(o.key) + ")</span>" + rich(o.label) +
+          (o.recommended ? ' <span class="pill ok">Recommended</span>' : "") + "</div>" + (o.detail ? '<div class="why blocks">' + blocks(o.detail) + "</div>" : "") + "</div>";
+      }).join("") + "</div></div>";
+    }
+    if (i.kind === "question" && !i.current && !i.proposed && !(i.options && i.options.length)) h += '<div class="empty">No text change is proposed. Accept to close this.</div>';
+    if (i.previous && i.previous.length) {
+      h += "<details><summary>Earlier proposals (" + i.previous.length + ')</summary><div class="prev">' +
+        i.previous.map(function (p) {
+          return "<div><b>Revision " + esc(p.rev) + ":</b>" + (p.comment ? " you said: " + esc(p.comment) : "") + '<div class="tex">' + rich(p.proposed || "(no text)") + "</div></div>";
+        }).join("") + "</div></details>";
+    }
+    return h;
+  }
+
+  function actionsHtml(i) {
+    var b = bucket(i), d = openDecision(i), h = "";
+    if (i.state === "drafting" || i.state === "applying") return h;
+    if (i.kind === "sweep") return '<button data-act="open">Comment on the rule</button>';
+    if (b === "needs" && i.options && i.options.length) {
+      h = i.options.map(function (o) { return '<button class="act-accept" data-act="choose" data-opt="' + esc(o.key) + '">Choose (' + esc(o.key) + ") " + esc(o.short || o.label) + "</button>"; }).join("") +
+        '<button class="act-reject" data-act="reject">None of these</button><button data-act="later">Later</button><button data-act="open">Comment</button>';
+    } else if (b === "needs") {
+      h = '<button class="act-accept" data-act="accept">Accept</button><button class="act-reject" data-act="reject">Reject</button>' +
+        '<button data-act="later">Later</button><button data-act="open">Comment</button>';
+    } else if (b === "later") {
+      h = '<button data-act="reopen">Bring back</button><button data-act="open">Comment</button>';
+    } else if (d) {
+      h = '<span class="msg">' + (d.option ? "You chose " + esc(optLabel(i, d.option)) + ". " : "") + (d.comment ? "You said: " + esc(d.comment) : "Claude will pick this up.") + '</span><button data-act="reopen">Change my answer</button>';
+    } else {
+      h = '<button data-act="open">Comment</button>';
+    }
+    return h;
+  }
+
+  function buildComposer(id, wrap) {
+    var box = document.createElement("div"); box.className = "composer";
+    var ta = document.createElement("textarea"); ta.id = "c-" + id; ta.setAttribute("aria-label", "Comment on " + id);
+    ta.placeholder = "What should change? Claude will write a new proposal from this.";
+    ta.value = store("mk.draft." + id) || "";
+    ta.addEventListener("input", function () { store("mk.draft." + id, ta.value || null); });
+    var row = document.createElement("div"); row.className = "actions";
+    var send = document.createElement("button"); send.textContent = "Send comment"; send.className = "tab"; send.setAttribute("aria-pressed", "true");
+    var no = document.createElement("button"); no.textContent = "Close";
+    send.addEventListener("click", function () {
+      var text = ta.value.trim(); if (!text) { ta.focus(); return; }
+      store("mk.draft." + id, null); composers.delete(id); decide(id, "comment", text);
+    });
+    no.addEventListener("click", function () { composers.delete(id); paint(id, true); });
+    row.appendChild(send); row.appendChild(no); box.appendChild(ta); box.appendChild(row); wrap.appendChild(box);
+    return ta;
+  }
+
+  function makeCard(id) {
+    var c = document.createElement("article"); c.className = "card"; c.id = "card-" + id;
+    c.innerHTML = '<div class="b" style="display:flex;flex-direction:column;gap:10px;min-width:0"></div><div class="n notice" hidden></div><div class="a actions"></div>';
+    c.querySelector(".a").addEventListener("click", function (e) {
+      var act = e.target && e.target.getAttribute && e.target.getAttribute("data-act");
+      if (!act) return;
+      if (act === "open") { composers.add(id); paint(id, true); var t = el("c-" + id); if (t) t.focus(); return; }
+      if (act === "choose") { decide(id, "accept", "", e.target.getAttribute("data-opt")); return; }
+      decide(id, act, "");
+    });
+    cards.set(id, { el: c, body: "", actions: "", rev: 0 });
+    return c;
+  }
+  /* Update one card in place. A card with an open comment box keeps the box and shows a notice instead. */
+  function paint(id, force) {
+    var i = issues.get(id), rec = cards.get(id); if (!i || !rec) return;
+    var body = bodyHtml(i), acts = actionsHtml(i);
+    if (body !== rec.body) { rec.el.querySelector(".b").innerHTML = body; rec.body = body; }
+    var a = rec.el.querySelector(".a"), n = rec.el.querySelector(".n"), comp = composers.has(id);
+    if (comp) {
+      if (!a.querySelector(".composer") || force) { a.innerHTML = ""; buildComposer(id, a); rec.rev = i.rev; rec.actions = ""; }
+      n.hidden = i.rev === rec.rev;
+      n.textContent = "Claude posted a newer proposal above while you were writing. Your draft is kept.";
+    } else if (acts !== rec.actions || force) { a.innerHTML = acts; rec.actions = acts; n.hidden = true; }
+  }
+
+  function layout() {
+    var list = el("list"), want = sorted(visible.filter(function (id) { return issues.has(id); }));
+    visible = want;
+    list.textContent = "";
+    if (!want.length) {
+      var p = document.createElement("p"); p.className = "intro";
+      p.textContent = !loaded ? "Loading the issues." : !issues.size
+        ? "No issues yet. Claude adds one for each note in main.pdf, with the current text, a proposed change and the reason."
+        : filter === "needs" ? "Nothing needs you right now. Claude adds new issues here as it drafts them." : "Nothing in this view.";
+      list.appendChild(p);
+    }
+    want.forEach(function (id) {
+      var rec = cards.get(id); var c = rec ? rec.el : makeCard(id);
+      list.appendChild(c); paint(id);
+    });
+    drawPill();
+  }
+  function showNew() { unseen.forEach(function (id) { if (visible.indexOf(id) < 0) visible.push(id); }); unseen.clear(); var y = window.scrollY; layout(); window.scrollTo(0, y); drawTabs(); }
+  function reselect() { visible = []; unseen.clear(); issues.forEach(function (i) { if (matches(i)) visible.push(i.id); }); layout(); drawTabs(); }
+
+  function drawTabs() {
+    var t = el("tabs"), counts = {};
+    issues.forEach(function (i) { var b = bucket(i); counts[b] = (counts[b] || 0) + 1; counts.all = (counts.all || 0) + 1; });
+    var focusId = document.activeElement && document.activeElement.id;
+    var chs = []; issues.forEach(function (i) { if (i.chapter && chs.indexOf(i.chapter) < 0) chs.push(i.chapter); });
+    var html = FILTERS.map(function (f) {
+      return '<button class="tab" id="f-' + f[0] + '" data-f="' + f[0] + '" aria-pressed="' + (filter === f[0]) + '">' + f[1] + "<b>" + (counts[f[0]] || 0) + "</b></button>";
+    }).join("");
+    html += '<select id="chapterSel" aria-label="Filter by section"><option value="">All sections</option>' +
+      chs.map(function (c) { return '<option value="' + esc(c) + '"' + (c === chapter ? " selected" : "") + ">" + esc(c) + "</option>"; }).join("") + "</select>";
+    html += '<button class="tab" id="mathBtn" aria-pressed="' + mathOn + '" title="Show formulas rendered or as LaTeX source">' + (mathOn ? "Math: rendered" : "Math: source") + "</button>";
+    var pending = 0; issues.forEach(function (i) { var d = openDecision(i); if (d && d.choice !== "reopen") pending++; });
+    if (pending && canSend !== "off" && canSend !== "no_session" && canSend !== "unsupported") html += '<button id="sendBtn">Send ' + pending + " to Claude now</button>";
+    t.innerHTML = html;
+    t.querySelectorAll("[data-f]").forEach(function (b) {
+      b.addEventListener("click", function () { filter = b.getAttribute("data-f"); store("mk.filter", filter); reselect(); window.scrollTo(0, 0); });
+    });
+    el("chapterSel").addEventListener("change", function (e) { chapter = e.target.value; reselect(); });
+    el("mathBtn").addEventListener("click", function () { mathOn = !mathOn; store("mk.math", mathOn ? "1" : "0"); reselect(); });
+    var s = el("sendBtn"); if (s) s.addEventListener("click", function () { sendNow(pending); });
+    if (focusId && el(focusId)) el(focusId).focus();
+    drawStatus(pending);
+  }
+  function drawStatus(pending) {
+    var parts = [];
+    if (statusDoc && statusDoc.working_on) parts.push("Claude: " + statusDoc.working_on + ".");
+    if (statusDoc && statusDoc.last_check) { var d = new Date(statusDoc.last_check); if (!isNaN(d)) parts.push("Last checked " + d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + "."); }
+    if (pending) parts.push(pending + " answer" + (pending === 1 ? "" : "s") + " waiting for Claude's next check.");
+    el("status").textContent = parts.join(" ") || (loaded ? "Claude checks for your answers about every 5 minutes while the session is open." : "Loading the issues.");
+  }
+  function showError(msg) { var e = el("error"); e.textContent = msg; e.hidden = !msg; }
+
+  function decide(id, choice, comment, option) {
+    var i = issues.get(id); if (!i || !db) return;
+    var body = { choice: choice, comment: comment || "", rev: i.rev, at: new Date().toISOString() };
+    if (option) body.option = option;
+    decisions.set(id, body); paint(id, true); drawTabs();
+    db.doc("decisions/" + id).set(body).then(function () { showError(""); }, function (e) {
+      showError("Your answer on " + id + " was not saved: " + ((e && e.message) || "the store refused it") + ". Try the button again.");
+    });
+  }
+  function sendNow(n) {
+    if (!room) return;
+    var opts = canSend === "available_if_opened" ? {} : { deliver: "send" };
+    room.sendToClaudeSession({ label: n + " answers ready", answers_waiting: n, source: "Sigma(36x3) qudit paper markup" }, opts).catch(function () {
+      showError("That could not reach Claude from here. Claude will still pick up your answers at its next check.");
+    });
+  }
+
+  /* Live updates: known cards change in place; new issues wait behind the pill; nothing moves until you ask. */
+  function onIssues(snap) {
+    var first = !loaded;
+    snap.docChanges().forEach(function (ch) {
+      var id = ch.doc.id;
+      if (ch.type === "removed") { issues.delete(id); unseen.delete(id); var idx = visible.indexOf(id); if (idx >= 0) { visible.splice(idx, 1); var r = cards.get(id); if (r) r.el.remove(); } return; }
+      var body = Object.assign({}, ch.doc.data(), { id: id }); issues.set(id, body);
+      if (!first && matches(body) && visible.indexOf(id) < 0) unseen.add(id);
+    });
+    if (first && !snap.metadata.fromCache) { loaded = true; clearTimeout(timer); showError(""); reselect(); return; }
+    if (first) { reselect(); return; }
+    if (!visible.length && unseen.size) { showNew(); return; }
+    visible.forEach(function (id) { paint(id); });
+    drawPill();
+    drawTabs();
+  }
+  /* The pill sits after the last card and changes without touching the cards, so focus and scroll stay put. */
+  function drawPill() {
+    var pill = el("newPill");
+    if (!unseen.size) { if (pill) pill.parentNode.remove(); return; }
+    if (pill) { pill.textContent = "Show " + unseen.size + " new"; return; }
+    var row = document.createElement("div"); row.className = "endrow";
+    pill = document.createElement("button"); pill.id = "newPill";
+    pill.textContent = "Show " + unseen.size + " new";
+    pill.addEventListener("click", showNew);
+    row.appendChild(pill); el("list").appendChild(row);
+  }
+  function onDecisions(snap) {
+    snap.docChanges().forEach(function (ch) {
+      if (ch.type === "removed") decisions.delete(ch.doc.id); else decisions.set(ch.doc.id, ch.doc.data());
+      paint(ch.doc.id);
+    });
+    if (loaded) drawTabs();
+  }
+
+  var timer = setTimeout(function () { showError("The issues cannot be reached yet. They will appear when the connection returns."); }, 10000);
+  drawTabs();
+  window.claude.use("db").then(function (handle) {
+    db = handle;
+    if (!db) { clearTimeout(timer); showError("The issue store is not available in this view. Sign in to claude.ai and open the page from your own artifact list."); return; }
+    var fail = function (e) { clearTimeout(timer); showError("The issues could not load: " + ((e && e.message) || "unknown error") + "."); };
+    db.collection("decisions").onSnapshot(onDecisions, fail);
+    db.collection("issues").onSnapshot(onIssues, fail);
+    db.doc("status/board").onSnapshot(function (s) { statusDoc = s.exists ? s.data() : null; drawTabs(); }, function () {});
+  });
+  window.claude.use("room").then(function (r) {
+    room = r; if (!r) return;
+    r.canSendToClaudeSession().then(function (a) { canSend = a; drawTabs(); }, function () { canSend = "off"; });
+  });
+})();
+</script>

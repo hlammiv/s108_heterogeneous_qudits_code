@@ -1,0 +1,12 @@
+% Sigma(36x3) FFT on three qutrits + two qubits (redraw of sigma108.eps)
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.3cm]
+\lstick{$\ket{\omega}_3$} & \gate[4,style={fill=flaggray!15}]{\mathrm{FFT}_{\Delta(54)}} & \vctrl{0}\wire[d][1]{q}\gategroup[5,steps=4,style={dashed,rounded corners,draw=vermil,thick,fill=vermil!8,inner xsep=2pt},background,label style={grplbl}]{$T_{\Sigma(36\times3)}$} & \vctrl{0}\wire[d][1]{q} & \vctrl{1}\wire[d][1]{q} & \vctrl{2}\wire[d][1]{q} & \gategroup[5,steps=1,style={grp=blugrn},background,label style={grplbl}]{DFT} & \gategroup[5,steps=1,style={grp=oiyellow},background,label style={grplbl}]{$\Phi$} & \\
+\lstick{$\ket{C}_3$}      & & \vctrl{0}\wire[d][1]{q} & \gate[2,style={fill=vermil!30}]{U} & \gate[style={fill=corange!40}]{V} & \gate[style={fill=oipurple!40}]{\bar V} & & & \\
+\lstick{$\ket{E}_3$}      & & \vctrl{0}\wire[d][1]{q} & & & & & & \\
+\lstick{$\ket{V^2}_2$}    & & \gate{S} & & & & & \gate{Z} & \\
+\lstick{$\ket{V}_2$}      & & \ctrl{-1} & \ctrl{-3} & \ctrl{-4} & \ctrl{-4} & \gate{H} & \ctrl{-1} &
+\end{quantikz}
+\end{document}

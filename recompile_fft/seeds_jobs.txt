@@ -1,0 +1,7 @@
+Vbar 6
+Vbar 8
+Vbar 10
+Vbar 12
+Vbar 15
+V 8
+V 10

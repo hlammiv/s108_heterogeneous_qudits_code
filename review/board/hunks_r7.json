@@ -1,0 +1,64 @@
+{
+ "NT-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "PSwap_{1,2}\\ket{\\beta_0,\\beta_1,\\beta_2}",
+   "new": "P_{\\rm SWAP(1,2)}\\ket{\\beta_0,\\beta_1,\\beta_2}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Let us define the following gates\n\\begin{equation}\n    D_{n_0,n_1,n_2}\\ket{\\beta}=\\ket{n_0\\beta_0+n_1\\beta_1 \\theta+n_2\\beta_2 \\theta^2 }\n\\end{equation}\nwhere $n_i=0$ means that $\\beta_i$ is left unchanged.",
+   "new": "Let us define the digit-multiplication gates\n\\begin{equation}\n    M_{(n_0,n_1,n_2)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\tilde n_0\\beta_0,\\tilde n_1\\beta_1,\\tilde n_2\\beta_2}\\,,\n\\end{equation}\nwith $\\tilde n_i=n_i$ for $n_i\\neq0$ and $\\tilde n_i=1$ for $n_i=0$, so that the digits with $n_i=0$ are left unchanged."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "    D_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}",
+   "new": "    M_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "acting first with the gate $ D_{(0,2,0)} $",
+   "new": "acting first with the gate $ M_{(0,2,0)} $"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "After that it will be sufficient to define our gate acting like this\n\\begin{equation}\n    PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\n\\end{equation}",
+   "new": "After that it will be sufficient to define the gate $PT$, which adds the product of the last two digits to the first one,\n\\begin{equation}\n    PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,.\n    \\label{eq:pt}\n\\end{equation}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "built from $\\mathrm{SUM}$ and the partial-trace gate $PT$.}",
+   "new": "built from $\\mathrm{SUM}$ and a two-register version of $PT$ (\\cref{eq:pt}) that adds $rq'$ to $p'$.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\begin{equation}\n\\ket{a_0,a_1,a_2}\\ket{b_0,b_1} \\rightarrow \\ket{a_0,a_1,C^{a_0^0,b_1}SWAP_{(1,2)}(a_2)}\\ket{b_0,b_1} \\,.\n\\end{equation}",
+   "new": "\\begin{align}\n\\ket{a_0,a_1,a_2}\\ket{b_0,b_1} \\rightarrow{}& \\ket{a_0,a_1,C^{a_0^0,b_1}SWAP_{(1,2)}(a_2)}\\nonumber\\\\\n&\\otimes\\ket{b_0,b_1} \\,.\n\\end{align}"
+  },
+  {
+   "file": "circuits/circ_uconj.tex",
+   "old": "\\gate{D_{(0,2,0)}}",
+   "new": "\\gate{M_{(0,2,0)}}"
+  },
+  {
+   "file": "circuits/circ_uconj_inv.tex",
+   "old": "\\gate{D_{(0,2,0)}}",
+   "new": "\\gate{M_{(0,2,0)}}"
+  },
+  {
+   "file": "circuits/circ_uinv_d27.tex",
+   "old": "\\gate{D_{(2,0,0)}}",
+   "new": "\\gate{M_{(2,0,0)}}"
+  },
+  {
+   "file": "circuits/circ_uinv_d27.tex",
+   "old": "\\gate{D_{(0,2,0)}}",
+   "new": "\\gate{M_{(0,2,0)}}"
+  },
+  {
+   "file": "circuits/circ_uinv_d27.tex",
+   "old": "\\gate{D_{(0,0,2)}}",
+   "new": "\\gate{M_{(0,0,2)}}"
+  }
+ ]
+}

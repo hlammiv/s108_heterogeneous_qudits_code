@@ -1,0 +1,8 @@
+% Delta(27) FFT on the single d=27 qudit; each box is one compiled SNAP+D sequence
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$} & \gate[style={fill=oiblue!30}]{\mathrm{FFT}_{\mathbb{Z}_3}} & \gate[style={fill=vermil!30}]{T_{\Delta(27)}} & \gate[style={fill=blugrn!30}]{\mathrm{DFT}_{\Delta(27)}} & \gate[style={fill=oiyellow!40}]{\Phi_{\Delta(27)}} &
+\end{quantikz}
+\end{document}

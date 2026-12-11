@@ -1,0 +1,15 @@
+{
+ "id": "PR-11",
+ "kind": "edit",
+ "chapter": "Sec. XII Outlook",
+ "file": "paper/main.tex",
+ "note": "The outlook still lists a d=7 qudit (the old trace ancilla, now gone). Typos: costructed, costful, Snap, stray \\newline. The 'most costly gate is the Fourier transform' claim is left as is, pending TB-03.",
+ "why": "The trace gate is now four b-controlled SNAPs with no ancilla (Sec. VII, Fig. trace), so the register is d=27 and d=4 only. Note: with the current Table I, 𝔘_× (702) costs more than 𝔘_F (313) at 10⁻³ and less at 0.1 (154 vs 221), so the 'most costly' sentence has to be rechecked once TB-03 lands.",
+ "rev": 1,
+ "state": "needs",
+ "flags": [],
+ "answer": "",
+ "order": 11,
+ "current": "on a register of qudits of dimension $d=27 $, $ d=4 $ and $ d=7 $ for the simulation\n…\nand costructed some unitaries relative to subgates\n…\nwhich in our case are Snap and Displacement gates. The most costful gate is the Fourier Transform in our case, which is in agreement with other constructions.\n\\newline \n\n…\neven if the circuit depth will be higher. \n\\newline\nIt will be also interesting to investigate on how to incorporate",
+ "proposed": "on a register of qudits of dimension $d=27 $ and $ d=4 $ for the simulation\n…\nand constructed some unitaries relative to subgates\n…\nwhich in our case are SNAP and displacement gates. The most costly gate is the Fourier transform in our case, which is in agreement with other constructions.\n\n\n…\neven if the circuit depth will be higher.\n\nIt will be also interesting to investigate how to incorporate"
+}

@@ -1,0 +1,8 @@
+% SNAP+displacement compilation ansatz on one cavity mode (what 'Number of gates' counts) -- CHECK
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{\psi}_{d}$} & \gate{S(\vec\theta_0)} & \gate{D(\alpha_1)} & \gate{S(\vec\theta_1)} & \ \cdots\ & \gate{D(\alpha_N)} & \gate{S(\vec\theta_N)} & \rstick{$U\ket{\psi}_{d}$}
+\end{quantikz}
+\end{document}

@@ -1,0 +1,16 @@
+total passes 1920
+None                 passes=   384  distinct labelings=  32  vph={'1j': 192, '(-0-1j)': 192} LS={'all': 192, 'a0_or_pnz': 192} U={'minus_i': 192, 'plus_i': 192}
+('Z3', False)        passes=   384  distinct labelings=  32  vph={'1j': 192, '(-0-1j)': 192} LS={'all': 192, 'a0_or_pnz': 192} U={'minus_i': 192, 'plus_i': 192}
+('T27', False)       passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('T27', True)        passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('DFT27', False)     passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('DFT27', True)      passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('T54', False)       passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('PHI54', False)     passes=   384  distinct labelings=  32  vph={'1j': 192, '(-0-1j)': 192} LS={'all': 192, 'a0_or_pnz': 192} U={'minus_i': 192, 'plus_i': 192}
+('U', False)         passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('U', True)          passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('Vpair', False)     passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('Vpair', True)      passes=     0  distinct labelings=   0  vph={} LS={} U={}
+('DFT54', False)     passes=   384  distinct labelings=  32  vph={'1j': 192, '(-0-1j)': 192} LS={'all': 192, 'a0_or_pnz': 192} U={'minus_i': 192, 'plus_i': 192}
+('DFT108', False)    passes=   384  distinct labelings=  32  vph={'1j': 192, '(-0-1j)': 192} LS={'all': 192, 'a0_or_pnz': 192} U={'minus_i': 192, 'plus_i': 192}
+labelings where the corrected chain passes: [('dn', 'pqrs', '-s', '[0, 1, 2]', '[-1, -1, -1]'), ('dn', 'pqrs', '-s', '[0, 1, 2]', '[-1, -1, 1]'), ('dn', 'pqrs', '-s', '[0, 1, 2]', '[-1, 1, -1]'), ('dn', 'pqrs', '-s', '[0, 1, 2]', '[-1, 1, 1]'), ('dn', 'pqrs', 's', '[0, 1, 2]', '[1, -1, -1]'), ('dn', 'pqrs', 's', '[0, 1, 2]', '[1, -1, 1]'), ('dn', 'pqrs', 's', '[0, 1, 2]', '[1, 1, -1]'), ('dn', 'pqrs', 's', '[0, 1, 2]', '[1, 1, 1]'), ('dn', 'spqr', '-s', '[0, 2, 1]', '[-1, -1, -1]'), ('dn', 'spqr', '-s', '[0, 2, 1]', '[-1, -1, 1]'), ('dn', 'spqr', '-s', '[0, 2, 1]', '[-1, 1, -1]'), ('dn', 'spqr', '-s', '[0, 2, 1]', '[-1, 1, 1]')] ...

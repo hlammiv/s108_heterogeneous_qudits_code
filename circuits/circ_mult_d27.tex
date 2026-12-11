@@ -1,0 +1,9 @@
+% Multiplication on the d=27 qudit: (p,q,r;p',q',r') -> (p+p'+r'q, q+q', r+r'; p',q',r')
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$}  & \gate[2]{\mathrm{SUM}_{(1,0,0)}} & \gate[2]{PT} & \gate[2]{\mathrm{SUM}_{(0,1,0)}} & \gate[2]{\mathrm{SUM}_{(0,0,1)}} & \\
+\lstick{$\ket{a'}_{27}$} &                                  &              &                                  &                                  &
+\end{quantikz}
+\end{document}

@@ -1,0 +1,13 @@
+{
+ "id": "RF-06",
+ "rev": 1,
+ "order": 86,
+ "kind": "edit",
+ "chapter": "Sec. III Hamiltonian",
+ "file": "paper/main.tex",
+ "flags": [],
+ "note": "Kogut–Susskind Hamiltonian: add Re and couplings; state the electric term actually used, H_E = Σ_{γ∈Γ}(1 − L_γ).",
+ "why": "Finding (R1 #8):\n- Plaquette term lacks Re and a coupling; Tr(g₁g₂g₃†g₄†) is complex.\n- Electric term written as a transfer matrix e^{βTr(gh†)}|g⟩⟨h|, which is not what Sec. phase implements.\nCheck:\n- analysis/phase_gate_check.py and uf_assembly_check.py both use H_E = Σ_{γ∈Γ}(1 − L_γ), L_γ|g⟩ = |γg⟩, Γ = the 18 elements with Re Tr g = 1.\n- Reran phase_gate_check.py: eigenvalues {0,12,18,24,36}, = f(ρ) of Sec. phase.\nWhat changes:\n- Couplings β_B, β_E, Re Tr, and one sentence defining H_E with a pointer to Sec. phase.",
+ "state": "needs",
+ "answer": ""
+}

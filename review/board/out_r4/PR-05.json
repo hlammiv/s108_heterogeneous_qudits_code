@@ -1,0 +1,19 @@
+{
+ "id": "PR-05",
+ "kind": "edit",
+ "chapter": "Sec. V B.1 The conjugate gate (cycle lists)",
+ "file": "paper/main.tex",
+ "flags": [
+  "denis",
+  "number",
+  "script"
+ ],
+ "note": "The cycle list for 𝔘_conj and both the formula and cycle list for the inverse map are wrong. The cycle list for 𝔘_conj⁻¹ is right.",
+ "why": "VERIFIED numerically with analysis/s108.py matrices, a = 9p+3q+r, transpositions applied right to left (the convention that makes the printed 𝔘_conj⁻¹ list correct). (1) 𝔘_conj: h → VhV⁻¹ = (p+2qr, 2r, q) has six 4-cycles (1 6 2 3)(4 25 8 23)(5 13 7 17)(10 15 11 12)(14 22 16 26)(19 24 20 21), 18 transpositions. The printed (1,2)(4,5)…(25,26) is r ↔ 2r and does not match VhV⁻¹ or V⁻¹hV under any of the 6 digit orders, 0- or 1-based labels, either composition order, nor with V replaced by V* or Vᵀ. New list written in the style of the 𝔘_conj⁻¹ list and checked. (2) The inverse map ω^{-p-qr}C^{-q}E^{-r} is wrong on 12 of 27 elements; h⁻¹ = ω^{2p+qr}C^{2q}E^{2r} (as the text already says above and in Fig. uinv_d27). (3) The printed inverse cycles match exactly the wrong formula ω^{-p-qr}; the true h⁻¹ list is (1,2)(3,6)(4,17)(5,25)(7,23)(8,13)(9,18)(10,20)(11,19)(12,24)(14,16)(15,21)(22,26), still 13 transpositions (so TB-02's count of 13 at b=0 stands). Also U_{-1} → U^{-1}_{d=27} for consistent notation. Denis should confirm which list his swap-gate circuits used.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 5,
+ "current": " & (1,2)(4, 5)(7,8)(10,11)(13,14)(16,17)(19,20)(22,23)\\\\ \n & (25,26).\n\n…\n\\omega^pC^qE^r \\rightarrow \\omega^{-p-q\\cdot r}C^{-q}E^{-r}\n…\n     & (1, 2)(3, 6)(4, 26)(5, 16)(7, 14)(8, 22)(9, 18)(10, 20)(11, 19) \\\\\n  & (12, 24)(13, 17)(15, 21)(23, 25) \\\\\n\n…\nSo we have defined the generalized gates $ \\Uc $, $ \\Uc^{\\dagger}=\\Uc^{-1}  $ and $ U_{-1} $ all acting on the qudit of dimension 27.",
+ "proposed": " & (1, 6)(6, 2)(2, 3)(4, 25)(25, 8)(8, 23)(5, 13)(13, 7)(7, 17)\\\\ \n & (10, 15)(15, 11)(11, 12)(14, 22)(22, 16)(16, 26)(19, 24) \\\\\n & (24, 20)(20, 21).\n\n…\n\\omega^pC^qE^r \\rightarrow \\omega^{2p+q\\cdot r}C^{2q}E^{2r}\n…\n     & (1, 2)(3, 6)(4, 17)(5, 25)(7, 23)(8, 13)(9, 18)(10, 20)(11, 19) \\\\\n  & (12, 24)(14, 16)(15, 21)(22, 26) \\\\\n\n…\nSo we have defined the gates $ \\Uc $, $ \\Uc^{\\dagger}=\\Uc^{-1}  $ and $ U^{-1}_{d=27} $, all acting on the qudit of dimension 27."
+}

@@ -1,0 +1,10 @@
+\section{The trace gate}\label{sec:trace}
+In this section we construct the trace gate
+\begin{equation}
+\mathfrak{U}_{Tr}(\theta)\ket{g}=e^{i\theta\,\Re\Tr g}\ket{g}
+\end{equation}
+which is diagonal in the group-element basis. The 14 conjugacy classes of $\ds$~\cite{Grimus:2010ak} take only seven values of $\Re\Tr g$, and we list them in \cref{tab:trace}. On a register of qubits a diagonal phase on all 108 elements is costly. For this reason, in Ref.~\cite{Gustafson:2024kym} the trace class is first written into an ancilla, where a single phase gate acts. On the qudit register this step is not needed. Note that for each value of $b$, $\Re\Tr g$ is a function of $a$ alone, so we can write
+\begin{equation}
+\mathfrak{U}_{Tr}(\theta)=\sum_{b=0}^{3}\ket{b}\bra{b}_b\otimes S\big(\theta\,\vec\tau^{(b)}\big)\,,\qquad \tau^{(b)}_a=\Re\Tr g(a,b)\,,
+\end{equation}
+where $g(a,b)$ is the element encoded on $\ket{a}_{27}\ket{b}_4$ and $S$ is the SNAP gate of \cref{sec:qudits}. This is four SNAP gates on $\ket{a}_{27}$ controlled by the value of $\ket{b}_4$ (\cref{fig:trace}), the same structure as the phase gate of \cref{sec:phase}. Since neither an ancilla nor displacements are needed, $\mathfrak{U}_{Tr}$ is exact. For $b=0$ only the three central elements $a=0,9,18$ have nonzero trace, with $\Re\Tr g=3,-3/2,-3/2$. For $b=2$, $\tau^{(2)}_a\in\{-1,1/2\}$, and for $b=1$ and $b=3$, $\tau^{(b)}_a\in\{1,-1/2\}$ on different sets of levels.

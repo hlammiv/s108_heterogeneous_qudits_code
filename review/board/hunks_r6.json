@@ -1,0 +1,170 @@
+{
+ "VP-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "Let's start from the inverse group realization on qudits $ \\ket{ a}_{d=27} $ and $ \\ket{b}_{d=4} $ .\nStarting from $ g=\\omega^p C^q E^r V^s $  and using the $ \\ds $ group commutation rules the inverse is \n\\begin{equation} \n    g^{-1}=\\omega^{p'} C^{q'} E^{r'} V^{s'}\n\\end{equation}\nwith $ p', q', r', s' $ given by the relations of Ref.~\\cite{Gustafson:2024kym}. \nUsing these relations we can write down the correct mapping from qudit register $ \\ket{a,b} $ to $\\ket{a',b'} $ . Such transformation rules for qudit \\textbf{b} will not be controlled by qudit \\textbf{a}, yet the ones for qudit \\textbf{a} are. So we have $ (p',q',r',s') $ depending on $ (p,q,r,s) $. \nThe resulting map is a permutation between qudit $  \\textbf{a} $ levels for each value of register $ \\textbf{b} $ which was decomposed in cycles and the cycles themselves were rewritten through their decompositions in sets of swap gates or, in other words, X gates acting on the two dimensional subspaces of the qudit vector space ($ X_{i,j} $).\nThe number of required $ CX^{(2)} _{i,j} $ gates on $\\ket{a}_{27}$, each controlled by the value of $\\ket{b}_4$, is 60 (13, 19, 9, and 19 for $b=0,1,2,3$), plus a single $X^{(2)}_{1,3}$ on $\\ket{b}_4$.",
+   "new": "Let us start from the realization of the group inverse on the qudits $ \\ket{ a}_{d=27} $ and $ \\ket{b}_{d=4} $ .\nStarting from $ g=\\omega^p C^q E^r V^s $ and using the commutation rules of $ \\ds $, the inverse is\n\\begin{equation} \n    g^{-1}=\\omega^{p'} C^{q'} E^{r'} V^{s'}\n\\end{equation}\nwith $ p', q', r', s' $ given by the relations of Ref.~\\cite{Gustafson:2024kym}.\nUsing these relations we can write down the mapping from the qudit register $ \\ket{a,b} $ to $\\ket{a',b'} $ . The transformation rules for qudit \\textbf{b} are not controlled by qudit \\textbf{a}, while the ones for qudit \\textbf{a} are. Thus $ (p',q',r',s') $ depend on $ (p,q,r,s) $.\n\nFor each value of register $ \\textbf{b} $, the resulting map is a permutation of the levels of qudit $  \\textbf{a} $. We decomposed this permutation into cycles, and we rewrote each cycle as a set of swap gates, i.e.\\ X gates acting on two-dimensional subspaces of the qudit vector space ($ X_{i,j} $).\nThe number of required $ CX^{(2)} _{i,j} $ gates on $\\ket{a}_{27}$, each controlled by the value of $\\ket{b}_4$, is 60 (13, 19, 9, and 19 for $b=0,1,2,3$), plus a single $X^{(2)}_{1,3}$ on $\\ket{b}_4$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So, given an element of G we can decompose it as $ g=ht $ with $ h \\in N $ and $ t \\in G/N $, where $ N $ is a normal subgroup of G, matching the encoding",
+   "new": "Given an element of G, we can decompose it as $ g=ht $ with $ h \\in N $ and $ t \\in G/N $, where $ N $ is a normal subgroup of G. This matches the encoding"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "We can start by defining the principal series of a group",
+   "new": "We start by defining the principal series of a group"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Now, focusing on $ \\ds $ group, we know that",
+   "new": "Now, focusing on the $ \\ds $ group, we know that"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Then we have only to find out what are the transformations $ h^{-1} , \\, t^{-1} , \\Uct{t}(h) $ for these groups.\nThe inverse of $ h $ is given by\n$ h^{-1}=\\omega^{2p+qr}C^{2q}E^{2r}$, the  $ t^{-1}=V^{-s}=V^{3s} $ and, finally, the conjugate with respect to t is given by",
+   "new": "Then we only have to find the transformations $ h^{-1} , \\, t^{-1} , \\Uct{t}(h) $ for these groups.\nThe inverse of $ h $ is given by\n$ h^{-1}=\\omega^{2p+qr}C^{2q}E^{2r}$, the inverse of $t$ is $ t^{-1}=V^{-s}=V^{3s} $ and, finally, the conjugate with respect to $t$ is given by"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So even in this case we can basically decompose all these three transformations in $ X^{(2)}_{(i,j)} $ acting on a subspace of dimension 2.",
+   "new": "As in the previous subsection, we can decompose all three transformations into gates $ X^{(2)}_{(i,j)} $ acting on a subspace of dimension 2."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "After the cycles decomposition we can write down the X gates defined acting on a subspace of dimension 2 of $ d=27 $ qudits.\nThe correct cycles decomposition is given by",
+   "new": "After decomposing the map into cycles, we can write down the X gates acting on a subspace of dimension 2 of the $ d=27 $ qudit.\nThe cycle decomposition is given by"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "In this case the correct cycles are given by",
+   "new": "In this case the cycles are given by"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and we can also rewrite it with the finite decompositions",
+   "new": "and we can also write it in terms of its cycles"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So we have defined the gates $ \\Uc $,",
+   "new": "We have thus defined the gates $ \\Uc $,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Let's start with a qudit state",
+   "new": "Let us start with a qudit state"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "we basically obtain the following map",
+   "new": "we obtain the map"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "we have also to implement the $ \\Uc^{-1} $ and $ U^{-1}_{d=27} $.\nStarting from the first we can note that",
+   "new": "we also have to implement $ \\Uc^{-1} $ and $ U^{-1}_{d=27} $.\nStarting from the first, we note that"
+  }
+ ],
+ "VP-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "Let's focus now on the multiplication gate $ \\mathfrak{U}_{\\times}$. As for the inverse one we can evaluate all the controlled X gates acting on a subspace of dimension 2 of a qudit. In this way we are going to obtain a very large number of controlled gates. However with the trick introduced before which consists in the use of the so called conjugate gates we can show that the structure of the multiplication generalized gate is the following",
+   "new": "We now focus on the multiplication gate $ \\mathfrak{U}_{\\times}$. As for the inverse gate, we can evaluate all the controlled X gates acting on a subspace of dimension 2 of a qudit. In this way we obtain a very large number of controlled gates. However, using the so called conjugate gates introduced before, we can show that the multiplication generalized gate has the structure"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So $\\mathfrak{U}_\\times\\ket{g}\\ket{g'}=\\ket{g}\\ket{gg'}$ applies $\\Uc^{b}$ to $\\ket{a'}_{27}$ controlled by the value of $\\ket{b}_4$, then multiplies $\\ket{a'}_{27}$ from the left by $h$ (controlled by $\\ket{a}_{27}$), and sets $\\ket{b'}_4\\to\\ket{b+b' \\bmod 4}$.",
+   "new": "Thus $\\mathfrak{U}_\\times\\ket{g}\\ket{g'}=\\ket{g}\\ket{gg'}$ first applies $\\Uc^{b}$ to $\\ket{a'}_{27}$ controlled by the value of $\\ket{b}_4$. It then multiplies $\\ket{a'}_{27}$ from the left by $h$ (controlled by $\\ket{a}_{27}$) and sets $\\ket{b'}_4\\to\\ket{b+b' \\bmod 4}$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So let's find out what is the relation for the multiplication",
+   "new": "Next, we need the multiplication rule for $h$ and $h'$,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The multiplication circuit is given by the following gates (if the qudit $ \\ket{b}  $ is in the first level). For $b\\neq0$ we first apply $ \\Uc^{b} $ to $\\ket{a'}_{27}$, as described above. So we have only to implement the multiplication for qudit of d=4 and d=27. Acting directly on the space of a qudit with d=4 we can implement the first one.",
+   "new": "We first build the multiplication circuit for the case where the qudit $ \\ket{b}  $ is in the first level. For $b\\neq0$ we apply $ \\Uc^{b} $ to $\\ket{a'}_{27}$ beforehand, as described above. Thus we only have to implement the multiplication for the qudits of d=4 and d=27. The first one can be implemented directly on the space of the qudit with d=4."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So defining $\\mathrm{SUM}\\ket{b}\\ket{b'}=\\ket{b}\\ket{b+b' \\bmod 4}$ we have constructed",
+   "new": "Defining $\\mathrm{SUM}\\ket{b}\\ket{b'}=\\ket{b}\\ket{b+b' \\bmod 4}$, we have constructed"
+  }
+ ],
+ "VP-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "We already know how to realize the quantum Fourier transform on a qutrit + qubit register for $ \\ds $~\\cite{Murairi:2024xpc}, so let us engineer it on the register of qudits of $ d=27 $ and $ d=4 $ as usual.\nIn order to realize the whole Fourier transform we have to first start with its realization for the $ \\Delta(27) $ group which for the  qutrits $ \\ket{\\omega}\\ket{C}\\ket{E}$ looks like the following \\cite{Murairi:2024xpc}.",
+   "new": "We already know how to realize the quantum Fourier transform for $ \\ds $ on a qutrit + qubit register~\\cite{Murairi:2024xpc}. In this section we construct it on the register of qudits with $ d=27 $ and $ d=4 $.\nIn order to realize the whole Fourier transform, we first have to realize it for the $ \\Delta(27) $ group. On the qutrits $ \\ket{\\omega}\\ket{C}\\ket{E}$ its circuit is shown in the following figure \\cite{Murairi:2024xpc}."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "If we want to see it acting on qudit $ \\ket{a} $ of d=27 the best thing is to see such a qudit in a finite field formalism, so $ \\ket{a} \\in \\mathbb{F} $, let us visualize it like",
+   "new": "In order to see it acting on the qudit $ \\ket{a} $ of d=27, it is convenient to view the qudit in a finite field formalism, $ \\ket{a} \\in \\mathbb{F} $, and to write it as"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "This, under the action of two $ H_3 $, i.e. Hadamard gates defined on qutrits, is transformed in the following way",
+   "new": "Under the action of two $ H_3 $, i.e.\\ Hadamard gates defined on qutrits, this state is transformed as"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "applying the twiddle operator we obtain",
+   "new": "then, applying the twiddle operator, we obtain"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Then for the DFT application there is a $ H_3 $ gate which acts as \\begin{equation}",
+   "new": "For the DFT we then apply an $ H_3 $ gate, which acts as\n\\begin{equation}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So the whole transformation on $\\ket{a}_{27}$ is given by",
+   "new": "The whole transformation on $\\ket{a}_{27}$ is then given by"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Let us focus now on the FFT for $ \\Delta(54) $ finite group. The qutrit and qubit FFT is realized as in the figure.",
+   "new": "We now focus on the FFT for the finite group $ \\Delta(54) $. The FFT on the qutrit and qubit register is realized as shown in the figure below."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The first part of the circuit is actually the FFT acting on",
+   "new": "The first part of the circuit is the FFT acting on"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Then we have the twiddle subcircuit which can be realized in the following way",
+   "new": "Then we have the twiddle subcircuit, which can be realized as"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "We start from the $ FFT_{\\Delta(54)} $ on the \nquheptacosadit and ququart register.\nThen let us define the twiddle operator which will be acting on our register as",
+   "new": "We start from the $ FFT_{\\Delta(54)} $ on the quheptacosadit and ququart register.\nThen we define the twiddle operator, which acts on our register as"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$i\\bar V=-\\bar H_3$ on $a_1$.\n\\begin{equation}",
+   "new": "$i\\bar V=-\\bar H_3$ on $a_1$. The DFT part is\n\\begin{equation}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "And the final gate is a Z gate controlled by $ b_0$",
+   "new": "The final gate is a Z gate controlled by $ b_0$"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So the whole transformation will be",
+   "new": "The whole transformation is then"
+  }
+ ],
+ "VP-05": [
+  {
+   "file": "paper/main.tex",
+   "old": "Let us start to evaluate the resource cost of the generalized gates written before. First of all we have computed and written the $ U_t$ target matrices for several subgates of the generalized gates we showed before. In particular for the inverse generalized gate we have written the inverse subgate acting on qudit $ \\ket{a} $ and another inverse acting on qudit $ \\ket{b} $, the conjugate and its inverse. Then we decompose such unitaries in SNAP and Displacement gates, with few layers up to fidelities equal to $ F=0.999 $. For the inverse generalized gate you can see the resources in \\cref{fig:infid_inverse}. For the multiplication generalized gate we have used three different decompositions for the control on the digits p,q,r of the 27 dimensional qudit $\\ket{a}_{27}$, then 2 different unitaries in order to realize the multiplication on the qudit b and the inverse of the conjugate we have used already in the inverse gate (\\cref{fig:infid_multiplication}). For the FFT we realized three different blocks for each three FFT over $ \\Delta(27), \\Delta(54) $ and $ \\ds $ in which we realized few decompositions of unitaries associated to $ FFT_{\\mathbb{Z}_3} , \\, T_{\\Delta(27)}, \\, DFT_{\\Delta(27)},DFT_{\\Delta(54)}, $ $ T_{\\Delta(54)}, DFT_{\\Sigma(36\\times3)}, T_{\\ds}:(U, V, \\bar V)$ (\\cref{fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108}).",
+   "new": "In this section we evaluate the resource cost of the generalized gates constructed above. First of all, we have computed and written down the target matrices $ U_t$ for several subgates of these generalized gates. In particular, for the inverse generalized gate we have written the inverse subgate acting on qudit $ \\ket{a} $, another inverse acting on qudit $ \\ket{b} $, the conjugate and its inverse. We then decompose these unitaries into SNAP and displacement gates, with few layers, up to fidelities equal to $ F=0.999 $.\n\nThe resources for the inverse generalized gate are shown in \\cref{fig:infid_inverse}. For the multiplication generalized gate we have used three different decompositions for the control on the digits p,q,r of the 27 dimensional qudit $\\ket{a}_{27}$. In addition, we have used 2 different unitaries in order to realize the multiplication on the qudit b, and the inverse of the conjugate that we have already used in the inverse gate (\\cref{fig:infid_multiplication}). For the FFT we realized three different blocks, one for each of the three FFTs over $ \\Delta(27), \\Delta(54) $ and $ \\ds $. In each block we realized a few decompositions of unitaries associated to $ FFT_{\\mathbb{Z}_3} , \\, T_{\\Delta(27)}, \\, DFT_{\\Delta(27)},DFT_{\\Delta(54)}, $ $ T_{\\Delta(54)}, DFT_{\\Sigma(36\\times3)}, T_{\\ds}:(U, V, \\bar V)$ (\\cref{fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108})."
+  }
+ ]
+}

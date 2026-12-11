@@ -1,0 +1,17 @@
+{
+ "id": "IN-03",
+ "kind": "edit",
+ "chapter": "Sec. V B Inverse (Fig. uinv_d27)",
+ "file": "paper/main.tex",
+ "flags": [
+  "script"
+ ],
+ "note": "The U⁻¹_{d=27} caption gives ω^{2p+2qr} C^{2q} E^{2r}.",
+ "why": "h⁻¹ = ω^{2p+qr} C^{2q} E^{2r}, checked on all 27 elements and matching arXiv:2405.05973 (p′ = 2p ⊕ qr).",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 12,
+ "current": "realizing $\\omega^pC^qE^r\\to\\omega^{2p+2qr}C^{2q}E^{2r}$",
+ "proposed": "realizing $\\omega^pC^qE^r\\to\\omega^{2p+qr}C^{2q}E^{2r}$"
+}

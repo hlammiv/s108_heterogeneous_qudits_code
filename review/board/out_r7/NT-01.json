@@ -1,0 +1,17 @@
+{
+ "id": "NT-01",
+ "kind": "edit",
+ "chapter": "Sec. V C swap-gate circuits; Fig. mult_d27; Sec. VIII",
+ "file": "paper/main.tex",
+ "flags": [
+  "figure"
+ ],
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 50,
+ "note": "Notation: rename the digit gate D₍n₀,n₁,n₂₎ (clashes with the displacement D(α)), define PT properly, unify the partial-swap symbol, fix one overfull equation.",
+ "why": "Problems:\n- D₍n₎ uses the letter of the displacement D(α), and its definition |n₀β₀+…⟩ zeroes the digits with nᵢ = 0.\n- PT is never named in the text; the mult_d27 caption calls it a \"partial-trace gate\", which it is not.\n- The text writes PSwap₁,₂ and the figures P_SWAP(1,2).\n- The T_Δ54 r-swap equation is 8.8 pt too wide.\n\nChanges:\n- D₍n₀,n₁,n₂₎ → M₍n₀,n₁,n₂₎ (digit multiplication), with a definition that leaves nᵢ = 0 digits unchanged; same rename in circ_uconj, circ_uconj_inv, circ_uinv_d27.\n- PT gets one sentence and a label (eq:pt); the mult_d27 caption says it uses a two-register PT that adds rq′ to p′.\n- PSwap₁,₂ → P_SWAP(1,2) as in the figures.\n- The wide equation is split over two lines.\n\nNo equation content changes.",
+ "current": "PSwap_{1,2}\\ket{\\beta_0,\\beta_1,\\beta_2}\n…\nLet us define the following gates\n\\begin{equation}\n    D_{n_0,n_1,n_2}\\ket{\\beta}=\\ket{n_0\\beta_0+n_1\\beta_1 \\theta+n_2\\beta_2 \\theta^2 }\n\\end{equation}\nwhere $n_i=0$ means that $\\beta_i$ is left unchanged.\n…\n    D_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}\n…\nacting first with the gate $ D_{(0,2,0)} $\n…\nAfter that it will be sufficient to define our gate acting like this\n\\begin{equation}\n    PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\n\\end{equation}\n…\nbuilt from $\\mathrm{SUM}$ and the partial-trace gate $PT$.}\n…\n\\begin{equation}\n\\ket{a_0,a_1,a_2}\\ket{b_0,b_1} \\rightarrow \\ket{a_0,a_1,C^{a_0^0,b_1}SWAP_{(1,2)}(a_2)}\\ket{b_0,b_1} \\,.\n\\end{equation}",
+ "proposed": "P_{\\rm SWAP(1,2)}\\ket{\\beta_0,\\beta_1,\\beta_2}\n…\nLet us define the digit-multiplication gates\n\\begin{equation}\n    M_{(n_0,n_1,n_2)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\tilde n_0\\beta_0,\\tilde n_1\\beta_1,\\tilde n_2\\beta_2}\\,,\n\\end{equation}\nwith $\\tilde n_i=n_i$ for $n_i\\neq0$ and $\\tilde n_i=1$ for $n_i=0$, so that the digits with $n_i=0$ are left unchanged.\n…\n    M_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}\n…\nacting first with the gate $ M_{(0,2,0)} $\n…\nAfter that it will be sufficient to define the gate $PT$, which adds the product of the last two digits to the first one,\n\\begin{equation}\n    PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,.\n    \\label{eq:pt}\n\\end{equation}\n…\nbuilt from $\\mathrm{SUM}$ and a two-register version of $PT$ (\\cref{eq:pt}) that adds $rq'$ to $p'$.}\n…\n\\begin{align}\n\\ket{a_0,a_1,a_2}\\ket{b_0,b_1} \\rightarrow{}& \\ket{a_0,a_1,C^{a_0^0,b_1}SWAP_{(1,2)}(a_2)}\\nonumber\\\\\n&\\otimes\\ket{b_0,b_1} \\,.\n\\end{align}"
+}

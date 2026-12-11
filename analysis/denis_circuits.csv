@@ -1,0 +1,257 @@
+folder,circuit,target,N,N_phys,n_layers,F_recomputed,F_stored,leakage,unitary_target,status
+Calcolo Multiplication gate/controlle by q/10,circuit_su27.json,target_su27.json,27,35,10,0.9440669415358024,0.9440669415358024,0.2160824130835281,True,ok
+Calcolo Multiplication gate/controlle by q/15,circuit_su27.json,target_su27.json,27,35,15,0.9988262820969998,0.9988262820969998,0.003172184005095965,True,ok
+Calcolo Multiplication gate/controlle by q/20,circuit_su27.json,target_su27.json,27,35,20,0.9996342883392743,0.9996342883392738,0.0008550202482457079,True,ok
+Calcolo Multiplication gate/controlle by q/5,circuit_su27.json,target_su27.json,27,35,5,0.45201260755695977,0.45201260755696004,1.7284609455677338,True,ok
+Calcolo Multiplication gate/controlle by q/6,circuit_su27.json,target_su27.json,27,35,6,0.6442771681678039,0.6442771681678041,0.47973448589284623,True,ok
+Calcolo Multiplication gate/controlled by p/15,circuit_su27.json,target_su27.json,27,35,15,1.5024233934374074e-15,1.5024233934374177e-15,1.694167947922888e-06,True,ok
+Calcolo Multiplication gate/controlled by p/18,circuit_su27.json,target_su27.json,27,35,19,6.1769342451909856e-15,6.17693424519098e-15,7.778335999435949e-07,True,ok
+Calcolo Multiplication gate/controlled by p/18 (Copy),circuit_su27.json,target_su27.json,27,35,18,7.182130871771262e-20,7.18213087177127e-20,1.1632206645569439e-08,True,ok
+Calcolo Multiplication gate/controlled by p/20,circuit_su27.json,target_su27.json,27,35,20,0.8441476293198669,0.8441476293198674,0.18406842908843457,True,ok
+Calcolo Multiplication gate/controlled by p/20 (Copy),circuit_su27.json,target_su27.json,27,35,20,0.8441476293198669,0.8441476293198674,0.18406842908843457,True,ok
+Calcolo Multiplication gate/controlled by p/30,circuit_su27.json,target_su27.json,27,35,30,0.9891148934257981,0.9891148934257978,0.1801236099232567,True,ok
+Calcolo Multiplication gate/controlled by p/40,circuit_su27.json,target_su27.json,27,35,40,0.9952666474585068,0.9952666474585068,0.028760459191748307,True,ok
+Calcolo Multiplication gate/controlled by p/50,circuit_su27.json,target_su27.json,27,35,50,0.998140334964952,0.9981403349649534,0.012598340670261129,True,ok
+Calcolo Multiplication gate/controlled by p/60,circuit_su27.json,target_su27.json,27,35,60,0.9995905874645659,0.9995905874645661,0.002981795406515607,True,ok
+Calcolo Multiplication gate/controlled by p/60 (Copy),circuit_su27.json,target_su27.json,27,35,60,0.9995905874645659,0.9995905874645661,0.002981795406515607,True,ok
+Calcolo Multiplication gate/controlled by p/old/10,circuit_su27.json,target_su27.json,27,35,10,1.1394476472929641e-36,1.1394476472929583e-36,1.1512486478547811e-10,True,ok
+Calcolo Multiplication gate/controlled by p/old/13,circuit_su27.json,target_su27.json,27,35,14,1.1351966947648692e-18,1.1351966947648652e-18,2.0456912550033352e-08,True,ok
+Calcolo Multiplication gate/controlled by p/old/15,circuit_su27.json,target_su27.json,27,35,15,0.6512268608619622,0.6512268608619622,1.4115243979605536,True,ok
+Calcolo Multiplication gate/controlled by p/old/20,circuit_su27.json,target_su27.json,27,35,20,0.8441476293198669,0.8441476293198674,0.18406842908843457,True,ok
+Calcolo Multiplication gate/controlled by p/old/30,circuit_su27.json,target_su27.json,27,35,30,0.9891148934257981,0.9891148934257978,0.1801236099232567,True,ok
+Calcolo Multiplication gate/controlled by p/old/40,circuit_su27.json,target_su27.json,27,35,40,0.9952666474585068,0.9952666474585068,0.028760459191748307,True,ok
+Calcolo Multiplication gate/controlled by p/old/50,circuit_su27.json,target_su27.json,27,35,50,0.998140334964952,0.9981403349649534,0.012598340670261129,True,ok
+Calcolo Multiplication gate/controlled by p/old/60,circuit_su27.json,target_su27.json,27,35,60,0.9995905874645659,0.9995905874645661,0.002981795406515607,True,ok
+Calcolo Multiplication gate/controlled by r/10,circuit_su27.json,target_su27.json,27,35,10,0.5547965390997553,0.5547965390997552,0.6503433494187187,True,ok
+Calcolo Multiplication gate/controlled by r/100,circuit_su27.json,target_su27.json,27,35,100,0.9991781298054998,0.9991781298054991,0.0012856143694756784,True,ok
+Calcolo Multiplication gate/controlled by r/20,circuit_su27.json,target_su27.json,27,35,20,0.9506462687852614,0.9506462687852614,0.08415903203000132,True,ok
+Calcolo Multiplication gate/controlled by r/30,circuit_su27.json,target_su27.json,27,35,30,0.9871953893574406,0.9871953893574406,0.02920876481806899,True,ok
+Calcolo Multiplication gate/controlled by r/30 (Copy),circuit_su27.json,target_su27.json,27,35,30,0.9871953893574406,0.9871953893574406,0.02920876481806899,True,ok
+Calcolo Multiplication gate/controlled by r/40,circuit_su27.json,target_su27.json,27,35,40,0.9925692193227208,0.9925692193227199,0.012637653251020129,True,ok
+Calcolo Multiplication gate/controlled by r/5,circuit_su27.json,target_su27.json,27,35,10,0.5612809254810807,0.5612809254810804,1.577502943716926,True,ok
+Calcolo Multiplication gate/controlled by r/50,circuit_su27.json,target_su27.json,27,35,50,0.9958414404704241,0.9958414404704243,0.007692773200706152,True,ok
+Calcolo Multiplication gate/controlled by r/60,circuit_su27.json,target_su27.json,27,35,60,0.9975958909219792,0.997595890921979,0.0052144063702454025,True,ok
+Calcolo Multiplication gate/controlled by r/70,circuit_su27.json,target_su27.json,27,35,70,0.998901305262249,0.9989013052622485,0.0026847368357571016,True,ok
+Calcolo Multiplication gate/controlled by r/80,circuit_su27.json,target_su27.json,27,35,80,0.9991487893675683,0.9991487893675686,0.0021415046002309385,True,ok
+Calcolo Multiplication gate/controlled by r/90,circuit_su27.json,target_su27.json,27,35,90,0.9992014350982434,0.9992014350982432,0.001614418250161271,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/2,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/2,circuit_su4.json,target_su27.json,4,12,2,0.6180640506271051,0.6180640506271053,0.3977776475346448,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/3,circuit_su4.json,target_su27.json,4,12,3,0.9279343699177188,0.9279343699177184,0.0532665376870124,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/4,circuit_su4.json,target_su27.json,4,12,4,0.9963541158033297,0.9963541158033299,0.013617288096659966,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc/5,circuit_su4.json,target_su27.json,4,12,5,0.9999421060554461,0.9999421060554461,0.0002296344650718214,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/3,circuit_su4.json,target_su27.json,4,12,3,2.58859662311661e-18,2.5885966231165943e-18,8.892959583817185e-16,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/4,circuit_su4.json,target_su27.json,4,12,4,0.9393319346976003,0.9393319346976006,0.14028239959865185,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/5,circuit_su4.json,target_su27.json,4,12,5,0.9477988779816147,0.9477988779816149,0.17053114788947898,True,ok
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/6,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/6,circuit_su4.json,target_su27.json,4,12,6,0.9999927672975099,0.9999927672975096,2.889227969715507e-05,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/1,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/1,circuit_su4.json,target_su27.json,4,12,1,0.7214352666446966,0.7214352666446964,0.27560901713982816,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/2,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/2,circuit_su4.json,target_su27.json,4,12,2,0.9464977746940757,0.946497774694076,0.05989365914211564,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/20,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/20,circuit_su4.json,target_su27.json,4,12,20,0.99999999620626,0.9999999962062602,1.5171914151432482e-08,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/3,circuit_su4.json,target_su27.json,4,12,3,0.9985829912685613,0.9985829912685611,0.001503937224740408,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/4,circuit_su4.json,target_su27.json,4,12,4,0.9999413514509299,0.9999413514509294,0.00022634424590229786,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/48,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/48,circuit_su4.json,target_su27.json,4,12,10,0.9999999608868412,0.9999999608868414,1.5609026136911436e-07,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/5,circuit_su4.json,target_su27.json,4,12,5,0.9999990725006932,0.999999072500693,3.7061538895431024e-06,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/6,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/6,circuit_su4.json,target_su27.json,4,12,6,0.999999581300765,0.9999995813007648,1.6720966834046575e-06,True,ok
+Calcolo_FFT_108/dft ququart gate hadamard/8,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_108/dft ququart gate hadamard/8,circuit_su4.json,target_su27.json,4,12,8,0.9999998353866545,0.9999998353866545,6.555964052122215e-07,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/1,circuit_su27.json,target_su27.json,27,35,1,0.738081601121315,0.738081601121315,1.1763919220453662e-100,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/10,circuit_su27.json,target_su27.json,27,35,10,0.7380816011212787,0.7380816011212787,2.0222585075845506e-15,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/12,circuit_su27.json,target_su27.json,27,35,12,0.9987774048789773,0.9987774048789773,0.0014836831881907592,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/15,circuit_su27.json,target_su27.json,27,35,15,0.9998897703392038,0.9998897703392038,0.00026007500238571046,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/2,circuit_su27.json,target_su27.json,27,35,2,0.738081601121315,0.738081601121315,1.8677055885739634e-99,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/20,circuit_su27.json,target_su27.json,27,35,20,0.999930179302489,0.9999301793024887,0.00010224690859707282,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/4,circuit_su27.json,target_su27.json,27,35,4,0.738081601121313,0.7380816011213129,9.78338146632567e-17,True,ok
+Calcolo_FFT_108/recomputation /twiddle_108_v_gate/8,circuit_su27.json,target_su27.json,27,35,8,0.9924789841064238,0.9924789841064235,0.005342050852793785,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/1,circuit_su27.json,target_su27.json,27,35,1,0.4951989026063102,0.4951989026063102,1.1380015682523149e-100,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/10,circuit_su27.json,target_su27.json,27,35,10,0.9957490427791185,0.9957490427791185,0.0029252010077582538,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/12,circuit_su27.json,target_su27.json,27,35,12,0.9988384139951656,0.9988384139951649,0.0017842818272975755,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/15,circuit_su27.json,target_su27.json,27,35,15,0.9995524854787516,0.9995524854787519,0.0016414308517182544,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/2,circuit_su27.json,target_su27.json,27,35,2,0.4951989026063099,0.4951989026063099,1.1617767675838949e-94,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/25,circuit_su27.json,target_su27.json,27,35,25,0.9997092788614104,0.9997092788614099,0.0004818501325711789,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/4,circuit_su27.json,target_su27.json,27,35,4,0.8837952984871106,0.8837952984871106,0.002460874472645446,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/48,circuit_su27.json,target_su27.json,27,35,48,0.9999387019545171,0.9999387019545168,4.589888854263699e-05,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/5,circuit_su27.json,target_su27.json,27,35,5,0.9285857603429509,0.9285857603429509,7.124706866127861e-05,True,ok
+Calcolo_FFT_108/twiddle_108_u_gate/55,circuit_su27.json,target_su27.json,27,35,55,0.9999487798415619,0.9999487798415619,3.299257726009641e-05,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/1,circuit_su27.json,target_su27.json,27,35,1,0.738081601121315,0.738081601121315,1.1763919220453662e-100,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/10,circuit_su27.json,target_su27.json,27,35,10,0.7380816011212787,0.7380816011212787,2.0222585075845506e-15,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/12,circuit_su27.json,target_su27.json,27,35,12,0.9987774048789773,0.9987774048789773,0.0014836831881907592,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/15,circuit_su27.json,target_su27.json,27,35,15,0.9998897703392038,0.9998897703392038,0.00026007500238571046,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/2,circuit_su27.json,target_su27.json,27,35,2,0.738081601121315,0.738081601121315,1.8677055885739634e-99,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/20,circuit_su27.json,target_su27.json,27,35,20,0.999930179302489,0.9999301793024887,0.00010224690859707282,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/4,circuit_su27.json,target_su27.json,27,35,4,0.738081601121313,0.7380816011213129,9.78338146632567e-17,True,ok
+Calcolo_FFT_108/twiddle_108_v_gate/8,circuit_su27.json,target_su27.json,27,35,8,0.7380816011212681,0.7380816011212681,2.4762759403728484e-15,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/1,circuit_su27.json,target_su27.json,27,35,1,0.7380816011213152,0.7380816011213152,1.6966165256208106e-100,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/10,circuit_su27.json,target_su27.json,27,35,10,0.999308061818686,0.9993080618186863,0.010547694373207734,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/15,circuit_su27.json,target_su27.json,27,35,15,0.9998935214476279,0.9998935214476279,0.0008381330650183767,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/2,circuit_su27.json,target_su27.json,27,35,2,0.7380816011213152,0.7380816011213152,1.0000100984959703e-97,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/20,circuit_su27.json,target_su27.json,27,35,20,0.9999496515250101,0.9999496515250095,0.00020410291856489473,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/4,circuit_su27.json,target_su27.json,27,35,4,0.738081601121313,0.7380816011213129,2.5965894058886062e-14,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/48,circuit_su27.json,target_su27.json,27,35,48,0.2319187764311668,0.9999387019545168,4.589888854263699e-05,True,MISMATCH
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/5,circuit_su27.json,target_su27.json,27,35,5,0.9215958312751698,0.9215958312751698,0.1704892841028401,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/6,circuit_su27.json,target_su27.json,27,35,6,0.9438284679411734,0.9438284679411736,0.08939867939455189,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/8,circuit_su27.json,target_su27.json,27,35,8,0.7380816011212352,0.7380816011212351,1.450189116125031e-14,True,ok
+Calcolo_FFT_108/twiddle_108_v_inverse_gate/8 (Copy),circuit_su27.json,target_su27.json,27,35,10,0.999308061818686,0.9993080618186863,0.010547694373207734,True,ok
+Calcolo_FFT_27/FFT_Z3/10,circuit_su27.json,target_su27.json,27,35,10,0.48762170820271583,0.48762170820271583,0.2593845989069962,True,ok
+Calcolo_FFT_27/FFT_Z3/15,circuit_su27.json,target_su27.json,27,35,15,0.6354384379674436,0.6354384379674436,0.1758147519828713,True,ok
+Calcolo_FFT_27/FFT_Z3/20,circuit_su27.json,target_su27.json,27,35,20,0.7681894057594376,0.7681894057594376,0.09905399600239621,True,ok
+Calcolo_FFT_27/FFT_Z3/25,circuit_su27.json,target_su27.json,27,35,25,0.919593515265133,0.9195935152651332,0.05305322256304679,True,ok
+Calcolo_FFT_27/FFT_Z3/30,circuit_su27.json,target_su27.json,27,35,30,0.9515567786117877,0.9515567786117877,0.037202827599809786,True,ok
+Calcolo_FFT_27/FFT_Z3/35,circuit_su27.json,target_su27.json,27,35,35,0.9969557498072545,0.9969557498072548,0.016070461690544914,True,ok
+Calcolo_FFT_27/FFT_Z3/40,circuit_su27.json,target_su27.json,27,35,40,0.9995905085726273,0.9995905085726275,0.006185650081794491,True,ok
+Calcolo_FFT_27/FFT_Z3/50,circuit_su27.json,target_su27.json,27,35,50,0.9998508663900083,0.9998508663900083,0.003036262894241424,True,ok
+Calcolo_FFT_27/Twiddle Delta27/10,circuit_su27.json,target_su27.json,27,35,10,0.38377649973566413,0.38377649973566413,1.8581832453155829,True,ok
+Calcolo_FFT_27/Twiddle Delta27/100,circuit_su27.json,target_su27.json,27,35,100,0.8570977297222591,0.8570977297222584,0.04496916262759812,True,ok
+Calcolo_FFT_27/Twiddle Delta27/105,circuit_su27.json,target_su27.json,27,35,105,0.856792008970486,0.8567920089704869,0.9764392449325066,True,ok
+Calcolo_FFT_27/Twiddle Delta27/110,circuit_su27.json,target_su27.json,27,35,110,0.9998460326086588,0.999846032608659,0.0008075674026035029,True,ok
+Calcolo_FFT_27/Twiddle Delta27/120,circuit_su27.json,target_su27.json,27,35,120,0.9999211303177977,0.9999211303177986,0.0002971505983006235,True,ok
+Calcolo_FFT_27/Twiddle Delta27/15,circuit_su27.json,target_su27.json,27,35,15,0.5874403891455423,0.587440389145543,1.0467281582688628,True,ok
+Calcolo_FFT_27/Twiddle Delta27/20,circuit_su27.json,target_su27.json,27,35,20,0.7203471969352889,0.7203471969352891,0.9127025836300495,True,ok
+Calcolo_FFT_27/Twiddle Delta27/30,circuit_su27.json,target_su27.json,27,35,30,0.7252753483581788,0.7252753483581784,0.9714649316427895,True,ok
+Calcolo_FFT_27/Twiddle Delta27/40,circuit_su27.json,target_su27.json,27,35,40,0.8272865572942005,0.827286557294201,0.4857775482623045,True,ok
+Calcolo_FFT_27/Twiddle Delta27/50,circuit_su27.json,target_su27.json,27,35,50,0.8420675261593992,0.8420675261593984,0.7533006415403454,True,ok
+Calcolo_FFT_27/Twiddle Delta27/60,circuit_su27.json,target_su27.json,27,35,60,0.8401248468555418,0.840124846855542,0.7936831839927493,True,ok
+Calcolo_FFT_27/Twiddle Delta27/70,circuit_su27.json,target_su27.json,27,35,70,0.7255550369126372,0.7255550369126362,0.07319665737418929,True,ok
+Calcolo_FFT_27/Twiddle Delta27/75,circuit_su27.json,target_su27.json,27,35,75,0.8527655682505881,0.8527655682505875,0.49052595963154927,True,ok
+Calcolo_FFT_27/Twiddle Delta27/9,circuit_su27.json,target_su27.json,27,35,9,0.40689900223109,0.4068990022310897,1.4849531850760909,True,ok
+Calcolo_FFT_27/Twiddle Delta27/90,circuit_su27.json,target_su27.json,27,35,90,0.8561976383022072,0.8561976383022072,0.13264113827529248,True,ok
+Calcolo_FFT_27/dft delta 27/20,circuit_su27.json,target_su27.json,27,35,20,0.3333333331429322,0.3333333331429322,1.6144217036732537e-09,True,ok
+Calcolo_FFT_27/dft delta 27/20 (Copy),circuit_su27.json,target_su27.json,27,35,20,0.3333333331429322,0.3333333331429322,1.6144217036732537e-09,True,ok
+Calcolo_FFT_27/dft delta 27/40,circuit_su27.json,target_su27.json,27,35,40,0.333333332303163,0.333333332303163,1.4711808292256653e-08,True,ok
+Calcolo_FFT_27/dft delta 27/50,circuit_su27.json,target_su27.json,27,35,50,0.33333320001209205,0.33333320001209177,5.629459526092218e-07,True,ok
+Calcolo_FFT_27/dft delta 27/55,circuit_su27.json,target_su27.json,27,35,55,0.3333333177726098,0.3333333177726098,6.360153406294673e-08,True,ok
+Calcolo_FFT_27/dft delta 27/57,circuit_su27.json,target_su27.json,27,35,57,0.33333315272730296,0.33333315272730296,1.350753212536596e-06,True,ok
+Calcolo_FFT_27/dft delta 27/58/57,circuit_su27.json,target_su27.json,27,35,57,0.33333315272730296,0.33333315272730296,1.350753212536596e-06,True,ok
+Calcolo_FFT_27/dft delta 27/58/59,circuit_su27.json,target_su27.json,27,35,59,0.8958818605781598,0.8958818605781598,0.019175856476626243,True,ok
+Calcolo_FFT_27/dft delta 27/58,circuit_su27.json,target_su27.json,27,35,58,0.8862708491861131,0.8862708491861132,0.046530765479686056,True,ok
+Calcolo_FFT_27/dft delta 27/59,circuit_su27.json,target_su27.json,27,35,59,0.8958818605781598,0.8958818605781598,0.019175856476626243,True,ok
+Calcolo_FFT_27/dft delta 27/59 (Copy),circuit_su27.json,target_su27.json,27,35,59,0.8958818605781598,0.8958818605781598,0.019175856476626243,True,ok
+Calcolo_FFT_27/dft delta 27/60,circuit_su27.json,target_su27.json,27,35,60,0.971180242153872,0.9711802421538729,0.01949782433822142,True,ok
+Calcolo_FFT_27/dft delta 27/65,circuit_su27.json,target_su27.json,27,35,65,0.9763649400868007,0.9763649400868007,0.020243400879004943,True,ok
+Calcolo_FFT_27/dft delta 27/70,circuit_su27.json,target_su27.json,27,35,70,0.9996851973327049,0.9996851973327044,0.003704883126126094,True,ok
+Calcolo_FFT_27/dft delta 27/75,circuit_su27.json,target_su27.json,27,35,75,0.9997678429881895,0.9997678429881895,0.0026146598296338604,True,ok
+Calcolo_FFT_27/dft delta 27/80,circuit_su27.json,target_su27.json,27,35,80,0.9999294441265417,0.9999294441265415,0.0009155961564371464,True,ok
+Calcolo_FFT_54/FFT_54_phase/1,circuit_su27.json,target_su27.json,27,35,1,0.9999999999999998,0.9999999999999998,2.866118569385222e-101,True,ok
+Calcolo_FFT_54/FFT_54_phase/10,circuit_su27.json,target_su27.json,27,35,10,0.9999999999993352,0.9999999999993352,8.785902013718839e-14,True,ok
+Calcolo_FFT_54/FFT_54_phase/20,circuit_su27.json,target_su27.json,27,35,48,0.9999998902471502,0.9999998902471504,1.0118168028922106e-07,True,ok
+Calcolo_FFT_54/FFT_54_phase/4,circuit_su27.json,target_su27.json,27,35,4,0.9999999999999958,0.9999999999999956,6.041676058141903e-15,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/1,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/1,circuit_su4.json,target_su27.json,4,12,1,0.4999999999999993,0.4999999999999993,1.7454275421073157e-102,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/2,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/2,circuit_su4.json,target_su27.json,4,12,2,0.4999999999999993,0.4999999999999993,3.271045488120217e-101,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/3,circuit_su4.json,target_su27.json,4,12,3,0.4999999999999993,0.4999999999999991,1.5589854967642044e-18,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/4,circuit_su4.json,target_su27.json,4,12,4,0.9993860941283741,0.9993860941283741,0.0023779292555309536,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/5,circuit_su4.json,target_su27.json,4,12,5,0.9998665087291363,0.9998665087291365,0.000521281710501074,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/6,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/6,circuit_su4.json,target_su27.json,4,12,6,0.9999974916213674,0.9999974916213676,1.0032638943984616e-05,True,ok
+Calcolo_FFT_54/dft (on ququart: Hadamard)/8,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_FFT_54/dft (on ququart: Hadamard)/8,circuit_su4.json,target_su27.json,4,12,8,0.9999986609366271,0.9999986609366276,5.355571809020515e-06,True,ok
+Calcolo_FFT_54/twiddle_54_ft/10,circuit_su27.json,target_su27.json,27,35,10,0.9989211824415789,0.9989211824415789,0.002792182081450684,True,ok
+Calcolo_FFT_54/twiddle_54_ft/15,circuit_su27.json,target_su27.json,27,35,15,0.9995183203868997,0.9995183203868999,0.001342030931735273,True,ok
+Calcolo_FFT_54/twiddle_54_ft/2,circuit_su27.json,target_su27.json,27,35,2,0.31667801428866,0.31667801428866,0.9714074621968395,True,ok
+Calcolo_FFT_54/twiddle_54_ft/20,circuit_su27.json,target_su27.json,27,35,20,0.999822897303245,0.999822897303245,0.00031028525508249515,True,ok
+Calcolo_FFT_54/twiddle_54_ft/3,circuit_su27.json,target_su27.json,27,35,3,0.6289289220053362,0.6289289220053362,0.46225035480135124,True,ok
+Calcolo_FFT_54/twiddle_54_ft/4,circuit_su27.json,target_su27.json,27,35,4,0.7514840857471347,0.7514840857471349,0.47861221102423035,True,ok
+Calcolo_FFT_54/twiddle_54_ft/6,circuit_su27.json,target_su27.json,27,35,6,0.9295611723150065,0.9295611723150069,0.08263147941929576,True,ok
+Calcolo_FFT_54/twiddle_54_ft/8,circuit_su27.json,target_su27.json,27,35,8,0.9926039442426217,0.9926039442426221,0.01231283523282265,True,ok
+Calcolo_inversa/Calcolo coniugata/10,circuit_su27.json,target_su27.json,27,35,10,0.6885336375619495,0.6885336375619495,0.8409489487388957,True,ok
+Calcolo_inversa/Calcolo coniugata/100,circuit_su27.json,target_su27.json,27,35,100,0.9997724620374411,0.9997724620374413,0.0005493012938923019,True,ok
+Calcolo_inversa/Calcolo coniugata/2,circuit_su27.json,target_su27.json,27,35,2,0.10218821179058508,0.10218821179058508,1.5177328444818465,True,ok
+Calcolo_inversa/Calcolo coniugata/20,circuit_su27.json,target_su27.json,27,35,20,0.8475188606714491,0.8475188606714482,0.7977794151164238,True,ok
+Calcolo_inversa/Calcolo coniugata/20 (Copy),circuit_su27.json,target_su27.json,27,35,20,0.8463219145416007,0.8463219145416009,0.5519926738544065,True,ok
+Calcolo_inversa/Calcolo coniugata/30,circuit_su27.json,target_su27.json,27,35,40,0.8554442683401451,0.8554442683401451,0.435975027793715,True,ok
+Calcolo_inversa/Calcolo coniugata/30 copy,circuit_su27.json,target_su27.json,27,35,30,0.8529554741513484,0.8529554741513484,0.20454129767123377,True,ok
+Calcolo_inversa/Calcolo coniugata/30_2,circuit_su27.json,target_su27.json,27,35,30,0.8556464659172689,0.8556464659172689,0.042147652832172866,True,ok
+Calcolo_inversa/Calcolo coniugata/40,circuit_su27.json,target_su27.json,27,35,40,0.8563715041926742,0.8563715041926739,0.07104448561056721,True,ok
+Calcolo_inversa/Calcolo coniugata/5,circuit_su27.json,target_su27.json,27,35,5,0.37553567108455826,0.37553567108455826,0.8071292278280873,True,ok
+Calcolo_inversa/Calcolo coniugata/6,circuit_su27.json,target_su27.json,27,35,6,0.48095557009863493,0.48095557009863504,1.1387620462346266,True,ok
+Calcolo_inversa/Calcolo coniugata/60,circuit_su27.json,target_su27.json,27,35,60,0.8572836429926796,0.85728364299268,0.04417956469429239,True,ok
+Calcolo_inversa/Calcolo coniugata/7,circuit_su27.json,target_su27.json,27,35,7,0.5478619609920745,0.5478619609920745,1.0583281451633044,True,ok
+Calcolo_inversa/Calcolo coniugata/70,circuit_su27.json,target_su27.json,27,35,70,0.9914938743985474,0.991493874398547,0.04568830612926425,True,ok
+Calcolo_inversa/Calcolo coniugata/8,circuit_su27.json,target_su27.json,27,35,8,0.6294067649399954,0.6294067649399959,0.9627265834669517,True,ok
+Calcolo_inversa/Calcolo coniugata/80,circuit_su27.json,target_su27.json,27,35,80,0.9987443357445553,0.9987443357445549,0.007490277976003799,True,ok
+Calcolo_inversa/Calcolo coniugata/90,circuit_su27.json,target_su27.json,27,35,90,0.9996369794834224,0.9996369794834236,0.0011465606315481534,True,ok
+Calcolo_inversa/Calcolo inversa/10,circuit_su27.json,target_su27.json,27,35,10,0.495530819828359,0.495530819828359,2.271683735236093,True,ok
+Calcolo_inversa/Calcolo inversa/15,circuit_su27.json,target_su27.json,27,35,15,0.6471209667815906,0.6471209667815909,1.146302313646575,True,ok
+Calcolo_inversa/Calcolo inversa/20,circuit_su27.json,target_su27.json,27,35,20,0.7221333761914857,0.7221333761914855,1.0145900276988267,True,ok
+Calcolo_inversa/Calcolo inversa/25,circuit_su27.json,target_su27.json,27,35,25,0.9732054802382609,0.9732054802382603,0.09221745405306143,True,ok
+Calcolo_inversa/Calcolo inversa/40,circuit_su27.json,target_su27.json,27,35,40,0.9979827338344254,0.9979827338344254,0.00891959738135802,True,ok
+Calcolo_inversa/Calcolo inversa/50,circuit_su27.json,target_su27.json,27,35,50,0.9990861898677923,0.9990861898677932,0.0038705947281087137,True,ok
+Calcolo_inversa/Calcolo inversa/80,circuit_su27.json,target_su27.json,27,35,80,0.9996300338910885,0.9996300338910887,0.0011230855316331167,True,ok
+Calcolo_inversa/Calcolo inversa/85,circuit_su27.json,target_su27.json,27,35,85,0.9997130058972445,0.9997130058972445,0.0009993354937762795,True,ok
+Calcolo_inversa/Calcolo inversa/Inversa_48,circuit_su27.json,target_su27.json,27,35,48,0.9989821370636248,0.9989821370636242,0.005295566138768015,True,ok
+Calcolo_inversa/Calcolo inversa/Inversa_60,circuit_su27.json,target_su27.json,27,35,60,0.9993828701368971,0.9993828701368971,0.0027853587552847344,True,ok
+Calcolo_inversa/Calcolo inversa/inversa_55,circuit_su27.json,target_su27.json,27,35,55,0.9991737555717761,0.9991737555717763,0.002648401378090945,True,ok
+Calcolo_inversa/Calcolo inversa/inversa_65,circuit_su27.json,target_su27.json,27,35,65,0.9994725914010638,0.9994725914010643,0.001498114469880317,True,ok
+Calcolo_inversa/Calcolo inversa/inversa_70,circuit_su27.json,target_su27.json,27,35,70,0.9995751175922508,0.9995751175922508,0.0014857164913230747,True,ok
+Calcolo_inversa/Calcolo inversa/inversa_75,circuit_su27.json,target_su27.json,27,35,75,0.9996272344073341,0.9996272344073348,0.001250996547853401,True,ok
+Calcolo_inversa/Calcolo inversa/new inversa/30,circuit_su27.json,target_su27.json,27,35,30,0.8563243167620753,0.8563243167620753,0.1952063883554152,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/10,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/10,circuit_su4.json,target_su27.json,4,12,10,0.9999999823324336,0.9999999823324336,7.060690200707967e-08,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/15,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/15,circuit_su4.json,target_su27.json,4,12,15,0.9999999660871376,0.999999966087138,1.3539253007169487e-07,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/20,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/20,circuit_su4.json,target_su27.json,4,12,20,0.9999999934417452,0.9999999934417447,2.611914783880421e-08,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/25,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/25,circuit_su4.json,target_su27.json,4,12,25,0.9999999933654147,0.9999999933654145,2.6525677124469157e-08,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/3/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/3/4,circuit_su4.json,target_su27.json,4,12,4,0.998731418258007,0.998731418258007,0.004726915098378543,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/3,circuit_su4.json,target_su27.json,4,12,3,0.9160266552317731,0.9160266552317728,0.16415512663597898,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/4,circuit_su4.json,target_su27.json,4,12,4,0.998731418258007,0.998731418258007,0.004726915098378543,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/5,circuit_su4.json,target_su27.json,4,12,5,0.9997685113766535,0.9997685113766539,0.0009064285267491816,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/6,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/6,circuit_su4.json,target_su27.json,4,12,6,0.999996519815335,0.9999965198153348,1.3846554742056083e-05,True,ok
+Calcolo_inversa/Calcolo inversa h ququart/7,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+Calcolo_inversa/Calcolo inversa h ququart/7,circuit_su4.json,target_su27.json,4,12,7,0.9999998782657998,0.9999998782658005,4.832603959943226e-07,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/10,circuit_su27.json,target_su27.json,27,37,8,0.6287077753088373,0.6287077753088374,0.9494332074851478,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/100,circuit_su27.json,target_su27.json,27,37,100,0.8571931784924709,0.8571931784924707,0.0155717267276947,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/14,circuit_su27.json,target_su27.json,27,37,14,0.8299619578643509,0.8299619578643516,0.31781832920212993,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/2,circuit_su27.json,target_su27.json,27,35,2,0.10218817921647898,0.10218817921647898,1.517139756444651,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/20,circuit_su27.json,target_su27.json,27,37,8,0.6287077753088373,0.6287077753088374,0.9494332074851478,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/25,circuit_su27.json,target_su27.json,27,37,25,0.8543800805587514,0.8543800805587514,0.13564443061971618,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/30,circuit_su27.json,target_su27.json,27,37,30,0.8548758387535199,0.8548758387535201,0.06292267787459999,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/4,circuit_su27.json,target_su27.json,27,35,4,0.3203523823632519,0.32035238236325203,1.2505891084413632,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/40,circuit_su27.json,target_su27.json,27,37,40,0.855930992516497,0.8559309925164978,0.08734426928529274,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/60,circuit_su27.json,target_su27.json,27,37,60,0.8567923415830329,0.8567923415830329,0.05196719515612125,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/8,circuit_su27.json,target_su27.json,27,35,8,0.6393549973309776,0.6393549973309779,0.46460813432525416,True,ok
+Calcolo_inversa/calcolo inversa della coniugata/80,circuit_su27.json,target_su27.json,27,37,80,0.856955401319141,0.856955401319141,0.0490993392652765,True,ok
+trace_gate/2,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/2,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/2,circuit_su7.json,target_su27.json,7,15,2,0.5493934276130266,0.5493934276130266,0.7960380605862528,True,ok
+trace_gate/3,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/3,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/3,circuit_su7.json,target_su27.json,7,15,3,0.7858398708180332,0.7858398708180336,0.8805154394715727,True,ok
+trace_gate/4,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/4,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/4,circuit_su7.json,target_su27.json,7,15,4,0.9199958808559053,0.9199958808559056,0.2792963696817572,True,ok
+trace_gate/5,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/5,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/5,circuit_su7.json,target_su27.json,7,15,5,0.9399847188846517,0.9399847188846515,0.04776014086399175,True,ok
+trace_gate/6,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/6,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/6,circuit_su7.json,target_su27.json,7,15,6,0.9955898013979969,0.9955898013979962,0.015897604206652628,True,ok
+trace_gate/7,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/7,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/7,circuit_su7.json,target_su27.json,7,15,7,0.9986509293142766,0.998650929314277,0.005044276142278281,True,ok
+trace_gate/8,circuit_su27.json,target_su27.json,27,,,,,,,stale (target has other N)
+trace_gate/8,circuit_su4.json,target_su27.json,4,,,,,,,stale (target has other N)
+trace_gate/8,circuit_su7.json,target_su27.json,7,15,8,0.999816043634107,0.999816043634107,0.0009239948132546762,True,ok

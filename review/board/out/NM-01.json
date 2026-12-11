@@ -1,0 +1,35 @@
+{
+ "id": "NM-01",
+ "kind": "edit",
+ "chapter": "Sec. II Qudits",
+ "file": "paper/main.tex",
+ "flags": [
+  "denis"
+ ],
+ "note": "Name the qudits by dimension with the Greek-numeral convention used in our other drafts (quoctit d=8, quhexadecit d=16, qutriacontadit).",
+ "why": "A 27-gon is a heptacosagon, which gives quheptacosadit, matching the -adit ending of qutriacontadit. No name for d=27 appears anywhere in ~/Desktop; the monthly-meeting slides say \"d=27 ⊗ d=4 qudit pair\". The d=7 trace ancilla becomes a quheptit. Option B (quicosiheptit) uses the other Greek form of 27.",
+ "options": [
+  {
+   "key": "A",
+   "label": "quheptacosadit (d=27), ququart (d=4), quheptit (d=7)",
+   "short": "quheptacosadit",
+   "recommended": true
+  },
+  {
+   "key": "B",
+   "label": "quicosiheptit (d=27), ququart (d=4), quheptit (d=7)",
+   "short": "quicosiheptit"
+  },
+  {
+   "key": "C",
+   "label": "No names; write \"27-level qudit\" and \"ququart\"",
+   "short": "no names"
+  }
+ ],
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 1,
+ "current": "Let's define here a qudit \\cite{Wang:2020ife, Grassl:2002lsw} which is a generalization of a two-level state called qubit.\n…\nqudit (d=27) and ququart register.",
+ "proposed": "Let's define here a qudit \\cite{Wang:2020ife, Grassl:2002lsw} which is a generalization of a two-level state called qubit.\nSince several dimensions appear in this work, we name each qudit by its dimension with the Greek numeral: the register $\\ket{b}_4$ is a ququart ($d=4$), the trace ancilla $\\ket{c}_7$ is a quheptit ($d=7$), and the register $\\ket{a}_{27}$ is a quheptacosadit ($d=27$).\n…\nquheptacosadit and ququart register."
+}

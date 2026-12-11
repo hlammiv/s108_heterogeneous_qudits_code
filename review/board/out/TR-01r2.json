@@ -1,0 +1,18 @@
+{
+ "id": "TR-01r2",
+ "kind": "edit",
+ "chapter": "Sec. VII Trace gate",
+ "file": "paper/main.tex",
+ "flags": [
+  "number",
+  "script"
+ ],
+ "note": "TR-01 rev 2 (option A): relabel Re Tr in the three trace equations to match Table II.",
+ "why": "The character table of 2405.05973 (defining rep) gives Re Tr per class: C1 3; C2,C3 -3/2; C4,C5 0; C6 -1; C7,C8 1/2; C9,C12 1; C10,C11,C13,C14 -1/2. That matches the class column and N column of Table II row by row, so only the order in the equations is wrong.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 13,
+ "current": "Re(Tr(g)) =(3,-3/2,-1,-\\frac{1}{2},0,1,\\frac{1}{2}).\n…\nH'=diag(3,-3/2,-1,-1/2,0,1,1/2).\n…\n\\vec\\theta_k=\\theta(3,-3/2,-1,-1/2,0,1,1/2)",
+ "proposed": "Re(Tr(g)) =(3,-3/2,0,-1,\\frac{1}{2},1,-\\frac{1}{2}).\n…\nH'=diag(3,-3/2,0,-1,1/2,1,-1/2).\n…\n\\vec\\theta_k=\\theta(3,-3/2,0,-1,1/2,1,-1/2)"
+}

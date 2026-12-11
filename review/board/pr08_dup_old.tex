@@ -1,0 +1,17 @@
+If we want to see it acting on qudit $ \ket{a} $ of d=27 the best thing is to see such a qudit in a finite field formalism, so $ \ket{a} \in \mathbb{F} $ , let us visualize it like
+$ \ket{p,q,r} $. This, under the action of two $ H_3 $, i.e. Hadamard gates defined on qutrits, is transformed in the following way
+\begin{equation}
+    \ket{a_0, a_1, a_2} \rightarrow \ket{H_3 a_0, H_3 a_1, a_2} 
+\end{equation}
+applying the twiddle operator we obtain
+\begin{equation}
+    \ket{p^{\prime}, q^{\prime}, r^{\prime}} \rightarrow \ket{p^{\prime}, q^{\prime}+ p^{\prime}r^{\prime}, r^{\prime}} 
+\end{equation}
+Then for the DFT application there is a $ H_3 $ gate which acts as 
+\begin{equation}
+    \ket{a_0,a_1,a_2} \rightarrow \ket{a_0,a_1,H_3 a_2}\,.
+\end{equation}
+We know actually how to realize Quantum Fourier Transform on qutrit + qubit register for $ \ds $, so let us engineer it on the register of qudits of $ d=27 $ and $ d=4 $ as usual.
+\subsection{Fourier transform of $\Delta(27)$}
+In order to realize the whole Fourier Transform we have to first start with its realization for the $ \Delta(27) $ group which for the  qutrits $ \ket{\omega} \ket{c} \ket{E} $ looks like the following.
+% (duplicated passage: see \cref{fig:fft_delta27})

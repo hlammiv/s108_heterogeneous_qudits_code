@@ -1,0 +1,532 @@
+CUCONJ  rj      L= 10 dim= 35 F=0.886487 F120=0.892150  recompile_joint/circuits/cuconj/L10.json
+CUCONJ  rj      L= 12 dim= 35 F=0.936431 F120=0.940402  recompile_joint/circuits/cuconj/L12.json
+CUCONJ  rj      L= 14 dim= 35 F=0.971139 F120=0.972458  recompile_joint/circuits/cuconj/L14.json
+CUCONJ  rj      L= 16 dim= 35 F=0.981017 F120=0.984312  recompile_joint/circuits/cuconj/L16.json
+CUCONJ  rj      L= 18 dim= 35 F=0.991973 F120=0.992595  recompile_joint/circuits/cuconj/L18.json
+CUCONJ  rj      L= 20 dim= 35 F=0.997099 F120=0.997175  recompile_joint/circuits/cuconj/L20.json
+CUCONJ  rj      L= 22 dim= 35 F=0.998482 F120=0.998760  recompile_joint/circuits/cuconj/L22.json
+CUCONJ  rj      L= 24 dim= 35 F=0.999245 F120=0.999486  recompile_joint/circuits/cuconj/L24.json
+CUCONJ  rj      L= 26 dim= 35 F=0.999490 F120=0.999646  recompile_joint/circuits/cuconj/L26.json
+CUCONJ  rj      L= 28 dim= 35 F=0.999578 F120=0.999819  recompile_joint/circuits/cuconj/L28.json
+CUCONJ  rj      L= 30 dim= 35 F=0.999661 F120=0.999763  recompile_joint/circuits/cuconj/L30.json
+CUCONJ  rj      L= 32 dim= 35 F=0.999629 F120=0.999851  recompile_joint/circuits/cuconj/L32.json
+CUCONJ  rj      L= 34 dim= 35 F=0.999778 F120=0.999881  recompile_joint/circuits/cuconj/L34.json
+CUCONJ  rj      L= 36 dim= 35 F=0.999723 F120=0.999867  recompile_joint/circuits/cuconj/L36.json
+CUCONJ  rj      L= 38 dim= 35 F=0.999781 F120=0.999883  recompile_joint/circuits/cuconj/L38.json
+CUCONJ  rj      L=  4 dim= 35 F=0.524852 F120=0.524827  recompile_joint/circuits/cuconj/L4.json
+CUCONJ  rj      L= 40 dim= 35 F=0.999789 F120=0.999936  recompile_joint/circuits/cuconj/L40.json
+CUCONJ  rj      L= 44 dim= 35 F=0.999689 F120=0.999919  recompile_joint/circuits/cuconj/L44.json
+CUCONJ  rj      L= 45 dim= 35 F=0.999720 F120=0.999951  recompile_joint/circuits/cuconj/L45.json
+CUCONJ  rj      L= 46 dim= 35 F=0.999794 F120=0.999887  recompile_joint/circuits/cuconj/L46.json
+CUCONJ  rj      L= 49 dim= 35 F=0.999651 F120=0.999973  recompile_joint/circuits/cuconj/L49.json
+CUCONJ  rj      L= 50 dim= 35 F=0.999636 F120=0.999950  recompile_joint/circuits/cuconj/L50.json
+CUCONJ  rj      L= 52 dim= 35 F=0.999723 F120=0.999923  recompile_joint/circuits/cuconj/L52.json
+CUCONJ  rj      L= 53 dim= 35 F=0.999673 F120=0.999972  recompile_joint/circuits/cuconj/L53.json
+CUCONJ  rj      L=  6 dim= 35 F=0.690620 F120=0.690602  recompile_joint/circuits/cuconj/L6.json
+CUCONJ  rj      L= 60 dim= 35 F=0.999497 F120=0.999875  recompile_joint/circuits/cuconj/L60.json
+CUCONJ  rj      L= 61 dim= 35 F=0.999655 F120=0.999974  recompile_joint/circuits/cuconj/L61.json
+CUCONJ  rj      L=  8 dim= 35 F=0.824401 F120=0.824220  recompile_joint/circuits/cuconj/L8.json
+DFT27   rf      L= 10 dim= 35 F=0.999923 F120=0.999923  recompile_fft/circuits/dft27/L10.json
+DFT27   rf      L=  3 dim= 35 F=0.922895 F120=0.922895  recompile_fft/circuits/dft27/L3.json
+DFT27   rf      L=  5 dim= 35 F=0.994851 F120=0.994851  recompile_fft/circuits/dft27/L5.json
+DFT27   rf      L= 58 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/dft27/L58.json
+DFT27   rf      L= 59 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/dft27/L59.json
+DFT27   rf      L= 60 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/dft27/L60.json
+DFT27   rf      L= 65 dim= 35 F=0.999998 F120=0.999998  recompile_fft/circuits/dft27/L65.json
+DFT27   rf      L=  7 dim= 35 F=0.999801 F120=0.999801  recompile_fft/circuits/dft27/L7.json
+DFT27   rf      L= 70 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/dft27/L70.json
+DFT27   rf      L= 75 dim= 35 F=0.999995 F120=0.999952  recompile_fft/circuits/dft27/L75.json
+DFT27   rf      L= 80 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/dft27/L80.json
+DFT27   rj      L= 10 dim= 35 F=0.999900 F120=0.999898  recompile_joint/circuits/DFT27/L10.json
+DFT27   rj      L= 11 dim= 35 F=0.999930 F120=0.999930  recompile_joint/circuits/DFT27/L11.json
+DFT27   rj      L= 12 dim= 35 F=0.999978 F120=0.999978  recompile_joint/circuits/DFT27/L12.json
+DFT27   rj      L= 13 dim= 35 F=0.999982 F120=0.999982  recompile_joint/circuits/DFT27/L13.json
+DFT27   rj      L= 14 dim= 35 F=0.999917 F120=0.999911  recompile_joint/circuits/DFT27/L14.json
+DFT27   rj      L= 15 dim= 35 F=0.999980 F120=0.999980  recompile_joint/circuits/DFT27/L15.json
+DFT27   rj      L= 16 dim= 35 F=0.999972 F120=0.999971  recompile_joint/circuits/DFT27/L16.json
+DFT27   rj      L= 17 dim= 35 F=0.999964 F120=0.999962  recompile_joint/circuits/DFT27/L17.json
+DFT27   rj      L= 18 dim= 35 F=0.999978 F120=0.999976  recompile_joint/circuits/DFT27/L18.json
+DFT27   rj      L= 19 dim= 35 F=0.999960 F120=0.999955  recompile_joint/circuits/DFT27/L19.json
+DFT27   rj      L=  2 dim= 35 F=0.823729 F120=0.823729  recompile_joint/circuits/DFT27/L2.json
+DFT27   rj      L= 20 dim= 35 F=0.999973 F120=0.999970  recompile_joint/circuits/DFT27/L20.json
+DFT27   rj      L= 22 dim= 35 F=0.999966 F120=0.999961  recompile_joint/circuits/DFT27/L22.json
+DFT27   rj      L= 24 dim= 35 F=0.999959 F120=0.999944  recompile_joint/circuits/DFT27/L24.json
+DFT27   rj      L= 26 dim= 35 F=0.999936 F120=0.999914  recompile_joint/circuits/DFT27/L26.json
+DFT27   rj      L= 28 dim= 35 F=0.999929 F120=0.999895  recompile_joint/circuits/DFT27/L28.json
+DFT27   rj      L=  3 dim= 35 F=0.928229 F120=0.928229  recompile_joint/circuits/DFT27/L3.json
+DFT27   rj      L= 30 dim= 35 F=0.999947 F120=0.999903  recompile_joint/circuits/DFT27/L30.json
+DFT27   rj      L= 32 dim= 35 F=0.999902 F120=0.999777  recompile_joint/circuits/DFT27/L32.json
+DFT27   rj      L= 34 dim= 35 F=0.999934 F120=0.999862  recompile_joint/circuits/DFT27/L34.json
+DFT27   rj      L= 36 dim= 35 F=0.999956 F120=0.999913  recompile_joint/circuits/DFT27/L36.json
+DFT27   rj      L=  4 dim= 35 F=0.977062 F120=0.977062  recompile_joint/circuits/DFT27/L4.json
+DFT27   rj      L= 40 dim= 35 F=0.999935 F120=0.999852  recompile_joint/circuits/DFT27/L40.json
+DFT27   rj      L= 45 dim= 35 F=0.999924 F120=0.999777  recompile_joint/circuits/DFT27/L45.json
+DFT27   rj      L=  5 dim= 35 F=0.992494 F120=0.992493  recompile_joint/circuits/DFT27/L5.json
+DFT27   rj      L= 50 dim= 35 F=0.999895 F120=0.999699  recompile_joint/circuits/DFT27/L50.json
+DFT27   rj      L=  6 dim= 35 F=0.998552 F120=0.998552  recompile_joint/circuits/DFT27/L6.json
+DFT27   rj      L= 60 dim= 35 F=0.999871 F120=0.999601  recompile_joint/circuits/DFT27/L60.json
+DFT27   rj      L=  7 dim= 35 F=0.999823 F120=0.999823  recompile_joint/circuits/DFT27/L7.json
+DFT27   rj      L=  8 dim= 35 F=0.999876 F120=0.999876  recompile_joint/circuits/DFT27/L8.json
+DFT27   rj      L=  9 dim= 35 F=0.999906 F120=0.999906  recompile_joint/circuits/DFT27/L9.json
+FFT_Z3  archive L= 10 dim= 35 F=0.487622 F120=0.487574  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/10/circuit_su27.json
+FFT_Z3  archive L= 15 dim= 35 F=0.635438 F120=0.634726  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/15/circuit_su27.json
+FFT_Z3  archive L= 20 dim= 35 F=0.768189 F120=0.767903  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/20/circuit_su27.json
+FFT_Z3  archive L= 25 dim= 35 F=0.919594 F120=0.918105  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/25/circuit_su27.json
+FFT_Z3  archive L= 30 dim= 35 F=0.951557 F120=0.950727  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/30/circuit_su27.json
+FFT_Z3  archive L= 35 dim= 35 F=0.996956 F120=0.995516  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/35/circuit_su27.json
+FFT_Z3  archive L= 40 dim= 35 F=0.999591 F120=0.996402  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/40/circuit_su27.json
+FFT_Z3  archive L= 50 dim= 35 F=0.999851 F120=0.998933  denis_data/Data and codes/Calcolo_FFT_27/FFT_Z3/50/circuit_su27.json
+FFT_Z3  rj      L= 10 dim= 35 F=0.650638 F120=0.624284  recompile_joint/circuits/FFT_Z3/L10.json
+FFT_Z3  rj      L= 11 dim= 35 F=0.679017 F120=0.674430  recompile_joint/circuits/FFT_Z3/L11.json
+FFT_Z3  rj      L= 12 dim= 35 F=0.700951 F120=0.722322  recompile_joint/circuits/FFT_Z3/L12.json
+FFT_Z3  rj      L= 13 dim= 35 F=0.727711 F120=0.759425  recompile_joint/circuits/FFT_Z3/L13.json
+FFT_Z3  rj      L= 14 dim= 35 F=0.771870 F120=0.788532  recompile_joint/circuits/FFT_Z3/L14.json
+FFT_Z3  rj      L= 15 dim= 35 F=0.762567 F120=0.824175  recompile_joint/circuits/FFT_Z3/L15.json
+FFT_Z3  rj      L= 16 dim= 35 F=0.859181 F120=0.860146  recompile_joint/circuits/FFT_Z3/L16.json
+FFT_Z3  rj      L= 17 dim= 35 F=0.854344 F120=0.893085  recompile_joint/circuits/FFT_Z3/L17.json
+FFT_Z3  rj      L= 18 dim= 35 F=0.898203 F120=0.922733  recompile_joint/circuits/FFT_Z3/L18.json
+FFT_Z3  rj      L= 19 dim= 35 F=0.931895 F120=0.940645  recompile_joint/circuits/FFT_Z3/L19.json
+FFT_Z3  rj      L=  2 dim= 35 F=0.223184 F120=0.218157  recompile_joint/circuits/FFT_Z3/L2.json
+FFT_Z3  rj      L= 20 dim= 35 F=0.935970 F120=0.950424  recompile_joint/circuits/FFT_Z3/L20.json
+FFT_Z3  rj      L= 22 dim= 35 F=0.972353 F120=0.978365  recompile_joint/circuits/FFT_Z3/L22.json
+FFT_Z3  rj      L= 24 dim= 35 F=0.989267 F120=0.991567  recompile_joint/circuits/FFT_Z3/L24.json
+FFT_Z3  rj      L= 26 dim= 35 F=0.990821 F120=0.996014  recompile_joint/circuits/FFT_Z3/L26.json
+FFT_Z3  rj      L= 28 dim= 35 F=0.995592 F120=0.997193  recompile_joint/circuits/FFT_Z3/L28.json
+FFT_Z3  rj      L=  3 dim= 35 F=0.250257 F120=0.250030  recompile_joint/circuits/FFT_Z3/L3.json
+FFT_Z3  rj      L= 30 dim= 35 F=0.993088 F120=0.998858  recompile_joint/circuits/FFT_Z3/L30.json
+FFT_Z3  rj      L= 32 dim= 35 F=0.993535 F120=0.998912  recompile_joint/circuits/FFT_Z3/L32.json
+FFT_Z3  rj      L= 34 dim= 35 F=0.997411 F120=0.999697  recompile_joint/circuits/FFT_Z3/L34.json
+FFT_Z3  rj      L= 36 dim= 35 F=0.999148 F120=0.999708  recompile_joint/circuits/FFT_Z3/L36.json
+FFT_Z3  rj      L= 38 dim= 35 F=0.996087 F120=0.999674  recompile_joint/circuits/FFT_Z3/L38.json
+FFT_Z3  rj      L=  4 dim= 35 F=0.278836 F120=0.277821  recompile_joint/circuits/FFT_Z3/L4.json
+FFT_Z3  rj      L= 40 dim= 35 F=0.997703 F120=0.999455  recompile_joint/circuits/FFT_Z3/L40.json
+FFT_Z3  rj      L= 44 dim= 35 F=0.997248 F120=0.999707  recompile_joint/circuits/FFT_Z3/L44.json
+FFT_Z3  rj      L= 45 dim= 35 F=0.996978 F120=0.999576  recompile_joint/circuits/FFT_Z3/L45.json
+FFT_Z3  rj      L= 46 dim= 35 F=0.995863 F120=0.999804  recompile_joint/circuits/FFT_Z3/L46.json
+FFT_Z3  rj      L= 48 dim= 35 F=0.997404 F120=0.999711  recompile_joint/circuits/FFT_Z3/L48.json
+FFT_Z3  rj      L=  5 dim= 35 F=0.339965 F120=0.339023  recompile_joint/circuits/FFT_Z3/L5.json
+FFT_Z3  rj      L= 50 dim= 35 F=0.999855 F120=0.999555  recompile_joint/circuits/FFT_Z3/L50.json
+FFT_Z3  rj      L= 54 dim= 35 F=0.992655 F120=0.999566  recompile_joint/circuits/FFT_Z3/L54.json
+FFT_Z3  rj      L= 56 dim= 35 F=0.997474 F120=0.999768  recompile_joint/circuits/FFT_Z3/L56.json
+FFT_Z3  rj      L= 58 dim= 35 F=0.992043 F120=0.999633  recompile_joint/circuits/FFT_Z3/L58.json
+FFT_Z3  rj      L=  6 dim= 35 F=0.399622 F120=0.396992  recompile_joint/circuits/FFT_Z3/L6.json
+FFT_Z3  rj      L= 60 dim= 35 F=0.954818 F120=0.999872  recompile_joint/circuits/FFT_Z3/L60.json
+FFT_Z3  rj      L= 66 dim= 35 F=0.947171 F120=0.999941  recompile_joint/circuits/FFT_Z3/L66.json
+FFT_Z3  rj      L=  7 dim= 35 F=0.477370 F120=0.463628  recompile_joint/circuits/FFT_Z3/L7.json
+FFT_Z3  rj      L= 70 dim= 35 F=0.949422 F120=0.999961  recompile_joint/circuits/FFT_Z3/L70.json
+FFT_Z3  rj      L= 72 dim= 35 F=0.944532 F120=0.999932  recompile_joint/circuits/FFT_Z3/L72.json
+FFT_Z3  rj      L= 74 dim= 35 F=0.950933 F120=0.999962  recompile_joint/circuits/FFT_Z3/L74.json
+FFT_Z3  rj      L=  8 dim= 35 F=0.512103 F120=0.506232  recompile_joint/circuits/FFT_Z3/L8.json
+FFT_Z3  rj      L= 80 dim= 35 F=0.952256 F120=0.999928  recompile_joint/circuits/FFT_Z3/L80.json
+FFT_Z3  rj      L= 82 dim= 35 F=0.951780 F120=0.999963  recompile_joint/circuits/FFT_Z3/L82.json
+FFT_Z3  rj      L=  9 dim= 35 F=0.576232 F120=0.573421  recompile_joint/circuits/FFT_Z3/L9.json
+H54     archive L=  1 dim= 12 F=0.500000 F120=0.500000  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/1/circuit_su4.json
+H54     archive L=  2 dim= 12 F=0.500000 F120=0.500000  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/2/circuit_su4.json
+H54     archive L=  3 dim= 12 F=0.500000 F120=0.500000  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/3/circuit_su4.json
+H54     archive L=  4 dim= 12 F=0.999386 F120=0.999386  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/4/circuit_su4.json
+H54     archive L=  5 dim= 12 F=0.999867 F120=0.999866  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/5/circuit_su4.json
+H54     archive L=  6 dim= 12 F=0.999997 F120=0.999997  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/6/circuit_su4.json
+H54     archive L=  8 dim= 12 F=0.999999 F120=0.999999  denis_data/Data and codes/Calcolo_FFT_54/dft (on ququart: Hadamard)/8/circuit_su4.json
+HS      archive L=  1 dim= 12 F=0.721435 F120=0.721435  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/1/circuit_su4.json
+HS      archive L=  2 dim= 12 F=0.946498 F120=0.946498  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/2/circuit_su4.json
+HS      archive L= 20 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/20/circuit_su4.json
+HS      archive L=  3 dim= 12 F=0.998583 F120=0.998583  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/3/circuit_su4.json
+HS      archive L=  4 dim= 12 F=0.999941 F120=0.999941  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/4/circuit_su4.json
+HS      archive L= 10 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/48/circuit_su4.json
+HS      archive L=  5 dim= 12 F=0.999999 F120=0.999999  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/5/circuit_su4.json
+HS      archive L=  6 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/6/circuit_su4.json
+HS      archive L=  8 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_FFT_108/dft ququart gate hadamard/8/circuit_su4.json
+INV27   archive L= 10 dim= 35 F=0.003289 F120=0.003436  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/10/circuit_su27.json
+INV27   archive L= 15 dim= 35 F=0.005964 F120=0.006043  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/15/circuit_su27.json
+INV27   archive L= 20 dim= 35 F=0.003296 F120=0.003294  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/20/circuit_su27.json
+INV27   archive L= 25 dim= 35 F=0.012042 F120=0.011990  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/25/circuit_su27.json
+INV27   archive L= 40 dim= 35 F=0.012330 F120=0.012278  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/40/circuit_su27.json
+INV27   archive L= 50 dim= 35 F=0.012343 F120=0.012350  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/50/circuit_su27.json
+INV27   archive L= 80 dim= 35 F=0.012344 F120=0.012347  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/80/circuit_su27.json
+INV27   archive L= 85 dim= 35 F=0.012342 F120=0.012345  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/85/circuit_su27.json
+INV27   archive L= 48 dim= 35 F=0.012341 F120=0.012343  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/Inversa_48/circuit_su27.json
+INV27   archive L= 60 dim= 35 F=0.012344 F120=0.012343  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/Inversa_60/circuit_su27.json
+INV27   archive L= 55 dim= 35 F=0.012343 F120=0.012342  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/inversa_55/circuit_su27.json
+INV27   archive L= 65 dim= 35 F=0.012343 F120=0.012349  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/inversa_65/circuit_su27.json
+INV27   archive L= 70 dim= 35 F=0.012342 F120=0.012340  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/inversa_70/circuit_su27.json
+INV27   archive L= 75 dim= 35 F=0.012344 F120=0.012341  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa/inversa_75/circuit_su27.json
+INV27   rj      L= 10 dim= 35 F=0.716817 F120=0.717242  recompile_joint/circuits/inv27/L10.json
+INV27   rj      L= 12 dim= 35 F=0.903219 F120=0.908732  recompile_joint/circuits/inv27/L12.json
+INV27   rj      L= 14 dim= 35 F=0.939974 F120=0.941755  recompile_joint/circuits/inv27/L14.json
+INV27   rj      L= 16 dim= 35 F=0.968204 F120=0.968551  recompile_joint/circuits/inv27/L16.json
+INV27   rj      L= 18 dim= 35 F=0.991172 F120=0.991301  recompile_joint/circuits/inv27/L18.json
+INV27   rj      L= 20 dim= 35 F=0.992250 F120=0.994767  recompile_joint/circuits/inv27/L20.json
+INV27   rj      L= 22 dim= 35 F=0.998313 F120=0.998654  recompile_joint/circuits/inv27/L22.json
+INV27   rj      L= 24 dim= 35 F=0.998243 F120=0.998819  recompile_joint/circuits/inv27/L24.json
+INV27   rj      L= 26 dim= 35 F=0.999425 F120=0.999729  recompile_joint/circuits/inv27/L26.json
+INV27   rj      L= 28 dim= 35 F=0.997910 F120=0.998594  recompile_joint/circuits/inv27/L28.json
+INV27   rj      L= 30 dim= 35 F=0.999625 F120=0.999818  recompile_joint/circuits/inv27/L30.json
+INV27   rj      L= 32 dim= 35 F=0.997590 F120=0.999553  recompile_joint/circuits/inv27/L32.json
+INV27   rj      L= 34 dim= 35 F=0.998731 F120=0.999829  recompile_joint/circuits/inv27/L34.json
+INV27   rj      L= 36 dim= 35 F=0.999689 F120=0.999902  recompile_joint/circuits/inv27/L36.json
+INV27   rj      L= 38 dim= 35 F=0.999746 F120=0.999910  recompile_joint/circuits/inv27/L38.json
+INV27   rj      L=  4 dim= 35 F=0.302556 F120=0.302215  recompile_joint/circuits/inv27/L4.json
+INV27   rj      L= 40 dim= 35 F=0.998593 F120=0.999854  recompile_joint/circuits/inv27/L40.json
+INV27   rj      L= 42 dim= 35 F=0.999259 F120=0.999942  recompile_joint/circuits/inv27/L42.json
+INV27   rj      L= 44 dim= 35 F=0.999125 F120=0.999690  recompile_joint/circuits/inv27/L44.json
+INV27   rj      L= 45 dim= 35 F=0.984141 F120=0.999838  recompile_joint/circuits/inv27/L45.json
+INV27   rj      L= 46 dim= 35 F=0.999430 F120=0.999944  recompile_joint/circuits/inv27/L46.json
+INV27   rj      L= 48 dim= 35 F=0.997735 F120=0.999854  recompile_joint/circuits/inv27/L48.json
+INV27   rj      L= 50 dim= 35 F=0.999911 F120=0.999716  recompile_joint/circuits/inv27/L50.json
+INV27   rj      L= 54 dim= 35 F=0.999362 F120=0.999952  recompile_joint/circuits/inv27/L54.json
+INV27   rj      L=  6 dim= 35 F=0.469662 F120=0.467066  recompile_joint/circuits/inv27/L6.json
+INV27   rj      L= 60 dim= 35 F=0.944824 F120=0.999733  recompile_joint/circuits/inv27/L60.json
+INV27   rj      L=  8 dim= 35 F=0.647659 F120=0.645044  recompile_joint/circuits/inv27/L8.json
+INV4    archive L= 10 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/10/circuit_su4.json
+INV4    archive L= 15 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/15/circuit_su4.json
+INV4    archive L= 20 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/20/circuit_su4.json
+INV4    archive L= 25 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/25/circuit_su4.json
+INV4    archive L=  3 dim= 12 F=0.916027 F120=0.916027  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/3/circuit_su4.json
+INV4    archive L=  4 dim= 12 F=0.998731 F120=0.998731  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/4/circuit_su4.json
+INV4    archive L=  5 dim= 12 F=0.999769 F120=0.999769  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/5/circuit_su4.json
+INV4    archive L=  6 dim= 12 F=0.999997 F120=0.999997  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/6/circuit_su4.json
+INV4    archive L=  7 dim= 12 F=1.000000 F120=1.000000  denis_data/Data and codes/Calcolo_inversa/Calcolo inversa h ququart/7/circuit_su4.json
+LU      rf      L=  1 dim= 35 F=0.497063 F120=0.497063  recompile_fft/circuits/U/L1.json
+LU      rf      L= 10 dim= 35 F=0.999180 F120=0.998319  recompile_fft/circuits/U/L10.json
+LU      rf      L= 12 dim= 35 F=0.999599 F120=0.999438  recompile_fft/circuits/U/L12.json
+LU      rf      L= 15 dim= 35 F=0.999806 F120=0.999772  recompile_fft/circuits/U/L15.json
+LU      rf      L=  2 dim= 35 F=0.663956 F120=0.663956  recompile_fft/circuits/U/L2.json
+LU      rf      L=  4 dim= 35 F=0.909353 F120=0.909341  recompile_fft/circuits/U/L4.json
+LU      rf      L=  5 dim= 35 F=0.957978 F120=0.957704  recompile_fft/circuits/U/L5.json
+LU      rj      L= 10 dim= 35 F=0.999582 F120=0.999581  recompile_joint/circuits/LU/L10.json
+LU      rj      L= 11 dim= 35 F=0.999747 F120=0.999741  recompile_joint/circuits/LU/L11.json
+LU      rj      L= 12 dim= 35 F=0.999855 F120=0.999854  recompile_joint/circuits/LU/L12.json
+LU      rj      L= 13 dim= 35 F=0.999914 F120=0.999914  recompile_joint/circuits/LU/L13.json
+LU      rj      L= 14 dim= 35 F=0.999924 F120=0.999921  recompile_joint/circuits/LU/L14.json
+LU      rj      L= 15 dim= 35 F=0.999955 F120=0.999954  recompile_joint/circuits/LU/L15.json
+LU      rj      L= 16 dim= 35 F=0.999944 F120=0.999942  recompile_joint/circuits/LU/L16.json
+LU      rj      L= 18 dim= 35 F=0.999978 F120=0.999975  recompile_joint/circuits/LU/L18.json
+LU      rj      L=  2 dim= 35 F=0.663956 F120=0.663956  recompile_joint/circuits/LU/L2.json
+LU      rj      L= 20 dim= 35 F=0.999978 F120=0.999975  recompile_joint/circuits/LU/L20.json
+LU      rj      L= 24 dim= 35 F=0.999970 F120=0.999963  recompile_joint/circuits/LU/L24.json
+LU      rj      L=  3 dim= 35 F=0.800336 F120=0.800336  recompile_joint/circuits/LU/L3.json
+LU      rj      L= 30 dim= 35 F=0.999921 F120=0.999859  recompile_joint/circuits/LU/L30.json
+LU      rj      L=  4 dim= 35 F=0.909336 F120=0.909323  recompile_joint/circuits/LU/L4.json
+LU      rj      L=  5 dim= 35 F=0.966349 F120=0.966322  recompile_joint/circuits/LU/L5.json
+LU      rj      L=  6 dim= 35 F=0.988367 F120=0.988326  recompile_joint/circuits/LU/L6.json
+LU      rj      L=  7 dim= 35 F=0.993679 F120=0.993593  recompile_joint/circuits/LU/L7.json
+LU      rj      L=  8 dim= 35 F=0.998659 F120=0.998653  recompile_joint/circuits/LU/L8.json
+LU      rj      L=  9 dim= 35 F=0.998785 F120=0.998766  recompile_joint/circuits/LU/L9.json
+LV      archive L=  1 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/1/circuit_su27.json
+LV      archive L= 10 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/10/circuit_su27.json
+LV      archive L= 12 dim= 35 F=0.555236 F120=0.555223  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/12/circuit_su27.json
+LV      archive L= 15 dim= 35 F=0.555545 F120=0.555543  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/15/circuit_su27.json
+LV      archive L=  2 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/2/circuit_su27.json
+LV      archive L= 20 dim= 35 F=0.555509 F120=0.555509  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/20/circuit_su27.json
+LV      archive L=  4 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/4/circuit_su27.json
+LV      archive L=  8 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_gate/8/circuit_su27.json
+LV      rf      L=  1 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/V/L1.json
+LV      rf      L= 10 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/V/L10.json
+LV      rf      L= 12 dim= 35 F=0.998861 F120=0.998838  recompile_fft/circuits/V/L12.json
+LV      rf      L= 15 dim= 35 F=0.999873 F120=0.999871  recompile_fft/circuits/V/L15.json
+LV      rf      L=  2 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/V/L2.json
+LV      rf      L=  4 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/V/L4.json
+LV      rfseed  L= 10 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits_seeds/V/L10_s1.json
+LV      rfseed  L=  8 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits_seeds/V/L8_s1.json
+LV      rj      L= 10 dim= 35 F=0.997948 F120=0.997939  recompile_joint/circuits/LV/L10.json
+LV      rj      L= 11 dim= 35 F=0.999017 F120=0.999005  recompile_joint/circuits/LV/L11.json
+LV      rj      L= 12 dim= 35 F=0.999389 F120=0.999387  recompile_joint/circuits/LV/L12.json
+LV      rj      L= 13 dim= 35 F=0.999637 F120=0.999632  recompile_joint/circuits/LV/L13.json
+LV      rj      L= 14 dim= 35 F=0.999786 F120=0.999783  recompile_joint/circuits/LV/L14.json
+LV      rj      L= 15 dim= 35 F=0.999834 F120=0.999824  recompile_joint/circuits/LV/L15.json
+LV      rj      L= 16 dim= 35 F=0.999946 F120=0.999944  recompile_joint/circuits/LV/L16.json
+LV      rj      L= 18 dim= 35 F=0.999851 F120=0.999842  recompile_joint/circuits/LV/L18.json
+LV      rj      L=  2 dim= 35 F=0.806952 F120=0.806952  recompile_joint/circuits/LV/L2.json
+LV      rj      L= 20 dim= 35 F=0.999934 F120=0.999930  recompile_joint/circuits/LV/L20.json
+LV      rj      L= 24 dim= 35 F=0.999949 F120=0.999937  recompile_joint/circuits/LV/L24.json
+LV      rj      L=  3 dim= 35 F=0.852898 F120=0.852898  recompile_joint/circuits/LV/L3.json
+LV      rj      L= 30 dim= 35 F=0.999894 F120=0.999797  recompile_joint/circuits/LV/L30.json
+LV      rj      L=  4 dim= 35 F=0.901544 F120=0.901543  recompile_joint/circuits/LV/L4.json
+LV      rj      L=  5 dim= 35 F=0.937985 F120=0.937978  recompile_joint/circuits/LV/L5.json
+LV      rj      L=  6 dim= 35 F=0.972826 F120=0.972829  recompile_joint/circuits/LV/L6.json
+LV      rj      L=  7 dim= 35 F=0.990434 F120=0.990427  recompile_joint/circuits/LV/L7.json
+LV      rj      L=  8 dim= 35 F=0.993901 F120=0.993882  recompile_joint/circuits/LV/L8.json
+LV      rj      L=  9 dim= 35 F=0.997374 F120=0.997356  recompile_joint/circuits/LV/L9.json
+LVB     archive L=  1 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/1/circuit_su27.json
+LVB     archive L= 10 dim= 35 F=0.555332 F120=0.555332  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/10/circuit_su27.json
+LVB     archive L= 15 dim= 35 F=0.555577 F120=0.555577  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/15/circuit_su27.json
+LVB     archive L=  2 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/2/circuit_su27.json
+LVB     archive L= 20 dim= 35 F=0.555539 F120=0.555539  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/20/circuit_su27.json
+LVB     archive L=  4 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/4/circuit_su27.json
+LVB     archive L= 48 dim= 35 F=0.149560 F120=0.149531  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/48/circuit_su27.json
+LVB     archive L=  5 dim= 35 F=0.530065 F120=0.530065  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/5/circuit_su27.json
+LVB     archive L=  6 dim= 35 F=0.536859 F120=0.536858  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/6/circuit_su27.json
+LVB     archive L= 10 dim= 35 F=0.555332 F120=0.555332  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/8 (Copy)/circuit_su27.json
+LVB     archive L=  8 dim= 35 F=0.481481 F120=0.481481  denis_data/Data and codes/Calcolo_FFT_108/twiddle_108_v_inverse_gate/8/circuit_su27.json
+LVB     rf      L=  1 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/Vbar/L1.json
+LVB     rf      L= 10 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/Vbar/L10.json
+LVB     rf      L=  2 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/Vbar/L2.json
+LVB     rf      L=  4 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/Vbar/L4.json
+LVB     rf      L=  5 dim= 35 F=0.915528 F120=0.915528  recompile_fft/circuits/Vbar/L5.json
+LVB     rf      L=  6 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits/Vbar/L6.json
+LVB     rfseed  L= 10 dim= 35 F=0.997682 F120=0.997682  recompile_fft/circuits_seeds/Vbar/L10_s1.json
+LVB     rfseed  L= 12 dim= 35 F=0.999631 F120=0.999631  recompile_fft/circuits_seeds/Vbar/L12_s1.json
+LVB     rfseed  L= 15 dim= 35 F=0.999951 F120=0.999951  recompile_fft/circuits_seeds/Vbar/L15_s1.json
+LVB     rfseed  L=  6 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits_seeds/Vbar/L6_s1.json
+LVB     rfseed  L=  8 dim= 35 F=0.738082 F120=0.738082  recompile_fft/circuits_seeds/Vbar/L8_s1.json
+LVB     rj      L= 10 dim= 35 F=0.999178 F120=0.999171  recompile_joint/circuits/LVB/L10.json
+LVB     rj      L= 11 dim= 35 F=0.999330 F120=0.999287  recompile_joint/circuits/LVB/L11.json
+LVB     rj      L= 12 dim= 35 F=0.999925 F120=0.999923  recompile_joint/circuits/LVB/L12.json
+LVB     rj      L= 13 dim= 35 F=0.999762 F120=0.999756  recompile_joint/circuits/LVB/L13.json
+LVB     rj      L= 14 dim= 35 F=0.999861 F120=0.999860  recompile_joint/circuits/LVB/L14.json
+LVB     rj      L= 15 dim= 35 F=0.999951 F120=0.999951  recompile_joint/circuits/LVB/L15.json
+LVB     rj      L= 16 dim= 35 F=0.999831 F120=0.999819  recompile_joint/circuits/LVB/L16.json
+LVB     rj      L= 18 dim= 35 F=0.999965 F120=0.999960  recompile_joint/circuits/LVB/L18.json
+LVB     rj      L=  2 dim= 35 F=0.816177 F120=0.816177  recompile_joint/circuits/LVB/L2.json
+LVB     rj      L= 20 dim= 35 F=0.999973 F120=0.999968  recompile_joint/circuits/LVB/L20.json
+LVB     rj      L= 24 dim= 35 F=0.999949 F120=0.999929  recompile_joint/circuits/LVB/L24.json
+LVB     rj      L=  3 dim= 35 F=0.876107 F120=0.876107  recompile_joint/circuits/LVB/L3.json
+LVB     rj      L= 30 dim= 35 F=0.999935 F120=0.999893  recompile_joint/circuits/LVB/L30.json
+LVB     rj      L=  4 dim= 35 F=0.894793 F120=0.894771  recompile_joint/circuits/LVB/L4.json
+LVB     rj      L=  5 dim= 35 F=0.958374 F120=0.958374  recompile_joint/circuits/LVB/L5.json
+LVB     rj      L=  6 dim= 35 F=0.960825 F120=0.960796  recompile_joint/circuits/LVB/L6.json
+LVB     rj      L=  7 dim= 35 F=0.987816 F120=0.987816  recompile_joint/circuits/LVB/L7.json
+LVB     rj      L=  8 dim= 35 F=0.990893 F120=0.990825  recompile_joint/circuits/LVB/L8.json
+LVB     rj      L=  9 dim= 35 F=0.998176 F120=0.998166  recompile_joint/circuits/LVB/L9.json
+MP      archive L= 15 dim= 35 F=0.000000 F120=0.000000  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/15/circuit_su27.json
+MP      archive L= 18 dim= 35 F=0.000000 F120=0.000000  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/18 (Copy)/circuit_su27.json
+MP      archive L= 19 dim= 35 F=0.000000 F120=0.000000  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/18/circuit_su27.json
+MP      archive L= 20 dim= 35 F=0.844148 F120=0.724405  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/20 (Copy)/circuit_su27.json
+MP      archive L= 20 dim= 35 F=0.844148 F120=0.724405  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/20/circuit_su27.json
+MP      archive L= 30 dim= 35 F=0.989115 F120=0.595447  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/30/circuit_su27.json
+MP      archive L= 40 dim= 35 F=0.995267 F120=0.992592  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/40/circuit_su27.json
+MP      archive L= 50 dim= 35 F=0.998140 F120=0.995928  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/50/circuit_su27.json
+MP      archive L= 60 dim= 35 F=0.999591 F120=0.998498  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/60 (Copy)/circuit_su27.json
+MP      archive L= 60 dim= 35 F=0.999591 F120=0.998498  denis_data/Data and codes/Calcolo Multiplication gate/controlled by p/60/circuit_su27.json
+MP      rj      L= 10 dim= 35 F=0.780617 F120=0.768510  recompile_joint/circuits/MP/L10.json
+MP      rj      L= 11 dim= 35 F=0.801751 F120=0.798192  recompile_joint/circuits/MP/L11.json
+MP      rj      L= 12 dim= 35 F=0.820882 F120=0.883568  recompile_joint/circuits/MP/L12.json
+MP      rj      L= 13 dim= 35 F=0.783664 F120=0.848347  recompile_joint/circuits/MP/L13.json
+MP      rj      L= 14 dim= 35 F=0.901009 F120=0.906635  recompile_joint/circuits/MP/L14.json
+MP      rj      L= 15 dim= 35 F=0.922111 F120=0.932805  recompile_joint/circuits/MP/L15.json
+MP      rj      L= 16 dim= 35 F=0.890398 F120=0.949235  recompile_joint/circuits/MP/L16.json
+MP      rj      L= 17 dim= 35 F=0.966320 F120=0.966807  recompile_joint/circuits/MP/L17.json
+MP      rj      L= 18 dim= 35 F=0.970817 F120=0.973912  recompile_joint/circuits/MP/L18.json
+MP      rj      L= 19 dim= 35 F=0.976817 F120=0.979504  recompile_joint/circuits/MP/L19.json
+MP      rj      L=  2 dim= 35 F=0.132370 F120=0.142700  recompile_joint/circuits/MP/L2.json
+MP      rj      L= 20 dim= 35 F=0.980097 F120=0.987309  recompile_joint/circuits/MP/L20.json
+MP      rj      L= 22 dim= 35 F=0.994901 F120=0.995309  recompile_joint/circuits/MP/L22.json
+MP      rj      L= 24 dim= 35 F=0.992478 F120=0.996728  recompile_joint/circuits/MP/L24.json
+MP      rj      L= 26 dim= 35 F=0.994010 F120=0.998090  recompile_joint/circuits/MP/L26.json
+MP      rj      L= 28 dim= 35 F=0.994469 F120=0.998225  recompile_joint/circuits/MP/L28.json
+MP      rj      L=  3 dim= 35 F=0.207456 F120=0.206998  recompile_joint/circuits/MP/L3.json
+MP      rj      L= 30 dim= 35 F=0.996730 F120=0.999387  recompile_joint/circuits/MP/L30.json
+MP      rj      L= 32 dim= 35 F=0.997541 F120=0.999353  recompile_joint/circuits/MP/L32.json
+MP      rj      L= 34 dim= 35 F=0.998353 F120=0.999712  recompile_joint/circuits/MP/L34.json
+MP      rj      L= 36 dim= 35 F=0.997525 F120=0.999706  recompile_joint/circuits/MP/L36.json
+MP      rj      L= 38 dim= 35 F=0.998302 F120=0.999717  recompile_joint/circuits/MP/L38.json
+MP      rj      L=  4 dim= 35 F=0.375457 F120=0.363236  recompile_joint/circuits/MP/L4.json
+MP      rj      L= 40 dim= 35 F=0.997396 F120=0.999844  recompile_joint/circuits/MP/L40.json
+MP      rj      L= 44 dim= 35 F=0.997526 F120=0.999892  recompile_joint/circuits/MP/L44.json
+MP      rj      L= 45 dim= 35 F=0.997821 F120=0.999856  recompile_joint/circuits/MP/L45.json
+MP      rj      L= 46 dim= 35 F=0.998687 F120=0.999816  recompile_joint/circuits/MP/L46.json
+MP      rj      L= 48 dim= 35 F=0.997512 F120=0.999903  recompile_joint/circuits/MP/L48.json
+MP      rj      L=  5 dim= 35 F=0.465667 F120=0.444415  recompile_joint/circuits/MP/L5.json
+MP      rj      L= 50 dim= 35 F=0.998079 F120=0.999866  recompile_joint/circuits/MP/L50.json
+MP      rj      L= 54 dim= 35 F=0.998663 F120=0.999932  recompile_joint/circuits/MP/L54.json
+MP      rj      L= 56 dim= 35 F=0.998007 F120=0.999907  recompile_joint/circuits/MP/L56.json
+MP      rj      L= 58 dim= 35 F=0.998674 F120=0.999930  recompile_joint/circuits/MP/L58.json
+MP      rj      L=  6 dim= 35 F=0.529882 F120=0.519479  recompile_joint/circuits/MP/L6.json
+MP      rj      L= 60 dim= 35 F=0.998024 F120=0.999869  recompile_joint/circuits/MP/L60.json
+MP      rj      L= 64 dim= 35 F=0.998513 F120=0.999936  recompile_joint/circuits/MP/L64.json
+MP      rj      L= 66 dim= 35 F=0.998731 F120=0.999934  recompile_joint/circuits/MP/L66.json
+MP      rj      L= 68 dim= 35 F=0.998577 F120=0.999934  recompile_joint/circuits/MP/L68.json
+MP      rj      L=  7 dim= 35 F=0.621384 F120=0.613568  recompile_joint/circuits/MP/L7.json
+MP      rj      L= 76 dim= 35 F=0.998640 F120=0.999944  recompile_joint/circuits/MP/L76.json
+MP      rj      L=  8 dim= 35 F=0.655848 F120=0.652269  recompile_joint/circuits/MP/L8.json
+MP      rj      L=  9 dim= 35 F=0.739492 F120=0.735185  recompile_joint/circuits/MP/L9.json
+MQ      archive L= 10 dim= 35 F=0.944067 F120=0.935239  denis_data/Data and codes/Calcolo Multiplication gate/controlle by q/10/circuit_su27.json
+MQ      archive L= 15 dim= 35 F=0.998826 F120=0.998307  denis_data/Data and codes/Calcolo Multiplication gate/controlle by q/15/circuit_su27.json
+MQ      archive L= 20 dim= 35 F=0.999634 F120=0.999370  denis_data/Data and codes/Calcolo Multiplication gate/controlle by q/20/circuit_su27.json
+MQ      archive L=  5 dim= 35 F=0.452013 F120=0.409604  denis_data/Data and codes/Calcolo Multiplication gate/controlle by q/5/circuit_su27.json
+MQ      archive L=  6 dim= 35 F=0.644277 F120=0.643799  denis_data/Data and codes/Calcolo Multiplication gate/controlle by q/6/circuit_su27.json
+MQ      rj      L= 10 dim= 35 F=0.967177 F120=0.967160  recompile_joint/circuits/MQ/L10.json
+MQ      rj      L= 11 dim= 35 F=0.984786 F120=0.984883  recompile_joint/circuits/MQ/L11.json
+MQ      rj      L= 12 dim= 35 F=0.994960 F120=0.995024  recompile_joint/circuits/MQ/L12.json
+MQ      rj      L= 13 dim= 35 F=0.996860 F120=0.997403  recompile_joint/circuits/MQ/L13.json
+MQ      rj      L= 14 dim= 35 F=0.999091 F120=0.999146  recompile_joint/circuits/MQ/L14.json
+MQ      rj      L= 15 dim= 35 F=0.999237 F120=0.999286  recompile_joint/circuits/MQ/L15.json
+MQ      rj      L= 16 dim= 35 F=0.999450 F120=0.999461  recompile_joint/circuits/MQ/L16.json
+MQ      rj      L= 17 dim= 35 F=0.999780 F120=0.999778  recompile_joint/circuits/MQ/L17.json
+MQ      rj      L= 18 dim= 35 F=0.999882 F120=0.999892  recompile_joint/circuits/MQ/L18.json
+MQ      rj      L= 19 dim= 35 F=0.999705 F120=0.999766  recompile_joint/circuits/MQ/L19.json
+MQ      rj      L=  2 dim= 35 F=0.173202 F120=0.172954  recompile_joint/circuits/MQ/L2.json
+MQ      rj      L= 20 dim= 35 F=0.999867 F120=0.999894  recompile_joint/circuits/MQ/L20.json
+MQ      rj      L= 22 dim= 35 F=0.999833 F120=0.999883  recompile_joint/circuits/MQ/L22.json
+MQ      rj      L= 24 dim= 35 F=0.999937 F120=0.999953  recompile_joint/circuits/MQ/L24.json
+MQ      rj      L= 26 dim= 35 F=0.998946 F120=0.999876  recompile_joint/circuits/MQ/L26.json
+MQ      rj      L= 28 dim= 35 F=0.999949 F120=0.999962  recompile_joint/circuits/MQ/L28.json
+MQ      rj      L=  3 dim= 35 F=0.287773 F120=0.287773  recompile_joint/circuits/MQ/L3.json
+MQ      rj      L= 30 dim= 35 F=0.999318 F120=0.999807  recompile_joint/circuits/MQ/L30.json
+MQ      rj      L= 32 dim= 35 F=0.998466 F120=0.999969  recompile_joint/circuits/MQ/L32.json
+MQ      rj      L= 36 dim= 35 F=0.998335 F120=0.999971  recompile_joint/circuits/MQ/L36.json
+MQ      rj      L=  4 dim= 35 F=0.445038 F120=0.445015  recompile_joint/circuits/MQ/L4.json
+MQ      rj      L= 40 dim= 35 F=0.998364 F120=0.999973  recompile_joint/circuits/MQ/L40.json
+MQ      rj      L= 44 dim= 35 F=0.998393 F120=0.999988  recompile_joint/circuits/MQ/L44.json
+MQ      rj      L= 48 dim= 35 F=0.998905 F120=0.999989  recompile_joint/circuits/MQ/L48.json
+MQ      rj      L=  5 dim= 35 F=0.589130 F120=0.589069  recompile_joint/circuits/MQ/L5.json
+MQ      rj      L= 56 dim= 35 F=0.998614 F120=0.999986  recompile_joint/circuits/MQ/L56.json
+MQ      rj      L=  6 dim= 35 F=0.729409 F120=0.727731  recompile_joint/circuits/MQ/L6.json
+MQ      rj      L=  7 dim= 35 F=0.837778 F120=0.836996  recompile_joint/circuits/MQ/L7.json
+MQ      rj      L=  8 dim= 35 F=0.881463 F120=0.879993  recompile_joint/circuits/MQ/L8.json
+MQ      rj      L=  9 dim= 35 F=0.935118 F120=0.934389  recompile_joint/circuits/MQ/L9.json
+MR      archive L= 10 dim= 35 F=0.554797 F120=0.554648  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/10/circuit_su27.json
+MR      archive L=100 dim= 35 F=0.999178 F120=0.999165  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/100/circuit_su27.json
+MR      archive L= 20 dim= 35 F=0.950646 F120=0.949358  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/20/circuit_su27.json
+MR      archive L= 30 dim= 35 F=0.987195 F120=0.986661  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/30 (Copy)/circuit_su27.json
+MR      archive L= 30 dim= 35 F=0.987195 F120=0.986661  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/30/circuit_su27.json
+MR      archive L= 40 dim= 35 F=0.992569 F120=0.992179  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/40/circuit_su27.json
+MR      archive L= 10 dim= 35 F=0.561281 F120=0.561188  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/5/circuit_su27.json
+MR      archive L= 50 dim= 35 F=0.995841 F120=0.995683  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/50/circuit_su27.json
+MR      archive L= 60 dim= 35 F=0.997596 F120=0.997534  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/60/circuit_su27.json
+MR      archive L= 70 dim= 35 F=0.998901 F120=0.998850  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/70/circuit_su27.json
+MR      archive L= 80 dim= 35 F=0.999149 F120=0.999060  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/80/circuit_su27.json
+MR      archive L= 90 dim= 35 F=0.999201 F120=0.999172  denis_data/Data and codes/Calcolo Multiplication gate/controlled by r/90/circuit_su27.json
+MR      rj      L= 10 dim= 35 F=0.755666 F120=0.741179  recompile_joint/circuits/MR/L10.json
+MR      rj      L= 11 dim= 35 F=0.841429 F120=0.838483  recompile_joint/circuits/MR/L11.json
+MR      rj      L= 12 dim= 35 F=0.837227 F120=0.875103  recompile_joint/circuits/MR/L12.json
+MR      rj      L= 13 dim= 35 F=0.918753 F120=0.925136  recompile_joint/circuits/MR/L13.json
+MR      rj      L= 14 dim= 35 F=0.897521 F120=0.914953  recompile_joint/circuits/MR/L14.json
+MR      rj      L= 15 dim= 35 F=0.941497 F120=0.945770  recompile_joint/circuits/MR/L15.json
+MR      rj      L= 16 dim= 35 F=0.976600 F120=0.977308  recompile_joint/circuits/MR/L16.json
+MR      rj      L= 17 dim= 35 F=0.976499 F120=0.978031  recompile_joint/circuits/MR/L17.json
+MR      rj      L= 18 dim= 35 F=0.984306 F120=0.985071  recompile_joint/circuits/MR/L18.json
+MR      rj      L= 19 dim= 35 F=0.989342 F120=0.990059  recompile_joint/circuits/MR/L19.json
+MR      rj      L=  2 dim= 35 F=0.101875 F120=0.101884  recompile_joint/circuits/MR/L2.json
+MR      rj      L= 20 dim= 35 F=0.988119 F120=0.989014  recompile_joint/circuits/MR/L20.json
+MR      rj      L= 22 dim= 35 F=0.996475 F120=0.997174  recompile_joint/circuits/MR/L22.json
+MR      rj      L= 24 dim= 35 F=0.998183 F120=0.998708  recompile_joint/circuits/MR/L24.json
+MR      rj      L= 26 dim= 35 F=0.992050 F120=0.998882  recompile_joint/circuits/MR/L26.json
+MR      rj      L= 28 dim= 35 F=0.994141 F120=0.999282  recompile_joint/circuits/MR/L28.json
+MR      rj      L=  3 dim= 35 F=0.210048 F120=0.210048  recompile_joint/circuits/MR/L3.json
+MR      rj      L= 30 dim= 35 F=0.998019 F120=0.999327  recompile_joint/circuits/MR/L30.json
+MR      rj      L= 32 dim= 35 F=0.998374 F120=0.999722  recompile_joint/circuits/MR/L32.json
+MR      rj      L= 34 dim= 35 F=0.998368 F120=0.999690  recompile_joint/circuits/MR/L34.json
+MR      rj      L= 36 dim= 35 F=0.999213 F120=0.999818  recompile_joint/circuits/MR/L36.json
+MR      rj      L= 38 dim= 35 F=0.998401 F120=0.999734  recompile_joint/circuits/MR/L38.json
+MR      rj      L=  4 dim= 35 F=0.329530 F120=0.329494  recompile_joint/circuits/MR/L4.json
+MR      rj      L= 40 dim= 35 F=0.996351 F120=0.999659  recompile_joint/circuits/MR/L40.json
+MR      rj      L= 44 dim= 35 F=0.995925 F120=0.999806  recompile_joint/circuits/MR/L44.json
+MR      rj      L= 45 dim= 35 F=0.989809 F120=0.999690  recompile_joint/circuits/MR/L45.json
+MR      rj      L= 46 dim= 35 F=0.998801 F120=0.999792  recompile_joint/circuits/MR/L46.json
+MR      rj      L= 48 dim= 35 F=0.996666 F120=0.999826  recompile_joint/circuits/MR/L48.json
+MR      rj      L=  5 dim= 35 F=0.369506 F120=0.362356  recompile_joint/circuits/MR/L5.json
+MR      rj      L= 50 dim= 35 F=0.967860 F120=0.999833  recompile_joint/circuits/MR/L50.json
+MR      rj      L= 54 dim= 35 F=0.963059 F120=0.999931  recompile_joint/circuits/MR/L54.json
+MR      rj      L= 55 dim= 35 F=0.966135 F120=0.999935  recompile_joint/circuits/MR/L55.json
+MR      rj      L= 56 dim= 35 F=0.996945 F120=0.999862  recompile_joint/circuits/MR/L56.json
+MR      rj      L= 58 dim= 35 F=0.967018 F120=0.999935  recompile_joint/circuits/MR/L58.json
+MR      rj      L=  6 dim= 35 F=0.470926 F120=0.469469  recompile_joint/circuits/MR/L6.json
+MR      rj      L= 60 dim= 35 F=0.968434 F120=0.999937  recompile_joint/circuits/MR/L60.json
+MR      rj      L= 66 dim= 35 F=0.969895 F120=0.999940  recompile_joint/circuits/MR/L66.json
+MR      rj      L=  7 dim= 35 F=0.592908 F120=0.582647  recompile_joint/circuits/MR/L7.json
+MR      rj      L= 70 dim= 35 F=0.968130 F120=0.999944  recompile_joint/circuits/MR/L70.json
+MR      rj      L= 74 dim= 35 F=0.967929 F120=0.999976  recompile_joint/circuits/MR/L74.json
+MR      rj      L= 78 dim= 35 F=0.967461 F120=0.999975  recompile_joint/circuits/MR/L78.json
+MR      rj      L=  8 dim= 35 F=0.653398 F120=0.645879  recompile_joint/circuits/MR/L8.json
+MR      rj      L= 86 dim= 35 F=0.968408 F120=0.999973  recompile_joint/circuits/MR/L86.json
+MR      rj      L=  9 dim= 35 F=0.710783 F120=0.708639  recompile_joint/circuits/MR/L9.json
+T27     rf      L=100 dim= 35 F=0.999996 F120=0.999996  recompile_fft/circuits/tw27/L100.json
+T27     rf      L=105 dim= 35 F=0.999996 F120=0.999996  recompile_fft/circuits/tw27/L105.json
+T27     rf      L=110 dim= 35 F=0.999996 F120=0.999996  recompile_fft/circuits/tw27/L110.json
+T27     rf      L=120 dim= 35 F=0.999997 F120=0.999997  recompile_fft/circuits/tw27/L120.json
+T27     rf      L= 15 dim= 35 F=0.999880 F120=0.999880  recompile_fft/circuits/tw27/L15.json
+T27     rf      L= 20 dim= 35 F=0.999932 F120=0.999932  recompile_fft/circuits/tw27/L20.json
+T27     rf      L= 30 dim= 35 F=0.999979 F120=0.999979  recompile_fft/circuits/tw27/L30.json
+T27     rf      L= 40 dim= 35 F=0.999986 F120=0.999986  recompile_fft/circuits/tw27/L40.json
+T27     rf      L= 50 dim= 35 F=0.999989 F120=0.999989  recompile_fft/circuits/tw27/L50.json
+T27     rf      L= 60 dim= 35 F=0.999993 F120=0.999993  recompile_fft/circuits/tw27/L60.json
+T27     rf      L= 70 dim= 35 F=0.999994 F120=0.999994  recompile_fft/circuits/tw27/L70.json
+T27     rf      L= 75 dim= 35 F=0.999995 F120=0.999995  recompile_fft/circuits/tw27/L75.json
+T27     rf      L= 90 dim= 35 F=0.999993 F120=0.999993  recompile_fft/circuits/tw27/L90.json
+T27     rj      L= 10 dim= 35 F=0.992890 F120=0.992873  recompile_joint/circuits/T27/L10.json
+T27     rj      L= 11 dim= 35 F=0.997961 F120=0.997948  recompile_joint/circuits/T27/L11.json
+T27     rj      L= 12 dim= 35 F=0.999078 F120=0.999068  recompile_joint/circuits/T27/L12.json
+T27     rj      L= 13 dim= 35 F=0.999407 F120=0.999397  recompile_joint/circuits/T27/L13.json
+T27     rj      L= 14 dim= 35 F=0.999546 F120=0.999529  recompile_joint/circuits/T27/L14.json
+T27     rj      L= 15 dim= 35 F=0.999703 F120=0.999694  recompile_joint/circuits/T27/L15.json
+T27     rj      L= 16 dim= 35 F=0.999863 F120=0.999853  recompile_joint/circuits/T27/L16.json
+T27     rj      L= 17 dim= 35 F=0.999905 F120=0.999902  recompile_joint/circuits/T27/L17.json
+T27     rj      L= 18 dim= 35 F=0.999918 F120=0.999911  recompile_joint/circuits/T27/L18.json
+T27     rj      L= 19 dim= 35 F=0.999895 F120=0.999868  recompile_joint/circuits/T27/L19.json
+T27     rj      L=  2 dim= 35 F=0.444978 F120=0.444978  recompile_joint/circuits/T27/L2.json
+T27     rj      L= 20 dim= 35 F=0.999915 F120=0.999909  recompile_joint/circuits/T27/L20.json
+T27     rj      L= 24 dim= 35 F=0.999914 F120=0.999885  recompile_joint/circuits/T27/L24.json
+T27     rj      L=  3 dim= 35 F=0.604932 F120=0.604932  recompile_joint/circuits/T27/L3.json
+T27     rj      L= 30 dim= 35 F=0.999948 F120=0.999913  recompile_joint/circuits/T27/L30.json
+T27     rj      L=  4 dim= 35 F=0.775054 F120=0.775053  recompile_joint/circuits/T27/L4.json
+T27     rj      L=  5 dim= 35 F=0.874697 F120=0.874696  recompile_joint/circuits/T27/L5.json
+T27     rj      L=  6 dim= 35 F=0.940067 F120=0.940067  recompile_joint/circuits/T27/L6.json
+T27     rj      L=  7 dim= 35 F=0.985348 F120=0.985348  recompile_joint/circuits/T27/L7.json
+T27     rj      L=  8 dim= 35 F=0.982963 F120=0.982943  recompile_joint/circuits/T27/L8.json
+T27     rj      L=  9 dim= 35 F=0.986944 F120=0.986909  recompile_joint/circuits/T27/L9.json
+T54     rf      L= 10 dim= 35 F=0.998540 F120=0.998540  recompile_fft/circuits/tw54/L10.json
+T54     rf      L= 15 dim= 35 F=0.999464 F120=0.999464  recompile_fft/circuits/tw54/L15.json
+T54     rf      L= 20 dim= 35 F=0.999719 F120=0.999719  recompile_fft/circuits/tw54/L20.json
+T54     rf      L=  3 dim= 35 F=0.618942 F120=0.618942  recompile_fft/circuits/tw54/L3.json
+T54     rf      L=  4 dim= 35 F=0.789498 F120=0.789498  recompile_fft/circuits/tw54/L4.json
+T54     rf      L=  6 dim= 35 F=0.958303 F120=0.958297  recompile_fft/circuits/tw54/L6.json
+T54     rf      L=  8 dim= 35 F=0.996269 F120=0.996268  recompile_fft/circuits/tw54/L8.json
+T54     rj      L= 10 dim= 35 F=0.998469 F120=0.998459  recompile_joint/circuits/tw54/L10.json
+T54     rj      L= 11 dim= 35 F=0.998964 F120=0.998776  recompile_joint/circuits/tw54/L11.json
+T54     rj      L= 12 dim= 35 F=0.999347 F120=0.999347  recompile_joint/circuits/tw54/L12.json
+T54     rj      L= 13 dim= 35 F=0.999690 F120=0.999684  recompile_joint/circuits/tw54/L13.json
+T54     rj      L= 14 dim= 35 F=0.999639 F120=0.999625  recompile_joint/circuits/tw54/L14.json
+T54     rj      L= 15 dim= 35 F=0.999930 F120=0.999928  recompile_joint/circuits/tw54/L15.json
+T54     rj      L= 16 dim= 35 F=0.999841 F120=0.999822  recompile_joint/circuits/tw54/L16.json
+T54     rj      L= 18 dim= 35 F=0.999927 F120=0.999922  recompile_joint/circuits/tw54/L18.json
+T54     rj      L=  2 dim= 35 F=0.311458 F120=0.311458  recompile_joint/circuits/tw54/L2.json
+T54     rj      L= 20 dim= 35 F=0.999932 F120=0.999922  recompile_joint/circuits/tw54/L20.json
+T54     rj      L= 24 dim= 35 F=0.999967 F120=0.999959  recompile_joint/circuits/tw54/L24.json
+T54     rj      L=  3 dim= 35 F=0.626813 F120=0.626813  recompile_joint/circuits/tw54/L3.json
+T54     rj      L= 30 dim= 35 F=0.999919 F120=0.999883  recompile_joint/circuits/tw54/L30.json
+T54     rj      L=  4 dim= 35 F=0.800005 F120=0.800004  recompile_joint/circuits/tw54/L4.json
+T54     rj      L=  5 dim= 35 F=0.897671 F120=0.897653  recompile_joint/circuits/tw54/L5.json
+T54     rj      L=  6 dim= 35 F=0.951951 F120=0.951926  recompile_joint/circuits/tw54/L6.json
+T54     rj      L=  7 dim= 35 F=0.982615 F120=0.982606  recompile_joint/circuits/tw54/L7.json
+T54     rj      L=  8 dim= 35 F=0.995664 F120=0.995666  recompile_joint/circuits/tw54/L8.json
+T54     rj      L=  9 dim= 35 F=0.998545 F120=0.998545  recompile_joint/circuits/tw54/L9.json
+UCONJ   rj      L= 10 dim= 35 F=0.835394 F120=0.834265  recompile_joint/circuits/uconj/L10.json
+UCONJ   rj      L= 12 dim= 35 F=0.942740 F120=0.942439  recompile_joint/circuits/uconj/L12.json
+UCONJ   rj      L= 14 dim= 35 F=0.957699 F120=0.957393  recompile_joint/circuits/uconj/L14.json
+UCONJ   rj      L= 16 dim= 35 F=0.982867 F120=0.982601  recompile_joint/circuits/uconj/L16.json
+UCONJ   rj      L= 18 dim= 35 F=0.991150 F120=0.991032  recompile_joint/circuits/uconj/L18.json
+UCONJ   rj      L= 20 dim= 35 F=0.997113 F120=0.997022  recompile_joint/circuits/uconj/L20.json
+UCONJ   rj      L= 22 dim= 35 F=0.998887 F120=0.998828  recompile_joint/circuits/uconj/L22.json
+UCONJ   rj      L= 24 dim= 35 F=0.998436 F120=0.998270  recompile_joint/circuits/uconj/L24.json
+UCONJ   rj      L= 26 dim= 35 F=0.999600 F120=0.999570  recompile_joint/circuits/uconj/L26.json
+UCONJ   rj      L= 28 dim= 35 F=0.999684 F120=0.999646  recompile_joint/circuits/uconj/L28.json
+UCONJ   rj      L= 30 dim= 35 F=0.999856 F120=0.999780  recompile_joint/circuits/uconj/L30.json
+UCONJ   rj      L= 32 dim= 35 F=0.999934 F120=0.999869  recompile_joint/circuits/uconj/L32.json
+UCONJ   rj      L= 34 dim= 35 F=0.999942 F120=0.999891  recompile_joint/circuits/uconj/L34.json
+UCONJ   rj      L= 36 dim= 35 F=0.999927 F120=0.999884  recompile_joint/circuits/uconj/L36.json
+UCONJ   rj      L= 38 dim= 35 F=0.999888 F120=0.999744  recompile_joint/circuits/uconj/L38.json
+UCONJ   rj      L=  4 dim= 35 F=0.327975 F120=0.327941  recompile_joint/circuits/uconj/L4.json
+UCONJ   rj      L= 40 dim= 35 F=0.999973 F120=0.999942  recompile_joint/circuits/uconj/L40.json
+UCONJ   rj      L= 45 dim= 35 F=0.999980 F120=0.999957  recompile_joint/circuits/uconj/L45.json
+UCONJ   rj      L= 50 dim= 35 F=0.999975 F120=0.999937  recompile_joint/circuits/uconj/L50.json
+UCONJ   rj      L=  6 dim= 35 F=0.548336 F120=0.543676  recompile_joint/circuits/uconj/L6.json
+UCONJ   rj      L= 60 dim= 35 F=0.999988 F120=0.999951  recompile_joint/circuits/uconj/L60.json
+UCONJ   rj      L=  8 dim= 35 F=0.699330 F120=0.699263  recompile_joint/circuits/uconj/L8.json
+X4      local   L=  1 dim= 12 F=0.000000 F120=0.000000  analysis/resources/compiled/X4p1_L1_s42_i0.02.json
+X4      local   L=  2 dim= 12 F=0.345345 F120=0.345345  analysis/resources/compiled/X4p1_L2.json
+X4      local   L=  2 dim= 12 F=0.345345 F120=0.345345  analysis/resources/compiled/X4p1_L2_s42_i0.02.json
+X4      local   L=  3 dim= 12 F=0.798687 F120=0.798677  analysis/resources/compiled/X4p1_L3_s42_i0.02.json
+X4      local   L=  3 dim= 12 F=0.798687 F120=0.798627  analysis/resources/compiled/X4p1_L3_s42_i0.3.json
+X4      local   L=  4 dim= 12 F=0.987867 F120=0.987827  analysis/resources/compiled/X4p1_L4_s42_i0.02.json
+X4      local   L=  4 dim= 12 F=0.933578 F120=0.932498  analysis/resources/compiled/X4p1_L4_s42_i0.3.json
+X4      local   L=  5 dim= 12 F=0.998717 F120=0.998642  analysis/resources/compiled/X4p1_L5_s42_i0.02.json
+X4      local   L=  5 dim= 12 F=0.999883 F120=0.999882  analysis/resources/compiled/X4p1_L5_s42_i0.3.json
+X4      local   L=  6 dim= 12 F=0.999945 F120=0.999925  analysis/resources/compiled/X4p1_L6_s42_i0.02.json
+X4      local   L=  6 dim= 12 F=0.999946 F120=0.999768  analysis/resources/compiled/X4p1_L6_s42_i0.3.json
+X4      local   L=  7 dim= 12 F=0.999998 F120=0.999984  analysis/resources/compiled/X4p1_L7_s42_i0.02.json
+X4      local   L=  8 dim= 12 F=0.999999 F120=0.999998  analysis/resources/compiled/X4p1_L8_s42_i0.02.json
+X4SQ    archive L=  3 dim= 12 F=0.000000 F120=0.000000  denis_data/Data and codes/Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/3/circuit_su4.json
+X4SQ    archive L=  4 dim= 12 F=0.939332 F120=0.939331  denis_data/Data and codes/Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/4/circuit_su4.json
+X4SQ    archive L=  5 dim= 12 F=0.947799 F120=0.094099  denis_data/Data and codes/Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/5/circuit_su4.json
+X4SQ    archive L=  6 dim= 12 F=0.999993 F120=0.999993  denis_data/Data and codes/Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab/6/circuit_su4.json

@@ -1,0 +1,18 @@
+{
+ "id": "PR-07",
+ "kind": "edit",
+ "chapter": "Sec. VI The multiplication gate",
+ "file": "paper/main.tex",
+ "flags": [
+  "figure",
+  "script"
+ ],
+ "note": "The d=27 product formula and the Fig. mult_d27 caption put the primes on the control, while the text above and Fig. mult_full use a as control and a′ as target. Also a stale 'implement it with 𝔘_conj⁻¹', a dangling sentence whose map was commented out, and stray \\newline.",
+ "why": "VERIFIED on all 27×27 pairs (analysis/s108.py): h h′ = ω^pC^qE^r ω^{p′}C^{q′}E^{r′} = ω^{p+p′+rq′}C^{q+q′}E^{r+r′}. The printed h′·h formula is also right, but it multiplies the primed element from the left, i.e. treats g′ as the control, which contradicts '𝔘_× applies … multiplies |a′⟩ from the left by h (controlled by |a⟩)' and the Fig. mult_full caption ('|a⟩ as control and |a′⟩ as target'). So the formula and the Fig. mult_d27 caption are rewritten with a′ as target. circ_mult_d27.tex has symmetric two-wire boxes, so no figure change is needed, but check the wire labels against the new caption. The multiplication uses 𝔘_conj^b controlled by b, so 'We can implement it with 𝔘_conj⁻¹ as we previously have done' is stale. The 'have to write down the following map' sentence points at a map that is commented out. Its content is the Fig. mult_d27 caption. The sentence 'The control register |g⟩ is not changed.' (EN-01r2 anchor) is left untouched.",
+ "rev": 1,
+ "state": "needs",
+ "answer": "",
+ "order": 7,
+ "current": "we can evaluate all the X controlled gates acting on a subspaces of dimension 2 of a qudit.\n…\n\t\t\\newline\n\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_mult_decomp}\n…\n\t\t\th'\\cdot h=  \\omega^{p'} C^{q'} E^{r'} \\omega^{p} C^{q}E^{r}= \\omega^{p+p'+r'q}C^{q+q'}E^{r+r'}\n…\nThe multiplication circuit is given by the following gates (if the qudit $ \\ket{b}  $ is in the first level). We can implement it with $ \\Uc^{-1} $ as we previously have done.\n…\n\\end{figure} Now about d=27 multiplication gate. We have to write down the following map\n…\n\t\tand the gates satisfying such condition are \\newline\n\n…\n$(p,q,r;p',q',r')\\to(p+p'+r'q,\\,q+q',\\,r+r';\\,p',q',r')$\n…\n\\label{fig:mult_d27}\n\\end{figure}\n\t\t\\newline\n\n…\n\\label{fig:mult_full}\n\\end{figure}\n\t\t\\newline\n",
+ "proposed": "we can evaluate all the controlled X gates acting on a subspace of dimension 2 of a qudit.\n…\n\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_mult_decomp}\n…\n\t\t\th\\cdot h'=  \\omega^{p} C^{q} E^{r} \\omega^{p'} C^{q'}E^{r'}= \\omega^{p+p'+rq'}C^{q+q'}E^{r+r'}\n…\nThe multiplication circuit is given by the following gates (if the qudit $ \\ket{b}  $ is in the first level). For $b\\neq0$ we first apply $ \\Uc^{b} $ to $\\ket{a'}_{27}$, as described above.\n…\n\\end{figure} Now we turn to the d=27 multiplication gate. It realizes the map given in the caption of \\cref{fig:mult_d27}\n…\n\t\tand the gates that realize it are shown there.\n\n…\n$(p,q,r;p',q',r')\\to(p,q,r;\\,p+p'+rq',\\,q+q',\\,r+r')$\n…\n\\label{fig:mult_d27}\n\\end{figure}\n\n…\n\\label{fig:mult_full}\n\\end{figure}\n"
+}

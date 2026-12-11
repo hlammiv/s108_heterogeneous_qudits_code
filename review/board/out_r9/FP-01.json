@@ -1,0 +1,16 @@
+{
+ "id": "FP-01",
+ "rev": 3,
+ "order": 62,
+ "chapter": "Sec. Resource cost: Figs. infid_fft_delta27/54/sigma108",
+ "flags": [
+  "figure",
+  "script"
+ ],
+ "note": "FFT infidelity plots from verified circuits of the corrected stage targets, plotted at 120 levels; captions unchanged.",
+ "why": "Fixes:\n- Six of Denis's series compiled wrong targets (T_Δ27, DFT_Δ27, T_Δ54, Λ(U), Λ(V), Λ(V̄)); replaced by recompiled circuits.\n- Σ(36×3) legend: Λ(U), Λ(V) block iV, Λ(V̄) block iV̄.\nNew in rev 3:\n- Every point is F in a 120-level cavity, best per depth over all sources.\nFirst depth with 1−F ≤ 0.1/0.01/0.001 (Denis → now):\n- T_Δ27 110/110/110 → 6/10/12\n- DFT_Δ27 60/70/70 → 3/5/7\n- FFT_Z3 25/35/40 → 18/24/34\n- T_Δ54 6/8/15 → 6/8/12; Λ(U) 5/10/15 → 4/7/10; Λ(V) 12/12/15 → 4/7/11; Λ(V̄) 5/10/10 → 5/8/10\n- DFT_Δ54, DFT_Σ unchanged\nOn accept:\n- FORCE=1 ./sync_figs.sh.",
+ "state": "needs",
+ "answer": "",
+ "kind": "edit",
+ "file": "paper/main.tex"
+}

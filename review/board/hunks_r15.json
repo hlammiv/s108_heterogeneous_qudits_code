@@ -1,0 +1,49 @@
+{
+ "NU-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{\\times} $ & 122 & 151 & 173 \\\\",
+   "new": "$ \\mathfrak{U}_{\\times} $ & 121 & 151 & 173 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$ \\mathfrak{U}_{F} $ & 74 & 91 & 104 \\\\",
+   "new": "$ \\mathfrak{U}_{F} $ & 73 & 90 & 104 \\\\"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "one Trotter step costs 1955, 2231 and 2466 layers",
+   "new": "one Trotter step costs 1941, 2226 and 2463 layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "costs 1159 (1329, 1494) layers and one link 161 (190, 216) layers",
+   "new": "costs 1153 (1329, 1494) layers and one link 160 (186, 214) layers"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "a Trotter step costs 1552 (1777, 1979) layers per site",
+   "new": "a Trotter step costs 1545 (1774, 1978) layers per site"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "with its four links (1955, 2231, and 2466 layers)",
+   "new": "with its four links (1941, 2226, and 2463 layers)"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and $3.3\\times10^{-7}$, respectively",
+   "new": "and $3.5\\times10^{-7}$, respectively"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "adds about 25\\% to the single-plaquette step",
+   "new": "adds about 27\\% to the single-plaquette step"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "requires 1955, 2231, and 2466 layers",
+   "new": "requires 1941, 2226, and 2463 layers"
+  }
+ ]
+}

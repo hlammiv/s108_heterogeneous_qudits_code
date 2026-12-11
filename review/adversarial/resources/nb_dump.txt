@@ -1,0 +1,709 @@
+##### cell 0 [code]
+import numpy as np
+import matplotlib.pyplot as plt
+##### cell 1 [code]
+#conjugate gate on qudit of dim 27
+a1=np.array([7,10,20,30, 40,50, 60,70, 90])
+b1f=np.array([0.5478619609920745, 0.6885336375619495,0.8475188606714482,0.8456638405294359,0.8554442683401451, 0.8566337399013041,0.85728364299268, 0.991493874398547,  0.9996369794834236])
+b1=1-b1f
+
+x1=[]
+y1=[]
+for i in range(len(a1)):
+    if b1[i]<0.1:
+        print(b1f[i], a1[i])
+        y1.append(b1[i])
+        x1.append(a1[i])
+
+x1=np.array(x1)
+y1=np.array(y1)
+print(x1)
+print(y1)
+--out--
+0.991493874398547 70
+0.9996369794834236 90
+[70 90]
+[0.00850613 0.00036302]
+
+##### cell 2 [code]
+#inverse gate on qudit of dim 27
+a2=np.array([10,20,25,30,50])
+b2f=np.array([ 0.495530819828359, 0.7221333761914855,0.9732054802382603,0.9925897137487204, 0.9990861898677932])
+b2=1-b2f
+
+
+x2=[]
+y2=[]
+for i in range(len(a2)):
+    if b2[i]<0.1:
+        print(b2f[i], a2[i])
+        y2.append(b2[i])
+        x2.append(a2[i])
+print(x2)
+print(y2)
+
+x2=np.array(x2)
+y2=np.array(y2)
+--out--
+0.9732054802382603 25
+0.9925897137487204 30
+0.9990861898677932 50
+[np.int64(25), np.int64(30), np.int64(50)]
+[np.float64(0.026794519761739743), np.float64(0.007410286251279596), np.float64(0.000913810132206816)]
+
+##### cell 3 [code]
+#inverse gate on qudit of dim 4
+
+a3=np.array([3,4,5]  )
+b3f=np.array([ 0.9160266552317728, 0.998731418258007,0.9997685113766539])
+b3=1-b3f
+
+
+
+x3=[]
+y3=[]
+for i in range(len(a3)):
+    if b3[i]<0.1:
+        print(b3f[i], a3[i])
+        y3.append(b3[i])
+        x3.append(a3[i])
+print(x3)
+print(y3)
+
+
+x3=np.array(x3)
+y3=np.array(y3)
+--out--
+0.9160266552317728 3
+0.998731418258007 4
+0.9997685113766539 5
+[np.int64(3), np.int64(4), np.int64(5)]
+[np.float64(0.08397334476822715), np.float64(0.001268581741992958), np.float64(0.00023148862334609888)]
+
+##### cell 4 [code]
+#multiplication controlled by p
+
+a4=np.array([15,20,30,40,60])
+b4f=np.array([ 0.6512268608619622, 0.8441476293198674,0.9891148934257978, 0.9952666474585068, 0.9995905874645661])
+b4=1-b4f
+
+
+
+x4=[]
+y4=[]
+for i in range(len(a4)):
+    if b4[i]<0.1:
+        print(b4f[i], a4[i])
+        y4.append(b4[i])
+        x4.append(a4[i])
+print(x4)
+print(y4)
+
+x4=np.array(x4)
+y4=np.array(y4)
+
+--out--
+0.9891148934257978 30
+0.9952666474585068 40
+0.9995905874645661 60
+[np.int64(30), np.int64(40), np.int64(60)]
+[np.float64(0.010885106574202164), np.float64(0.004733352541493208), np.float64(0.0004094125354339173)]
+
+##### cell 5 [code]
+#multiplication controlled by q
+
+a5=np.array([5,6,10,15,20])
+b5f=np.array([  0.45201260755696004, 0.6442771681678041,0.9440669415358024,0.9988262820969998,0.9996342883392738])
+b5=1-b5f
+
+
+x5=[]
+y5=[]
+for i in range(len(a5)):
+    if b5[i]<0.1:
+        print(b5f[i], a5[i])
+        y5.append(b5[i])
+        x5.append(a5[i])
+print(x5)
+print(y5)
+
+
+x5=np.array(x5)
+y5=np.array(y5)
+--out--
+0.9440669415358024 10
+0.9988262820969998 15
+0.9996342883392738 20
+[np.int64(10), np.int64(15), np.int64(20)]
+[np.float64(0.055933058464197605), np.float64(0.0011737179030002487), np.float64(0.00036571166072618677)]
+
+##### cell 6 [code]
+#multiplication controlled by r
+
+a6=np.array([10, 20,40,80]  )
+b6f=np.array([0.5547965390997552,0.9506462687852614,0.9925692193227199, 0.9991487893675686])
+b6=1-b6f
+
+
+x6=[]
+y6=[]
+for i in range(len(a6)):
+    if b6[i]<0.1:
+        print(b6f[i], a6[i])
+        y6.append(b6[i])
+        x6.append(a6[i])
+print(x6)
+print(y6)
+
+
+x6=np.array(x6)
+y6=np.array(y6)
+--out--
+0.9506462687852614 20
+0.9925692193227199 40
+0.9991487893675686 80
+[np.int64(20), np.int64(40), np.int64(80)]
+[np.float64(0.04935373121473863), np.float64(0.007430780677280091), np.float64(0.0008512106324314317)]
+
+##### cell 7 [code]
+#FFT Z3 for Delta(27)
+a7=np.array([15,20,25,30, 50]  )
+b7f=np.array([0.6354384379674436,0.7681894057594376, 0.919593515265133, 0.9515567786117877,0.9998508663900083])
+b7=1-b7f
+
+
+
+x7=[]
+y7=[]
+for i in range(len(a7)):
+    if b7[i]<0.1:
+        print(b7f[i], a7[i])
+        y7.append(b7[i])
+        x7.append(a7[i])
+print(x7)
+print(y7)
+x7=np.array(x7)
+y7=np.array(y7)
+--out--
+0.919593515265133 25
+0.9515567786117877 30
+0.9998508663900083 50
+[np.int64(25), np.int64(30), np.int64(50)]
+[np.float64(0.080406484734867), np.float64(0.04844322138821233), np.float64(0.00014913360999169178)]
+
+##### cell 8 [code]
+#T Delta(27)
+a8=np.array([15,20, 30, 40, 50, 60,70,75,90,100,105,110,120]  )
+b8f=np.array([0.587440389145543, 0.7203471969352891, 0.7252753483581784, 0.827286557294201,  0.8420675261593984, 0.840124846855542, 0.7255550369126362, 0.8527655682505875, 0.8561976383022072, 0.8570977297222584,0.8567920089704869, 0.999846032608659, 0.9999211303177986])
+b8=1-b8f
+
+
+
+x8=[]
+y8=[]
+for i in range(len(a8)):
+    if b8[i]<0.1:
+        print(b8f[i], a8[i])
+        y8.append(b8[i])
+        x8.append(a8[i])
+
+
+x8=np.array(x8)
+y8=np.array(y8)
+print(x8)
+print(y8)
+--out--
+0.999846032608659 110
+0.9999211303177986 120
+[110 120]
+[1.53967391e-04 7.88696822e-05]
+
+##### cell 9 [code]
+#DFT Delta(27)
+a9=np.array([58, 59,60,65,70]  )
+b9f=np.array([0.8862708491861132,0.8958818605781598, 0.9711802421538729,  0.9763649400868007, 0.999685197332704])
+b9=1-b9f
+
+
+x9=[]
+y9=[]
+for i in range(len(a9)):
+    if b9[i]<0.1:
+        print(b9f[i], a9[i])
+        y9.append(b9[i])
+        x9.append(a9[i])
+print(x9)
+print(y9)
+
+x9=np.array(x9)
+y9=np.array(y9)
+--out--
+0.9711802421538729 60
+0.9763649400868007 65
+0.999685197332704 70
+[np.int64(60), np.int64(65), np.int64(70)]
+[np.float64(0.028819757846127114), np.float64(0.023635059913199252), np.float64(0.00031480266729599915)]
+
+##### cell 10 [code]
+
+##### cell 11 [code]
+#dft Delta(54)
+a10=np.array([1,2,3,4,5,6]  )
+b10f=np.array([0.4999999999999993,0.4999999999999993,0.4999999999999991,0.999386094128374,0.9998665087291365, 0.9999974916213676])
+b10=1-b10f
+
+x10=[]
+y10=[]
+for i in range(len(a10)):
+    if b10[i]<0.1:
+        print(b10f[i], a10[i])
+        y10.append(b10[i])
+        x10.append(a10[i])
+print(x10)
+print(y10)
+
+x10=np.array(x10)
+y10=np.array(y10)
+--out--
+0.999386094128374 4
+0.9998665087291365 5
+0.9999974916213676 6
+[np.int64(4), np.int64(5), np.int64(6)]
+[np.float64(0.0006139058716260193), np.float64(0.0001334912708634839), np.float64(2.5083786323598645e-06)]
+
+##### cell 12 [code]
+#twiddle Delta(54)
+
+a11=np.array([3,4,6,10,20]  )
+b11f=np.array([0.6289289220053362,0.7514840857471349,0.9295611723150069,0.9989211824415789, 0.999822897303245])
+b11=1-b11f
+
+
+x11=[]
+y11=[]
+for i in range(len(a11)):
+    if b11[i]<0.1:
+        print(b11[i], a11[i])
+        y11.append(b11[i])
+        x11.append(a11[i])
+
+
+x11=np.array(x11)
+y11=np.array(y11)
+print(x11)
+print(y11)
+--out--
+0.0704388276849931 6
+0.0010788175584210968 10
+0.0001771026967549716 20
+[ 6 10 20]
+[0.07043883 0.00107882 0.0001771 ]
+
+##### cell 13 [code]
+
+##### cell 14 [code]
+#dft Delta(108) qudit of dimension 4 gate hadamard
+
+
+a12=np.array([1,2, 3,4]  )
+b12f=np.array([0.7214352666446964,0.946497774694076,0.9985829912685611, 0.9999413514509294])
+b12=1-b12f
+
+
+x12=[]
+y12=[]
+for i in range(len(a12)):
+    if b12[i]<0.1:
+        print(b12f[i], a12[i])
+        y12.append(b12[i])
+        x12.append(a12[i])
+
+
+x12=np.array(x12)
+y12=np.array(y12)
+print(x12)
+print(y12)
+--out--
+0.946497774694076 2
+0.9985829912685611 3
+0.9999413514509294 4
+[2 3 4]
+[5.35022253e-02 1.41700873e-03 5.86485491e-05]
+
+##### cell 15 [code]
+#twiddle Delta(108) u_gate
+
+
+a13=np.array([1,2,4,5,10, 15]  )
+b13f=np.array([0.4951989026063102,0.4951989026063099,0.8837952984871106,0.928585760342950,0.995749042779118, 0.9995524854787519])
+b13=1-b13f
+
+
+x13=[]
+y13=[]
+for i in range(len(a13)):
+    if b13[i]<0.1:
+        print(b13f[i], a13[i])
+        y13.append(b13[i])
+        x13.append(a13[i])
+
+
+x13=np.array(x13)
+y13=np.array(y13)
+print(x13)
+print(y13)
+--out--
+0.92858576034295 5
+0.995749042779118 10
+0.9995524854787519 15
+[ 5 10 15]
+[0.07141424 0.00425096 0.00044751]
+
+##### cell 16 [code]
+#twiddle Delta(108) v_gate
+
+
+a14=np.array([1,2,4,10,12,15]  )
+b14f=np.array([0.738081601121315, 0.738081601121315,0.7380816011213129,0.7380816011212787,  0.9987774048789773, 0.9998897703392038 ])
+b14=1-b14f
+
+
+x14=[]
+y14=[]
+for i in range(len(a14)):
+    if b14[i]<0.1:
+        print(b14f[i], a14[i])
+        y14.append(b14[i])
+        x14.append(a14[i])
+
+x14=np.array(x14)
+y14=np.array(y14)
+print(x14)
+print(y14)
+--out--
+0.9987774048789773 12
+0.9998897703392038 15
+[12 15]
+[0.0012226  0.00011023]
+
+##### cell 17 [code]
+#twiddle Delta(108) v_inverse_gate
+
+
+a15=np.array([1,2,4,5,6,10]  )
+b15f=np.array([0.7380816011213152,0.7380816011213152,0.7380816011213129,0.9215958312751698, 0.9438284679411736, 0.9993080618186863])
+b15=1-b15f
+
+
+x15=[]
+y15=[]
+for i in range(len(a15)):
+    if b15[i]<0.1:
+        print(b15f[i], a15[i])
+        y15.append(b15[i])
+        x15.append(a15[i])
+x15=np.array(x15)
+y15=np.array(y15)
+print(x15)
+print(y15)
+--out--
+0.9215958312751698 5
+0.9438284679411736 6
+0.9993080618186863 10
+[ 5  6 10]
+[0.07840417 0.05617153 0.00069194]
+
+##### cell 18 [code]
+#trace gate qudit di dimensione 7
+
+a16=np.array([2,3,4,7,8])
+b16f=np.array([0.5493934276130266,0.7858398708180336,0.9199958808559056,0.998650929314277, 0.999816043634107])
+b16=1-b16f
+
+
+x16=[]
+y16=[]
+for i in range(len(a16)):
+    if b16[i]<0.1:
+        print(b16f[i], a16[i])
+        y16.append(b16[i])
+        x16.append(a16[i])
+x16=np.array(x16)
+y16=np.array(y16)
+print(x16)
+print(y16)
+--out--
+0.9199958808559056 4
+0.998650929314277 7
+0.999816043634107 8
+[4 7 8]
+[0.08000412 0.00134907 0.00018396]
+
+##### cell 19 [code]
+#multiplication on qudit of dimension 4: shift cd_ab
+
+a17=np.array([4,5,6])
+b17f=np.array([  0.9393319346976006,0.9477988779816149,0.9999927672975096])
+b17=1-b17f
+
+
+x17=[]
+y17=[]
+for i in range(len(a17)):
+    if b17[i]<0.1:
+        print(b17f[i], a17[i])
+        y17.append(b17[i])
+        x17.append(a17[i])
+x17=np.array(x17)
+y17=np.array(y17)
+print(x17)
+print(y17)
+--out--
+0.9393319346976006 4
+0.9477988779816149 5
+0.9999927672975096 6
+[4 5 6]
+[6.06680653e-02 5.22011220e-02 7.23270249e-06]
+
+##### cell 20 [code]
+#multiplication on qudit of dimension 4: shift ba_dc
+
+
+a18=np.array([2,3,4,5])
+b18f=np.array([  0.6180640506271053, 0.9279343699177184, 0.9963541158033299,0.9999421060554461])
+b18=1-b18f
+
+
+x18=[]
+y18=[]
+for i in range(len(a18)):
+    if b18[i]<0.1:
+        print(b18f[i], a18[i])
+        y18.append(b18[i])
+        x18.append(a18[i])
+x18=np.array(x18)
+y18=np.array(y18)
+print(x18)
+print(y18)
+--out--
+0.9279343699177184 3
+0.9963541158033299 4
+0.9999421060554461 5
+[3 4 5]
+[7.20656301e-02 3.64588420e-03 5.78939446e-05]
+
+##### cell 21 [code]
+#the inverse of the conjugate on qudit a
+
+
+a19=np.array([7,10,20, 90,130 ])
+b19f=np.array([0.5779238486549857, 0.6856606038468814,  0.9855097485770591, 0.995273833592611, 0.9994704960317042 ])
+b19=1-b19f
+
+
+x19=[]
+y19=[]
+for i in range(len(a19)):
+    if b19[i]<0.1:
+        print(b19f[i], a19[i])
+        y19.append(b19[i])
+        x19.append(a19[i])
+x19=np.array(x19)
+y19=np.array(y19)
+print(x19)
+print(y19)
+--out--
+0.9855097485770591 20
+0.995273833592611 90
+0.9994704960317042 130
+[ 20  90 130]
+[0.01449025 0.00472617 0.0005295 ]
+
+##### cell 22 [code]
+
+##### cell 23 [code]
+
+##### cell 24 [code]
+a=[]
+a.append([x1,y1])
+
+a.append([x2, y2])
+a.append([x3,y3])
+a.append([x4, y4])
+a.append([x5, y5])
+a.append([x6,y6])
+a.append([x7, y7])
+a.append([x8, y8])
+a.append([x9,y9])
+a.append([x10, y10])
+a.append([x11, y11])
+a.append([x12,y12])
+a.append([x13, y13])
+a.append([x14, y14])
+a.append([x15,y15])
+a.append([x16,y16])
+a.append([x17,y17])
+a.append([x18,y18])
+a.append([x19,y19])
+
+print(a)
+--out--
+[[array([70, 90]), array([0.00850613, 0.00036302])], [array([25, 30, 50]), array([0.02679452, 0.00741029, 0.00091381])], [array([3, 4, 5]), array([0.08397334, 0.00126858, 0.00023149])], [array([30, 40, 60]), array([0.01088511, 0.00473335, 0.00040941])], [array([10, 15, 20]), array([0.05593306, 0.00117372, 0.00036571])], [array([20, 40, 80]), array([0.04935373, 0.00743078, 0.00085121])], [array([25, 30, 50]), array([0.08040648, 0.04844322, 0.00014913])], [array([110, 120]), array([1.53967391e-04, 7.88696822e-05])], [array([60, 65, 70]), array([0.02881976, 0.02363506, 0.0003148 ])], [array([4, 5, 6]), array([6.13905872e-04, 1.33491271e-04, 2.50837863e-06])], [array([ 6, 10, 20]), array([0.07043883, 0.00107882, 0.0001771 ])], [array([2, 3, 4]), array([5.35022253e-02, 1.41700873e-03, 5.86485491e-05])], [array([ 5, 10, 15]), array([0.07141424, 0.00425096, 0.00044751])], [array([12, 15]), array([0.0012226 , 0.00011023])], [array([ 5,  6, 10]), array([0.07840417, 0.05617153, 0.00069194])], [array([4, 7, 8]), array([0.08000412, 0.00134907, 0.00018396])], [array([4, 5, 6]), array([6.06680653e-02, 5.22011220e-02, 7.23270249e-06])], [array([3, 4, 5]), array([7.20656301e-02, 3.64588420e-03, 5.78939446e-05])], [array([ 20,  90, 130]), array([0.01449025, 0.00472617, 0.0005295 ])]]
+
+##### cell 25 [code]
+
+##### cell 26 [code]
+somma=0
+v=[]
+print(len(a))
+
+for i in range(len(a)):
+    v.append(a[i][1])
+
+print(v)
+--out--
+19
+[array([0.00850613, 0.00036302]), array([0.02679452, 0.00741029, 0.00091381]), array([0.08397334, 0.00126858, 0.00023149]), array([0.01088511, 0.00473335, 0.00040941]), array([0.05593306, 0.00117372, 0.00036571]), array([0.04935373, 0.00743078, 0.00085121]), array([0.08040648, 0.04844322, 0.00014913]), array([1.53967391e-04, 7.88696822e-05]), array([0.02881976, 0.02363506, 0.0003148 ]), array([6.13905872e-04, 1.33491271e-04, 2.50837863e-06]), array([0.07043883, 0.00107882, 0.0001771 ]), array([5.35022253e-02, 1.41700873e-03, 5.86485491e-05]), array([0.07141424, 0.00425096, 0.00044751]), array([0.0012226 , 0.00011023]), array([0.07840417, 0.05617153, 0.00069194]), array([0.08000412, 0.00134907, 0.00018396]), array([6.06680653e-02, 5.22011220e-02, 7.23270249e-06]), array([7.20656301e-02, 3.64588420e-03, 5.78939446e-05]), array([0.01449025, 0.00472617, 0.0005295 ])]
+
+##### cell 27 [code]
+
+##### cell 28 [code]
+massimo=0
+indici=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+c=0.01
+
+
+for i in range(len(x1)):
+    for j in range(len(x2)):
+        for k in range(len(x3)):
+            for l in range(len(x4)):
+                for m in range(len(x5)):
+                    for n in range(len(x6)):
+                        for o in range(len(x7)):
+                            for p in range(len(x8)):
+                                for q in range(len(x9)):
+                                    for r in range(len(x10)):
+                                        for t in range(len(x11)):
+                                            for u in range(len(x12)):
+                                                for z in range(len(x13)):
+                                                    for i1 in range(len(x14)):
+                                                        for j1 in range(len(x15)):
+                                                            for k1 in range(len(x16)):
+                                                                for l1 in range(len(x17)):
+                                                                    for m1 in range(len(x18)):
+                                                                        for n1 in range(len(x19)):
+                                                                            parametro=24*v[0][i]+6*v[1][j]+6*v[2][k]+12*v[3][l]+12*v[4][m]+12*v[5][n]+2*v[6][o]+2*v[7][p]+2*v[8][q]+2*v[9][r]+2*v[10][t]+2*v[11][u]+2*v[12][z]+2*v[13][i1]+2*v[14][j1]+v[15][k1]+24*v[16][l1]+24*v[17][m1]+72*v[18][n1]
+                                                                            if parametro<c:
+                                                                                if parametro>=massimo:
+                                                                                    massimo=parametro
+                                                                                    indici=[i,j,k,l,m,n,o,p,q,r,t,u,z,i1,j1,k1,l1,m1,n1]
+                                                                        
+
+
+print(massimo)
+print(indici)
+--out--
+0
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+##### cell 29 [code]
+
+
+print(massimo)
+print(indici)
+##### cell 30 [code]
+#c=0.1  dati salvati
+
+0.09998785171241298
+[1, 2, 2, 2, 1, 2, 2, 1, 2, 1, 2, 2, 1, 0, 2, 1, 2, 2, 2]
+##### cell 31 [code]
+somma=0
+v=[]
+
+for i in range(len(a)):
+    v.append([])
+    v[i].append(a[i][0] * a[i][1])
+    #print(v[i])
+
+c = np.zeros((10, 6))
+for i in range(len(v[0][0])):
+    for j in range(len(v[1][0])):
+        for k in range(len(v[2][0])):
+            for l in range(len(v[3][0])):
+                for m in range(len(v[4][0])):
+                    for n in range(len(v[5][0])):
+                        for o in range(len(v[6][0])):
+                            for p in range(len(v[7][0])):
+                                for q in range(len(v[8][0])):
+                                    for r in range(len(v[9][0])):
+                                        for t in range(len(v[10][0])):
+                                            for u in range(len(v[11][0])):
+                                                for z in range(len(v[12][0])):
+                                                    for i1 in range(len(v[13][0])):
+                                                        for j1 in range(len(v[14][0])):
+                                                            for k1 in range(len(v[15][0])):
+                                                                 c[i][j][k][l][m][n][o][p][q][r][t][u][z][i1][j1][k1]=v[0][0][i]+v[1][0][j]+v[2][0][k]+v[3][0][l]+v[4][0][m]+v[5][0][n]+v[6][0][o]+v[7][0][p]+v[8][0][q]+v[9][0][r]+v[10][0][t]+v[11][0][u]+v[12][0][z]+v[13][0][i1]+v[14][0][j1]+v[14][0][k1]
+                                            
+           
+print(c)
+f=[]
+massimo=c[0][0][0][0][0][0][0][0][0][0][0][0][0][0][0]
+indici=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+for i in range(len(v[0][0])):
+    for j in range(len(v[1][0])):
+        for k in range(len(v[2][0])):
+            for l in range(len(v[3][0])):
+                for m in range(len(v[4][0])):
+                    for n in range(len(v[5][0])):
+                        for o in range(len(v[6][0])):
+                            for p in range(len(v[7][0])):
+                                for q in range(len(v[8][0])):
+                                    for r in range(len(v[9][0])):
+                                        for t in range(len(v[10][0])):
+                                            for u in range(len(v[11][0])):
+                                                for z in range(len(v[12][0])):
+                                                    for i1 in range(len(v[13][0])):
+                                                        for j1 in range(len(v[14][0])):
+                                                            for k1 in range(len(v[15][0])):
+                                                                if c[i][j][k][l][m][n][o][p][q][r][t][u][z][i1][j1][k1]<=0.1:
+                                                                    f.append([c[i][j][k][l][m][n][o][p][q][r][t][u][z][i1][j1][k1],i,j,k,l,m,n,o,p,q,r,t,u,z,i1,j1,k1])
+                                                                    if c[i][j][k][l][m][n][o][p][q][r][t][u][z][i1][j1][k1]>massimo:
+                                                                        massimo=c[i][j][k][l][m][n][o][p][q][r][t][u][z][i1][j1][k1]
+                                                                        indici=[i,j,k,l,m,n,o,p,q,r,t,u,z,i1,j1,k1]
+
+
+print(f)
+
+print(massimo)
+print(indici)
+
+
+##### cell 32 [code]
+
+##### cell 33 [code]
+massimo=0
+indici=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+c=0.21
+
+
+for i in range(len(x1)):
+    for j in range(len(x2)):
+        for k in range(len(x3)):
+            for l in range(len(x4)):
+                for m in range(len(x5)):
+                    for n in range(len(x6)):
+                        for o in range(len(x7)):
+                            for p in range(len(x8)):
+                                for q in range(len(x9)):
+                                    for r in range(len(x10)):
+                                        for t in range(len(x11)):
+                                            for u in range(len(x12)):
+                                                for z in range(len(x13)):
+                                                    for i1 in range(len(x14)):
+                                                        for j1 in range(len(x15)):
+                                                                parametro=v[0][i]+v[1][j]+v[2][k]+v[3][l]+v[4][m]+v[5][n]+v[6][o]+v[7][p]+v[8][q]+v[9][r]+v[10][t]+v[11][u]+v[12][z]+v[13][i1]+v[14][j1]+v[15][k1]+24*v[16][l1]+24*v[17][m1]+6*v[18][n1]
+                                                                
+##### cell 34 [code]
+
+##### cell 35 [code]
+
