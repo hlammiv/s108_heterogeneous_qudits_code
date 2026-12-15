@@ -1,0 +1,18 @@
+{
+ "id": "DG-01",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 207,
+ "chapter": "Sec. III, Sec. VII",
+ "page": 3,
+ "where": "Sec. III, Sec. VII",
+ "note_context": "'use actually math diag'",
+ "note": "Diag → \\mathrm{diag}, also the two {\\rm diag} in Sec. VII.",
+ "flags": [],
+ "why": "Note:\n- IR-01 removes the two Diag lines anyway; this card keeps diag consistent if IR-01 is rejected.\nApply:\n- hunks_r24.json key DG-01, in the round-24 order (sequential).",
+ "current": "\\rho_c^{(4)}(C)=Diag(\\omega^c, \\omega, \\omega^{2c}, \\omega^2),\n…\n\\rho_c^{(4)}(E)=Diag(\\omega, \\omega^{2c}, \\omega^2, \\omega^c),\n…\nthe single-qudit phase ${\\rm diag}(1,1,1,i)$ on $\\ket{b}_4$. Colors\n…\nthe single-qudit gate ${\\rm diag}(1,1,1,i)$ on $\\ket{b}_4$, and needs",
+ "proposed": "\\rho_c^{(4)}(C)=\\mathrm{diag}(\\omega^c, \\omega, \\omega^{2c}, \\omega^2),\n…\n\\rho_c^{(4)}(E)=\\mathrm{diag}(\\omega, \\omega^{2c}, \\omega^2, \\omega^c),\n…\nthe single-qudit phase $\\mathrm{diag}(1,1,1,i)$ on $\\ket{b}_4$. Colors\n…\nthe single-qudit gate $\\mathrm{diag}(1,1,1,i)$ on $\\ket{b}_4$, and needs"
+}

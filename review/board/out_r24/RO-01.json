@@ -1,0 +1,18 @@
+{
+ "id": "RO-01",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 225,
+ "chapter": "Secs. II–IV",
+ "page": 3,
+ "where": "Secs. II–IV",
+ "note_context": "'Move sec III and IV before II'",
+ "note": "New order: Introduction, Encoding on qudits, Generalized gates, Qudits and the primitive gate set, The inverse gate, ...",
+ "flags": [],
+ "why": "How:\n- The whole Sec. II block (with Fig. snap_displacement) moves unchanged to just before 'The inverse gate'.\n- Apply last: its text includes the edits of MT-03 and TS-05.\nCheck:\n- Test build with all r24 cards: clean, 16 pages, no undefined references.\nOpen:\n- The title 'Qudits and the Primitive gate set' could become 'Native gates and compilation' once it follows the primitive-gate section.\nApply:\n- hunks_r24.json key RO-01, in the round-24 order (sequential).",
+ "current": "I Introduction · II Qudits and the Primitive gate set · III Encoding on qudits · IV Generalized gates · V The inverse gate",
+ "proposed": "I Introduction · II Encoding on qudits · III Generalized gates · IV Qudits and the Primitive gate set · V The inverse gate"
+}

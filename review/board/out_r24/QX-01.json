@@ -1,0 +1,16 @@
+{
+ "id": "QX-01",
+ "rev": 1,
+ "kind": "question",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "order": 206.5,
+ "chapter": "Sec. II, methods",
+ "page": 2,
+ "where": "Sec. II",
+ "note_context": "'lowest d+8 Fock levels' — 'is this still true?' and the 16 starts / 1500 Adam / 3000 L-BFGS sentence — 'Is this still true?'",
+ "note": "Both still true; no text change.",
+ "answer": "Checked in the code:\n- SNAP phases act on N_PHYS = D + 8 levels (recompile_joint/circuit_io.py), 35 for d=27 and 12 for d=4.\n- 16 random starts per piece and depth (142 groups × 16 seeds in jobs_stage1.txt), Adam 1500 steps, lr 0.02 with cosine decay, L-BFGS up to 3000 iterations (dualcomp.py).\nCaveat:\n- The depth-growth runs (grow48.py) used up to 6000 L-BFGS iterations on 48 levels, and every circuit then went through Levenberg–Marquardt; the paragraph describes the stage-1 runs, which is accurate.",
+ "why": "",
+ "flags": []
+}

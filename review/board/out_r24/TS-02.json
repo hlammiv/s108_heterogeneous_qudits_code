@@ -1,0 +1,18 @@
+{
+ "id": "TS-02",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 215,
+ "chapter": "Sec. V.B",
+ "page": 5,
+ "where": "Sec. V.B",
+ "note_context": "trivial-step pass (on Eq. 35)",
+ "note": "U_conj circuit: drop the intermediate maps and the M_(0,2,0) equation, give U_conj = PT·M_(0,2,0)·P_SWAP(1,2).",
+ "flags": [],
+ "why": "Removed:\n- (p,q,r)→(p,r,q), M_(0,2,0)|β⟩ = ..., (p,2r,q)→(p+2qr,2r,q).\nKept:\n- the definitions of P_SWAP, M, PT (PT is used in Fig. mult_d27).\nApply:\n- hunks_r24.json key TS-02, in the round-24 order (sequential).",
+ "current": " With it\nwe obtain the map\n\\begin{equation}\n    (p,q,r) \\rightarrow (p,r,q)\\,.\n\\end{equation}\n\n…\nAfter defining the partial swap gate, which acts on $\\ket{a}_{27}$ as\n…\nLet us define the digit-multiplication gates\n…\nSo for our case in order to have $ (p,r,q) \\rightarrow (p,2r,q) $ we have to apply\n\\begin{equation}\n    M_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\beta_0,2\\beta_1, \\beta_2}\n\\end{equation}\n\n…\nAfter that it will be sufficient to define the gate $PT$, which adds the product of the last two digits to the first one,\n…\nPT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,.\n…\nso the map is \n\\begin{equation}\n    (p,2r,q)\\rightarrow (p+2qr,2r,q)\n\\end{equation}\n",
+ "proposed": "\n\n…\nWe define the partial swap gate, which acts on $\\ket{a}_{27}$ as\n…\nWe also define the digit-multiplication gates\n…\n\n…\nFinally, the gate $PT$ adds the product of the last two digits to the first one,\n…\nPT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,,\n…\nso that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}).\n"
+}

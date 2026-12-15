@@ -1,0 +1,289 @@
+{
+ "AB-02": [
+  {
+   "file": "paper/main.tex",
+   "old": " The inversion and multiplication gates are built from a conjugation gate controlled by the ququart, the trace and phase gates are single joint SNAP gates, and the Fourier transform follows a chain of subgroups of $\\ds$.",
+   "new": ""
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "a hardware error per layer, from noise such as photon loss and transmon decoherence, of about",
+   "new": "a hardware error per layer of about"
+  }
+ ],
+ "AC-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "such as QCD at finite baryon density",
+   "new": "such as quantum chromodynamics (QCD) at finite baryon density"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "and SRF cavities reach photon lifetimes",
+   "new": "and superconducting radio-frequency (SRF) cavities reach photon lifetimes"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "are controlled by SNAP and displacement gates~\\cite{Heeres:2015cnj",
+   "new": "are controlled by selective number-dependent arbitrary phase (SNAP) and displacement gates~\\cite{Heeres:2015cnj"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "or by echoed conditional displacements~\\cite{Eickbusch:2021uod}",
+   "new": "or by echoed conditional displacements (ECD)~\\cite{Eickbusch:2021uod}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "$\\mathfrak{U}_F$ is an FFT along",
+   "new": "$\\mathfrak{U}_F$ is a fast Fourier transform (FFT) along"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "For the DFT we then apply",
+   "new": "For the discrete Fourier transform (DFT) we then apply"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "has implemented a CZ gate with",
+   "new": "has implemented a controlled-$Z$ (CZ) gate with"
+  }
+ ],
+ "IN-05": [
+  {
+   "file": "paper/main.tex",
+   "old": "Such primitives have been already constructed for dihedral groups, $\\mathbb{BT}$, $\\mathbb{BO}$, $\\mathbb{BI}$, $\\Sigma(36\\times3)$, $\\Sigma(72\\times3)$, and $\\Sigma(216\\times3)$, mostly on qubits",
+   "new": "Such primitives have already been constructed for several discrete subgroups of SU(2) and SU(3), mostly on qubits"
+  }
+ ],
+ "IN-06": [
+  {
+   "file": "paper/main.tex",
+   "old": "   $\\ds$ is the smallest crystal-like subgroup of $SU(3)$. Its 108 elements fit in 7 qubits, with 20 unused states. Encoding each generator power in its own register instead takes 8 qubits, with 148 unused states, or a mixed 3-qutrit plus 2-qubit register~\\cite{Fairbairn:1964sga,Gustafson:2024kym}.",
+   "new": "   $\\ds$ is the smallest crystal-like subgroup of SU(3)~\\cite{Fairbairn:1964sga,Grimus:2010ak}. It has 108 elements and 14 irreducible representations, and it contains the group $\\Delta(27)$ as a normal subgroup with $\\ds/\\Delta(27)\\cong\\mathbb{Z}_4$~\\cite{Grimus:2010ak}. On qubits its 108 elements fit in 7 qubits, with 20 unused states. Encoding each generator power in its own register instead takes 8 qubits, with 148 unused states, or a mixed register of 3 qutrits and 2 qubits~\\cite{Gustafson:2024kym}."
+  }
+ ],
+ "IN-07": [
+  {
+   "file": "paper/main.tex",
+   "old": "Qudits give each link a local Hilbert space that matches the group, which reduces",
+   "new": "Qudits can give each link a local Hilbert space that matches the group. This reduces"
+  }
+ ],
+ "QN-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "In this work we encode $\\ds$ on a $d=27$ qudit for $\\omega^pC^qE^r$ and a $d=4$ qudit for $V^s$. Since $\\ds/\\Delta(27)\\cong\\mathbb{Z}_4$, this register has $27\\times4=108$ states and no unused states~\\cite{Luhn:2007uq,Grimus:2011fk,Grimus:2010ak}.",
+   "new": "In this work we encode $\\ds$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). This register has $27\\times4=108$ states and no unused states~\\cite{Luhn:2007uq,Grimus:2011fk,Grimus:2010ak}."
+  }
+ ],
+ "MT-03": [
+  {
+   "file": "paper/main.tex",
+   "old": " We call $\\mathcal{I}=1-F$ the infidelity of the circuit. All fidelities reported in this paper are evaluated with the circuit acting on 120 Fock levels, which agrees with 200 levels to $10^{-6}$. During the optimization",
+   "new": " We call $\\mathcal{I}=1-F$ the infidelity of the circuit. All fidelities reported in this paper are evaluated with the circuit acting on 120 Fock levels, which agrees with 200 levels to $10^{-6}$.\n\nDuring the optimization"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": " Truncating the mode at $d+8$ levels instead overestimates $F$: the optimizer then finds circuits that rely on the truncation, and their infidelity in the full cavity is several times larger. For most gates it is enough to add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this strategy stalls. For $\\Uc$, for example, the fidelity stays at $F\\simeq(25/27)^2$ from $N=30$ to $N=80$ layers: the circuit maps 25 of the 27 levels correctly but exchanges two levels of the four-cycle $\\ket{4}\\to\\ket{25}\\to\\ket{8}\\to\\ket{23}\\to\\ket{4}$, and adding layers does not repair it. For these gates we instead optimize",
+   "new": " For most gates we add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this stalls, and we instead optimize"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": " Deeper circuits are then started from the best shallower one, with near-identity layers inserted. This reaches $\\mathcal{I}\\le10^{-3}$ for $\\Uc$ at $N=20$ rather than $N=90$.",
+   "new": " Deeper circuits are then started from the best shallower one, with near-identity layers inserted."
+  }
+ ],
+ "DG-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\rho_c^{(4)}(C)=Diag(\\omega^c, \\omega, \\omega^{2c}, \\omega^2),",
+   "new": "\\rho_c^{(4)}(C)=\\mathrm{diag}(\\omega^c, \\omega, \\omega^{2c}, \\omega^2),"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\rho_c^{(4)}(E)=Diag(\\omega, \\omega^{2c}, \\omega^2, \\omega^c),",
+   "new": "\\rho_c^{(4)}(E)=\\mathrm{diag}(\\omega, \\omega^{2c}, \\omega^2, \\omega^c),"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "the single-qudit phase ${\\rm diag}(1,1,1,i)$ on $\\ket{b}_4$. Colors",
+   "new": "the single-qudit phase $\\mathrm{diag}(1,1,1,i)$ on $\\ket{b}_4$. Colors"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "the single-qudit gate ${\\rm diag}(1,1,1,i)$ on $\\ket{b}_4$, and needs",
+   "new": "the single-qudit gate $\\mathrm{diag}(1,1,1,i)$ on $\\ket{b}_4$, and needs"
+  }
+ ],
+ "IR-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "$\\ds$ has 14 irreducible representations (irreps)~\\cite{Grimus:2010ak,Gustafson:2024kym}: four one-dimensional, eight three-dimensional, and two four-dimensional.\nWriting the power of $V$ in $g$ as $2s+t$ with $s,t\\in\\{0,1\\}$, the one-dimensional irreps are given by\n\\begin{equation}\n\\rho_k^{(1)}(g)=i^{k(2s+t)} \\, , \\quad 0 \\le k \\le 3\\,.\n\\end{equation}\nThe eight three-dimensional irreps are\n\\begin{equation}\n    \\rho_{k,c}^{(3)}(g)=(-1)^{kct}\\omega^{(1+c)p}C^{(1+c)q}E^r(i^kV)^{2s+(-1)^ct} \\, , \n\\end{equation}\nwith $0\\le k\\le3$ and $0\\le c\\le1$, where the number $\\omega$ and the matrices $ C, E $ \nare\n\\begin{equation}\n\\omega=e^{\\frac{2\\pi i }{3}}, \\quad C=\\begin{pmatrix}\n    1 & 0 & 0 \\\\\n    0 & \\omega & 0 \\\\\n    0 & 0 & \\omega^2 \\\\\n\\end{pmatrix}, \\quad E=\\begin{pmatrix}\n    0 & 1 &0 \\\\\n    0 & 0 & 1 \\\\\n    1 & 0 & 0 \\\\\n\\end{pmatrix}\n\\end{equation}\nand, finally, V is \n\\begin{equation}\nV=\\frac{1}{\\sqrt{3} i} \\begin{pmatrix} \n1 & 1 & 1 \\\\\n1 & \\omega & \\omega^2 \\\\\n1 & \\omega^2 & \\omega \\\\\n\\end{pmatrix}.\n\\end{equation}\nThe irrep $\\rho_{0,0}^{(3)}$ is the defining representation of SU(3) restricted to $\\ds$. The two four-dimensional irreps, labeled by $c\\in\\{0,1\\}$, are (setting $c=2$ in these formulas gives a representation equivalent to $\\rho^{(4)}_1$)\n\\begin{equation}\n\\rho_c^{(4)}(\\omega)=\\mathbb{1} \\, , \n\\rho_c^{(4)}(C)=\\mathrm{diag}(\\omega^c, \\omega, \\omega^{2c}, \\omega^2), \n\\end{equation}\n\\begin{equation}\n    \\rho_c^{(4)}(E)=\\mathrm{diag}(\\omega, \\omega^{2c}, \\omega^2, \\omega^c),\n\\end{equation}\n\\begin{equation}\n    \\rho_c^{(4)}(V)=\\begin{pmatrix}\n        0 & 1 & 0 & 0 \\\\\n        0 & 0 & 1 & 0 \\\\\n        0 & 0 & 0 & 1 \\\\\n        1 & 0 & 0 & 0 \\\\ \n    \\end{pmatrix}.\n\\end{equation}\nThe character table is given in Ref.~\\cite{Grimus:2010ak}.\n",
+   "new": "$\\ds$ has 14 irreducible representations (irreps): four one-dimensional, eight three-dimensional, and two four-dimensional. They and the character table are given in Refs.~\\cite{Grimus:2010ak,Gustafson:2024kym}. In this work we only need the defining representation of SU(3) restricted to $\\ds$, in which the generators are\n\\begin{equation}\n\\omega=e^{\\frac{2\\pi i }{3}}, \\quad C=\\begin{pmatrix}\n    1 & 0 & 0 \\\\\n    0 & \\omega & 0 \\\\\n    0 & 0 & \\omega^2 \\\\\n\\end{pmatrix}, \\quad E=\\begin{pmatrix}\n    0 & 1 &0 \\\\\n    0 & 0 & 1 \\\\\n    1 & 0 & 0 \\\\\n\\end{pmatrix}\n\\end{equation}\nand\n\\begin{equation}\nV=\\frac{1}{\\sqrt{3} i} \\begin{pmatrix} \n1 & 1 & 1 \\\\\n1 & \\omega & \\omega^2 \\\\\n1 & \\omega^2 & \\omega \\\\\n\\end{pmatrix}.\n\\end{equation}\n"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "are the four one-dimensional irreps $\\rho^{(1)}_k$ of $\\ds$. The eight three-dimensional irreps are $\\three\\otimes\\lambda_k=\\rho^{(3)}_{k,0}$ and $\\bar{\\three}\\otimes\\lambda_k=\\rho^{(3)}_{k,1}$, where",
+   "new": "are the four one-dimensional irreps of $\\ds$. The eight three-dimensional irreps are $\\three\\otimes\\lambda_k$ and $\\bar{\\three}\\otimes\\lambda_k$, where"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The one- and three-dimensional irreps come out in the form of \\cref{sec:generalized}, with all copies of an irrep carried by the same matrices.",
+   "new": "The one- and three-dimensional irreps come out with all copies of an irrep carried by the same matrices."
+  }
+ ],
+ "HE-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "&+\\beta_E\\sum_l H_{E,l} \\, , \n\\end{align}\nwhere $\\beta_B$ and $\\beta_E$ are the magnetic and electric couplings, and the electric term on link $l$ is $H_E=\\sum_{\\gamma\\in\\Gamma}(1-L_\\gamma)$~\\cite{Mariani:2023eix,Gustafson:2024kym}, with $L_\\gamma\\ket{g}=\\ket{\\gamma g}$ and $\\Gamma$",
+   "new": "&+\\beta_E\\sum_l H_{E,l} \\, , \\nonumber\\\\\nH_{E,l}=&\\sum_{\\gamma\\in\\Gamma}(1-L_{\\gamma,l})\\, ,\n\\end{align}\nwhere $\\beta_B$ and $\\beta_E$ are the magnetic and electric couplings, $L_{\\gamma,l}\\ket{g}_l=\\ket{\\gamma g}_l$ acts on link $l$~\\cite{Mariani:2023eix,Gustafson:2024kym}, and $\\Gamma$"
+  }
+ ],
+ "SW-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\subsection{Encoding via Swap gates}\nLet us start from the realization of the group inverse on the qudits $ \\ket{ a}_{d=27} $ and $ \\ket{b}_{d=4} $ .\nStarting from $ g=\\omega^p C^q E^r V^s $ and using the commutation rules of $ \\ds $, the inverse is\n\\begin{equation} \n    g^{-1}=\\omega^{p'} C^{q'} E^{r'} V^{s'}\n\\end{equation}\nwith $ p', q', r', s' $ given by the relations of Ref.~\\cite{Gustafson:2024kym}.\nUsing these relations we can write down the mapping from the qudit register $ \\ket{a,b} $ to $\\ket{a',b'} $ . The new value $s'=-s \\bmod 4$ depends only on $s$, while $(p',q',r')$ depend on both $(p,q,r)$ and $s$.\n\nFor each value of $\\ket{b}_4$, the resulting map is a permutation of the levels of $\\ket{a}_{27}$. We decomposed this permutation into cycles, and we rewrote each cycle as a set of swap gates, i.e.\\ X gates acting on two-dimensional subspaces of the qudit vector space ($ X_{i,j} $).\nThe number of required $ CX^{(2)} _{i,j} $ gates on $\\ket{a}_{27}$, each controlled by the value of $\\ket{b}_4$, is 60 (13, 19, 9, and 19 for $b=0,1,2,3$), plus a single $X^{(2)}_{1,3}$ on $\\ket{b}_4$. We do not compile this direct construction.\n\\subsection{Principal series technique}\nAnother way to encode the inverse gate on qudits relies on the \nprincipal series decomposition of $ \\ds $.\n",
+   "new": "The inverse can be written directly as a permutation of the 108 states. For each value of $\\ket{b}_4$ it permutes the levels of $\\ket{a}_{27}$, which takes 60 swaps $X^{(2)}_{(i,j)}$ on $\\ket{a}_{27}$, each controlled by the value of $\\ket{b}_4$ (13, 19, 9, and 19 for $b=0,1,2,3$), and one $X^{(2)}_{(1,3)}$ on $\\ket{b}_4$. We do not compile this construction and use instead the principal series of $\\ds$.\n\\subsection{Principal series technique}\n"
+  }
+ ],
+ "INL-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "Given an element of G, we can decompose it as $ g=ht $ with $h\\in N$ and $t$ a representative of the coset $Ng$ in $G/N$, where $ N $ is a normal subgroup of G. This matches the encoding $g=\\omega^pC^qE^rV^s$ with $t=V^s$.\nThe inverse of g, $ g^{-1}=t^{-1}h^{-1} $, can be rewritten as\n$ g^{-1}=(t^{-1}h^{-1}t)\\,t^{-1} $\nand, defining $\\Uct{t}(h) = t\\, h\\, t^{-1}$, we have\n$ g^{-1}=\\Uct{t^{-1}}(h^{-1})\\,t^{-1} \\, . $\nOn the register this is $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, then $\\Uc^{-b}$ on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$, then $U^{-1}_{d=4}$ on $\\ket{b}_4$ (\\cref{fig:inverse_full}). \nWe implement this conjugation as a gate acting on the qudit register\n\\begin{equation}\n    \\Uct{t}\\ket{h}=\\ket{t\\,h\\,t^{-1}} \\, ,\n    \\label{eq:uconj}\n\\end{equation}\nand denote the conjugation by the generator $V$ as $\\Uc\\equiv\\Uct{V}$. Since the conjugation is a homomorphism, $\\Uct{V^k}=\\Uc^{k}$.\nIn particular, $\\Uc^{-1}=\\Uc^{\\dagger}=\\Uct{V^{-1}}$ and $\\Uc^{-2}=\\Uct{V^{-2}}$, and with $V^4=1$ only $k$ modulo 4 is relevant. A compiled $\\Uc^{-1}$ is obtained from a compiled $\\Uc$ by reversing the order of its layers and negating every SNAP phase and displacement amplitude, $\\big(\\prod_k D(\\alpha_k)S(\\vec\\theta_k)\\big)^{\\dagger}=\\prod_k S(-\\vec\\theta_k)D(-\\alpha_k)$ in reverse order, so both have the same depth and fidelity.\n",
+   "new": "Given a normal subgroup $N$ of $G$, every $g\\in G$ can be written as $g=ht$ with $h\\in N$ and $t$ a representative of the coset $Ng$. With the conjugation $\\Uct{t}(h)=t\\,h\\,t^{-1}$ the inverse is\n\\begin{equation}\n    g^{-1}=t^{-1}h^{-1}=\\Uct{t^{-1}}(h^{-1})\\,t^{-1}\\,.\n    \\label{eq:ginv}\n\\end{equation}\nOn the register this is $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, then $\\Uc^{-b}$ on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$, then $U^{-1}_{d=4}$ on $\\ket{b}_4$ (\\cref{fig:inverse_full}). \nWe implement this conjugation as a gate acting on the qudit register\n\\begin{equation}\n    \\Uct{t}\\ket{h}=\\ket{t\\,h\\,t^{-1}} \\, ,\n    \\label{eq:uconj}\n\\end{equation}\nand denote the conjugation by the generator $V$ as $\\Uc\\equiv\\Uct{V}$. Since the conjugation is a homomorphism, $\\Uct{V^k}=\\Uc^{k}$, and with $V^4=1$ only $k$ modulo 4 is relevant.\nA compiled $\\Uc^{-1}=\\Uc^{\\dagger}$ is obtained from a compiled $\\Uc$ by reversing the order of its layers and negating every SNAP phase and displacement amplitude, so both have the same depth and fidelity.\n"
+  }
+ ],
+ "INL-02": [
+  {
+   "file": "paper/main.tex",
+   "old": "Now, focusing on the $ \\ds $ group, we know that its finite principal series decomposition is given by\n\\begin{equation}\n\\{e\\} \\triangleleft \\mathbb{Z}_3\\triangleleft \\Delta(27) \\triangleleft \\Delta(54) \\triangleleft \\ds \\,, \n\\end{equation} \nand $ \\ds/\\Delta(27) \\cong \\mathbb{Z}_4$.\nTaking $ h \\in \\Delta(27) $ and $ t \\in \\mathbb{Z}_4 $, we have\nfor $ g= \\omega^p C^q E^r V^s $ that $ h=\\omega^p C^q E^r $ and $ t=V^s$.\nThen we only have to find the transformations $ h^{-1} , \\, t^{-1} , \\Uct{t}(h) $ for these groups.\nThe inverse of $ h $ is given by\n$ h^{-1}=\\omega^{2p+qr}C^{2q}E^{2r}$, the inverse of $t$ is $ t^{-1}=V^{-s}=V^{3s} $ and, finally, the conjugate with respect to $t$ is given by $ \\Uc(h)=V \\omega^p C^q E^r V^{-1} = \\omega^{p+2qr}C^{2r}E^q  $. As in the previous subsection, we can decompose all three transformations into gates $ X^{(2)}_{(i,j)} $ acting on a subspace of dimension 2. \n\\subsubsection{The conjugate gate}\nIn order to compute the conjugate gate we have to compute\n  $  V\\omega^p C^q E^r V^{-1}= \\omega^p V C^q E^r V^{-1} = \\omega^p E^q V E^r V^{-1}=\\omega^p E^q C^{2r}VV^{-1}=\\omega^p E^q C^{2r} =\\omega^{p+2\\cdot q \\cdot r}C^{2r}E^q \\, .  $\n",
+   "new": "For $\\ds$ the principal series is\n\\begin{equation}\n\\{e\\} \\triangleleft \\mathbb{Z}_3\\triangleleft \\Delta(27) \\triangleleft \\Delta(54) \\triangleleft \\ds \\,, \n\\end{equation} \nand we take $N=\\Delta(27)$, so that $h=\\omega^pC^qE^r$ and $t=V^s$. From the reordering relations of \\cref{sec:encoding} we then need three maps,\n\\begin{align}\n    h^{-1}&=\\omega^{2p+qr}C^{2q}E^{2r}\\,, \\nonumber\\\\\n    t^{-1}&=V^{-s}=V^{3s}\\,, \\nonumber\\\\\n    \\Uc(h)&=VhV^{-1}=\\omega^{p+2qr}C^{2r}E^q \\,.\n    \\label{eq:three_maps}\n\\end{align}\nThe maps $h\\to h^{-1}$ and $h\\to\\Uc(h)$ are permutations of the levels of $\\ket{a}_{27}$, and $t\\to t^{-1}$ is the permutation $b\\to-b \\bmod 4$ of $\\ket{b}_4$.\n"
+  }
+ ],
+ "TS-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "After decomposing the map into cycles, we can write down the X gates acting on a subspace of dimension 2 of the $ d=27 $ qudit.\nWritten as transpositions applied from right to left, the cycle decomposition is\n\\begin{align*}\n & (1, 6)(6, 2)(2, 3)(4, 25)(25, 8)(8, 23)(5, 13)(13, 7)(7, 17)\\\\ \n & (10, 15)(15, 11)(11, 12)(14, 22)(22, 16)(16, 26)(19, 24) \\\\\n & (24, 20)(20, 21).\n\\end{align*}\nThe inverse of the conjugate is given by\n\\begin{equation}\n    V^{-1}\\omega^pC^q E^r V=\\omega^{p+2q\\cdot r}C^r E^{2q} \n\\end{equation}\nIn this case the cycles are given by\n\\begin{align*}\n &  (1, 3)(3, 2)(2, 6)(5, 17)(17, 7)(7, 13)(4, 23)(23, 8)(8, 25)\\\\ \n & (10, 12) (12, 11)(11, 15)(14, 26)(26, 16)(16, 22)(19, 21) \\\\\n &  (21, 20)(20, 24).\n\\end{align*}\nFinally, the inverse gate map is given by\n\\begin{equation}\n    \\omega^pC^qE^r \\rightarrow \\omega^{2p+q\\cdot r}C^{2q}E^{2r}\n\\end{equation}\nand we can also write it in terms of its cycles\n\\begin{align*}\n     & (1, 2)(3, 6)(4, 17)(5, 25)(7, 23)(8, 13)(9, 18)(10, 20)(11, 19) \\\\\n  & (12, 24)(14, 16)(15, 21)(22, 26) \\\\\n\\end{align*}\nWe have thus defined the gates $ \\Uc $, $ \\Uc^{\\dagger}=\\Uc^{-1}  $ and $ U^{-1}_{d=27} $, all acting on the qudit of dimension 27.\n",
+   "new": "As permutations of the 27 levels, $\\Uc$ and $\\Uc^{-1}$ each consist of six four-cycles and fix the three levels $a=0$, 9, and 18 of the center $\\omega^p$, and $U^{-1}_{d=27}$ consists of 13 transpositions and fixes only $a=0$.\n"
+  }
+ ],
+ "PS-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "P_{\\rm SWAP(1,2)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\beta_0,\\beta_2,\\beta_1} \n\\end{equation}",
+   "new": "P_{\\rm SWAP(1,2)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\beta_0,\\beta_2,\\beta_1} \\,,\n\\end{equation}\nwhich is the product of the nine swaps $X^{(2)}_{(i,j)}$ that exchange the levels with $\\beta_1\\neq\\beta_2$. With it"
+  }
+ ],
+ "TS-02": [
+  {
+   "file": "paper/main.tex",
+   "old": " With it\nwe obtain the map\n\\begin{equation}\n    (p,q,r) \\rightarrow (p,r,q)\\,.\n\\end{equation}\n",
+   "new": "\n"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "After defining the partial swap gate, which acts on $\\ket{a}_{27}$ as",
+   "new": "We define the partial swap gate, which acts on $\\ket{a}_{27}$ as"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "Let us define the digit-multiplication gates",
+   "new": "We also define the digit-multiplication gates"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "So for our case in order to have $ (p,r,q) \\rightarrow (p,2r,q) $ we have to apply\n\\begin{equation}\n    M_{(0,2,0)}\\ket{\\beta_0,\\beta_1,\\beta_2}=\\ket{\\beta_0,2\\beta_1, \\beta_2}\n\\end{equation}\n",
+   "new": ""
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "After that it will be sufficient to define the gate $PT$, which adds the product of the last two digits to the first one,",
+   "new": "Finally, the gate $PT$ adds the product of the last two digits to the first one,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,.",
+   "new": "PT\\ket{\\beta}=\\ket{\\beta_0+\\beta_1\\beta_2, \\beta_1, \\beta_2}\\,,"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "so the map is \n\\begin{equation}\n    (p,2r,q)\\rightarrow (p+2qr,2r,q)\n\\end{equation}\n",
+   "new": "so that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}).\n"
+  }
+ ],
+ "TS-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "Once we have defined the conjugate gate\n\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_uconj}\n\\caption{Circuit for the conjugation gate $\\Uc$ on the $d=27$ qudit $\\ket{a}_{27}$}\n\\label{fig:uconj}\n\\end{figure}\nwe also have to implement $ \\Uc^{-1} $ and $ U^{-1}_{d=27} $.\nStarting from the first, we note that the map realized by $ \\Uc^{-1} $ is\n\\begin{equation}\n  \\omega^{p}C^q E^{r} \\rightarrow  \\omega^{p+2qr}C^rE^{2q} \n\\end{equation}\nIt will be sufficient to do the operations in the following order, acting first with the gate $ M_{(0,2,0)} $\ndefined as previously\n\\begin{equation}\n    \\omega^p C^q E^r \\rightarrow \\omega^p C^{2q} E^r\\,.\n\\end{equation}\nAfter that we can act with a partial swap gate in order to implement the following map\n\\begin{equation}\n(p,2q,r)\\rightarrow (p,r,2q)\n\\end{equation}\nand acting with the $ PT $ gate we obtain\n\\begin{equation}\n    (p,r,2q) \\rightarrow (p+2qr,r,2q)\\,.\n\\end{equation}\nThe circuit is shown in \\cref{fig:uconj_inv}.\n",
+   "new": "\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_uconj}\n\\caption{Circuit for the conjugation gate $\\Uc$ on the $d=27$ qudit $\\ket{a}_{27}$}\n\\label{fig:uconj}\n\\end{figure}\nIn the same way $\\Uc^{-1}=PT\\,P_{\\rm SWAP(1,2)}\\,M_{(0,2,0)}$, which realizes $(p,q,r)\\to(p+2qr,r,2q)$ (\\cref{fig:uconj_inv}).\n"
+  }
+ ],
+ "TS-04": [
+  {
+   "file": "paper/main.tex",
+   "old": "Finally, the inverse gate $ U^{-1}_{d=27} $ is given by\nthe following map\n\\begin{align}\n    \\omega^{p}C^{q}E^{r} \\rightarrow{}& E^{-r}C^{-q}\\omega^{-p}=\\omega^{-p+qr}C^{-q}E^{-r}\\nonumber\\\\\n    ={}&\\omega^{2p+qr}C^{2q}E^{2r}.\n\\end{align}\nSo the map is given by\n\\begin{equation}\n    \\omega^{p}C^{q}E^{r}\\rightarrow \\omega^{2p}C^{q}E^r\\rightarrow \\omega^{2p+qr} C^{q}E^{r}\\rightarrow \n\\end{equation}\n\\begin{equation}\n  \\rightarrow  \\omega^{2p+qr}C^{2q}E^{r}\\rightarrow \\omega^{2p+qr}C^{2q}E^{2r} \\,,\n\\end{equation}\nwhere $PT$ acts before $q$ is doubled, so that it adds $qr$ rather than $2qr$. The circuit with the previously defined gates is shown in \\cref{fig:uinv_d27}.\n",
+   "new": "Finally, $U^{-1}_{d=27}$ realizes $h\\to h^{-1}$ of \\cref{eq:three_maps} as $U^{-1}_{d=27}=M_{(0,2,2)}\\,PT\\,M_{(2,0,0)}$, where $PT$ acts before $q$ is doubled, so that it adds $qr$ rather than $2qr$ (\\cref{fig:uinv_d27}).\n"
+  }
+ ],
+ "PT-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "so that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}).",
+   "new": "so that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}). These digit gates only describe the map: we compile each of $\\Uc$, $\\Uc^{-1}$, and $U^{-1}_{d=27}$ as one permutation of the 27 levels, so we do not need circuits for $P_{\\rm SWAP(1,2)}$, $M$, and $PT$ separately."
+  }
+ ],
+ "TS-05": [
+  {
+   "file": "paper/main.tex",
+   "old": "The qudit is given by $ \\ket{\\psi}=\\sum_{i=0}^{d-1}  \\alpha_i \\ket{i} $ , with $ \\sum_{i=0}^{d-1}|\\alpha_i|^2=1 $. So it is a multilevel system which lives in $ \\mathcal{H}^{d} $ .\nSince we encode a finite gauge group on cavity modes with many levels, we need gates for qudits. We will mostly use the generalization of Pauli X and Z gates~\\cite{Gottesman:1998se,Wang:2020ife}.\nUsually the generalized X gate can be defined as\n\\begin{equation}\n    X_d\\ket{j}=\\ket{j+1 \\bmod d} \\, , \\ket{j} \\in \\mathcal{H}^d\n\\end{equation}\nand the diagonal generalized Z gate\n\\begin{equation}\n    Z_d\\ket{j}=\\omega_d^j \\ket{j} \\, .\n\\end{equation}\nFor our purpose let us define also X gates acting on a subspace of dimension 2 of a given qudit which actually swaps some given two levels \n$     X^{(2)}_{(i,j)} $ .\nWe can also introduce controlled gates on few qudits as $ C^{(i)}X_d $ and others.\nThe generalization of the Hadamard gate is given by\n\\begin{equation}\n    H_d\\ket{j}=\\frac{1}{\\sqrt{d}}\\sum_{i=0}^{d-1}\\omega_d^{ij}\\ket{i} \\, , j \\in \\{0,1,2,...,d-1\\} \n\\end{equation} with $\\omega_d=e^{2\\pi i/d}$.\n",
+   "new": "Since we encode a finite gauge group on cavity modes with many levels, we need gates for qudits. The generalized X gate and the generalized Hadamard gate~\\cite{Gottesman:1998se,Wang:2020ife} are\n\\begin{equation}\n    X_d\\ket{j}=\\ket{j+1 \\bmod d} \\,, \\qquad H_d\\ket{j}=\\frac{1}{\\sqrt{d}}\\sum_{i=0}^{d-1}\\omega_d^{ij}\\ket{i} \\, ,\n\\end{equation}\nwith $\\omega_d=e^{2\\pi i/d}$, and $X^{(2)}_{(i,j)}$ denotes the swap of the two levels $i$ and $j$ of a qudit.\n"
+  }
+ ],
+ "TS-06": [
+  {
+   "file": "paper/main.tex",
+   "old": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv}.\nThe Fourier transform of a function $f$ on a finite group $G$ is given by \n\\begin{equation}\n    \\hat f(\\rho)=\\sqrt{\\frac{d_{\\rho}}{|G|}} \\sum_{g \\in G}f(g)\\rho(g) \n\\end{equation}\nand the inverse transform is given by\n\\begin{equation}\nf(g)=\\frac{1}{\\sqrt{|G|}} \\sum_{\\rho \\in \\hat G} \\sqrt{d_{\\rho}} Tr(\\hat f(\\rho) \\rho (g^{-1})) \\, .\n\\end{equation}\nThe Fourier transform gate over a finite group G is then given by\n\\begin{equation}\n    \\mathfrak{U}_F \\sum_{g \\in G} f(g)\\ket{g}=\\sum_{\\rho \\in \\hat G} \\hat f(\\rho)_{ij}\\ket{\\rho, i, j} \\, .\n\\end{equation}\n\n\n",
+   "new": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv},\n\\begin{equation}\n    \\mathfrak{U}_F \\sum_{g \\in G} f(g)\\ket{g}=\\sum_{\\rho \\in \\hat G} \\hat f(\\rho)_{ij}\\ket{\\rho, i, j} \\, ,\n\\end{equation}\nwhere $\\hat f(\\rho)=\\sqrt{d_\\rho/|G|}\\,\\sum_{g \\in G}f(g)\\rho(g)$ is the Fourier transform of a function $f$ on $G$.\n\n\n"
+  }
+ ],
+ "TS-07": [
+  {
+   "file": "paper/main.tex",
+   "old": "In this section we construct the trace gate\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)\\ket{g}=e^{i\\theta\\,\\Re\\Tr g}\\ket{g}\n\\end{equation}\nwhich is diagonal in the group-element basis.",
+   "new": "The trace gate $\\mathfrak{U}_{Tr}(\\theta)$ of \\cref{sec:generalized} is diagonal in the group-element basis."
+  }
+ ],
+ "TS-08": [
+  {
+   "file": "paper/main.tex",
+   "old": "In order to see it acting on the qudit $ \\ket{a} $ of d=27, we write its levels in terms of the three digits,\n\\begin{equation}\n\\ket{p,q,r} \n\\end{equation}\nUnder the action of two $ H_3 $",
+   "new": "In the digit notation, under the action of two $ H_3 $"
+  }
+ ],
+ "TS-09": [
+  {
+   "file": "paper/main.tex",
+   "old": "In this section we evaluate the resource cost of the generalized gates constructed above. First of all, we have computed and written down the target matrices $ U_t$ for several subgates of these generalized gates. In particular, for the inverse generalized gate we have written the inverse subgate acting on qudit $ \\ket{a} $, another inverse acting on qudit $ \\ket{b} $, and the conjugation $\\Uc$, alone and controlled by $\\ket{b}_4$. We then decompose these unitaries into SNAP and displacement gates and keep the best circuit found at each depth.\n\nThe resources for the inverse generalized gate are shown in \\cref{fig:infid_inverse}. For the multiplication generalized gate we have used three different decompositions for the control on the digits p,q,r of the 27 dimensional qudit $\\ket{a}_{27}$. In addition, we have used 2 different unitaries in order to realize the multiplication on the qudit b, and the joint circuit $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$, which the inverse gate uses inverted (\\cref{fig:infid_inverse,fig:infid_multiplication}). For the FFT we realized three different blocks, one for each of the three FFTs over $ \\Delta(27), \\Delta(54) $ and $ \\ds $. In each block we realized a few decompositions of unitaries associated to $ FFT_{\\mathbb{Z}_3} , \\, T_{\\Delta(27)}, \\, DFT_{\\Delta(27)},DFT_{\\Delta(54)}, $ $ T_{\\Delta(54)}, DFT_{\\Sigma(36\\times3)}, T_{\\ds}:(U, V, \\bar V)$ (\\cref{fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108}).\n",
+   "new": "We now evaluate the resource cost of the primitive gates. For each piece we write down the target unitary $U_t$, compile it into SNAP and displacement layers as in \\cref{sec:qudits}, and keep the best circuit found at each depth. The infidelities of the pieces are shown in \\cref{fig:infid_inverse,fig:infid_multiplication,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108}.\n"
+  }
+ ],
+ "TS-10": [
+  {
+   "file": "paper/main.tex",
+   "old": "   % \\begin{equation}\n    %    (p,q,r;p',q',r') \\rightarrow (p+p',q,r;p',q',r') \\rightarrow\n   % \\end{equation}\n   % \\begin{equation*}\n   %     (p+p'+r'q,q,r;p',q',r')\\rightarrow (p+p'+r'q,q+q',r;p',q',r')\n   % \\end{equation*}\n\t%\t\\begin{equation*}\n\t%\t \\rightarrow (p+p'+r'q,q+q',r+r';p',q',r')\n\t%\t\\end{equation*}\n  %  \\begin{equation}\n %       (p,q,r;p',q',r') \\rightarrow (p+p'+r'q,q+q',r+r';p',q',r')\n%    \\end{equation}\n",
+   "new": ""
+  }
+ ],
+ "RO-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\section{Qudits and the Primitive gate set}\\label{sec:qudits}\nA qudit is the generalization of a qubit to $d$ levels~\\cite{Wang:2020ife,Grassl:2002lsw}.\nSince several dimensions appear in this work, we name each qudit by its dimension with the Greek numeral: the register $\\ket{b}_4$ is a ququart ($d=4$) and the register $\\ket{a}_{27}$ is a quheptacosadit ($d=27$).\nSince we encode a finite gauge group on cavity modes with many levels, we need gates for qudits. The generalized X gate and the generalized Hadamard gate~\\cite{Gottesman:1998se,Wang:2020ife} are\n\\begin{equation}\n    X_d\\ket{j}=\\ket{j+1 \\bmod d} \\,, \\qquad H_d\\ket{j}=\\frac{1}{\\sqrt{d}}\\sum_{i=0}^{d-1}\\omega_d^{ij}\\ket{i} \\, ,\n\\end{equation}\nwith $\\omega_d=e^{2\\pi i/d}$, and $X^{(2)}_{(i,j)}$ denotes the swap of the two levels $i$ and $j$ of a qudit.\nThe other useful gates are SNAP and Displacement gates~\\cite{Krastanov:2015rkt,Heeres:2015cnj}, which are given by\n\\begin{equation}\n    S(\\bar \\theta) =\\sum^{d-1}_{j=0} e^{i \\theta_j}\\ket{j}\\bra{j}\n\\end{equation}\nand \n\\begin{equation}\n    D(\\alpha)=e^{( \\alpha \\hat a^{\\dagger}-\\alpha^{\\star}\\hat a )} \\, .\n\\end{equation} \nHere the SNAP gate simply adds a phase to each level and is a diagonal operator, the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .\nFor two cavities we will also use the joint SNAP\n\\begin{equation}\n    S(\\vec\\theta)=\\sum_{a=0}^{d_a-1}\\sum_{b=0}^{d_b-1} e^{i\\theta_{a,b}}\\ket{a}\\bra{a}\\otimes\\ket{b}\\bra{b} \\, ,\n    \\label{eq:joint_snap}\n\\end{equation}\nwhose phases depend on the Fock numbers of both modes. A SNAP on one cavity controlled by the value of the other is the special case $\\theta_{a,b}=\\theta_a\\delta_{b,b_0}$. Alternating joint SNAPs with displacements $D(\\alpha_k)$ on the first cavity produces $\\sum_b\\ket{b}\\bra{b}\\otimes U_b$, so a gate controlled by the value of the second cavity can be compiled as a single circuit in which the four $U_b$ share the displacements. This requires an ancilla transmon dispersively coupled to both cavities~\\cite{Wang:2016rjg,Rosenblum:2017iut,Xu:2020erx}, with cross-Kerr shifts large enough to resolve every pair $(a,b)$; we assume this throughout.\n\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{circ_snap_displacement}\n\\caption{Compilation ansatz: a target qudit unitary $U$ is approximated by an initial SNAP $S(\\vec\\theta_0)$ followed by $N$ layers, each a displacement $D(\\alpha_k)$ and a SNAP $S(\\vec\\theta_k)$. The horizontal axis of \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} is the number of layers $N$, i.e.\\ the number of displacements.}\n\\label{fig:snap_displacement}\n\\end{figure}\nWe decompose each piece $U_t$ of the primitive gates as\n\\begin{equation}\n    U_t\\simeq U_c=S(\\vec\\theta_N)D(\\alpha_N)\\cdots S(\\vec\\theta_1)D(\\alpha_1)S(\\vec\\theta_0)\\, .\n\\end{equation}\nA circuit with $N$ layers thus has $N$ displacements and $N+1$ SNAP gates; we count a displacement and the SNAP that follows it as one layer, and the initial SNAP $S(\\vec\\theta_0)$ with the first layer.\nIn order to compile a target unitary $U$ on the $d$ logical levels of a cavity, we alternate displacements with SNAP gates~\\cite{Krastanov:2015rkt,Fosel:2020oyj,Job:2023huu,Bornman:2024qdm,Kurkcuoglu:2024cfv} whose phases act on the lowest $d+8$ Fock levels, and we maximize the gate fidelity\n\\begin{equation}\n    F=\\frac{1}{d^2}\\left|\\mathrm{Tr}\\left(U^{\\dagger}PU_cP\\right)\\right|^2 \\, ,\n    \\label{eq:fidelity}\n\\end{equation}\nwhere $U_c$ is the compiled circuit acting on the cavity and $P$ projects on the logical levels (cf.\\ Ref.~\\cite{Pedersen:2007fid}). Population left above level $d-1$ at the end of the circuit therefore counts as an error. We call $\\mathcal{I}=1-F$ the infidelity of the circuit. All fidelities reported in this paper are evaluated with the circuit acting on 120 Fock levels, which agrees with 200 levels to $10^{-6}$.\n\nDuring the optimization we compute $F$ on 48 to 64 levels and add a penalty on the population of the four highest levels, with weight 1 in the first optimization of a circuit and $10^{-2}$ in later refinements. For most gates we add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this stalls, and we instead optimize all $N$ layers at once from 16 random starting points with the Adam~\\cite{Kingma:2014vow} and L-BFGS~\\cite{Liu:1989lbfgs} optimizers, and keep the best circuit. Each start runs 1500 Adam steps with a learning rate of 0.02 and cosine decay, followed by up to 3000 L-BFGS iterations. Deeper circuits are then started from the best shallower one, with near-identity layers inserted.\n\nIn a last step we refine every stored circuit with a Levenberg--Marquardt optimizer~\\cite{Levenberg:1944qam,Marquardt:1963siam}. It minimizes the squared norm of the residual $U_cP-e^{i\\phi}UP$ over all levels of a 64-level mode, which equals $\\mathcal{I}$ to leading order and includes the population that leaks out of the logical levels. The Jacobian is computed analytically in one forward and one backward pass through the circuit. The damping starts at $10^{-6}$, and it is divided by 3 after an accepted step and multiplied by 4 after a rejected one. At fixed depth this lowers $\\mathcal{I}$ by one to three orders of magnitude compared with L-BFGS; for the multiplication piece controlled by $p$ at $N=76$, for example, from $5.6\\times10^{-5}$ to $3\\times10^{-9}$. We have checked the final circuits independently by rebuilding them from their gate lists on 120 and 200 levels. The optimizer stops when the squared residual falls below $10^{-11}$, so values of $\\mathcal{I}$ below about $10^{-9}$ carry no information. In \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} each series therefore ends at its first circuit with $\\mathcal{I}\\le10^{-9}$. Note that the infidelities of consecutive pieces add: for the circuits we have composed, the infidelity of the product equals $\\sum_i\\mathcal{I}_i$ to better than $1\\%$. We use this in \\cref{sec:resources} to distribute a budget $\\epsilon$ over the pieces of a primitive.\n",
+   "new": ""
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\section{The inverse gate}\\label{sec:inverse}",
+   "new": "\\section{Qudits and the Primitive gate set}\\label{sec:qudits}\nA qudit is the generalization of a qubit to $d$ levels~\\cite{Wang:2020ife,Grassl:2002lsw}.\nSince several dimensions appear in this work, we name each qudit by its dimension with the Greek numeral: the register $\\ket{b}_4$ is a ququart ($d=4$) and the register $\\ket{a}_{27}$ is a quheptacosadit ($d=27$).\nSince we encode a finite gauge group on cavity modes with many levels, we need gates for qudits. The generalized X gate and the generalized Hadamard gate~\\cite{Gottesman:1998se,Wang:2020ife} are\n\\begin{equation}\n    X_d\\ket{j}=\\ket{j+1 \\bmod d} \\,, \\qquad H_d\\ket{j}=\\frac{1}{\\sqrt{d}}\\sum_{i=0}^{d-1}\\omega_d^{ij}\\ket{i} \\, ,\n\\end{equation}\nwith $\\omega_d=e^{2\\pi i/d}$, and $X^{(2)}_{(i,j)}$ denotes the swap of the two levels $i$ and $j$ of a qudit.\nThe other useful gates are SNAP and Displacement gates~\\cite{Krastanov:2015rkt,Heeres:2015cnj}, which are given by\n\\begin{equation}\n    S(\\bar \\theta) =\\sum^{d-1}_{j=0} e^{i \\theta_j}\\ket{j}\\bra{j}\n\\end{equation}\nand \n\\begin{equation}\n    D(\\alpha)=e^{( \\alpha \\hat a^{\\dagger}-\\alpha^{\\star}\\hat a )} \\, .\n\\end{equation} \nHere the SNAP gate simply adds a phase to each level and is a diagonal operator, the displacement creates a coherent state $ \\ket{\\alpha} $ from the vacuum, $ D(\\alpha)\\ket{0}=\\ket{\\alpha} $ \\cite{Kurkcuoglu:2024cfv} .\nFor two cavities we will also use the joint SNAP\n\\begin{equation}\n    S(\\vec\\theta)=\\sum_{a=0}^{d_a-1}\\sum_{b=0}^{d_b-1} e^{i\\theta_{a,b}}\\ket{a}\\bra{a}\\otimes\\ket{b}\\bra{b} \\, ,\n    \\label{eq:joint_snap}\n\\end{equation}\nwhose phases depend on the Fock numbers of both modes. A SNAP on one cavity controlled by the value of the other is the special case $\\theta_{a,b}=\\theta_a\\delta_{b,b_0}$. Alternating joint SNAPs with displacements $D(\\alpha_k)$ on the first cavity produces $\\sum_b\\ket{b}\\bra{b}\\otimes U_b$, so a gate controlled by the value of the second cavity can be compiled as a single circuit in which the four $U_b$ share the displacements. This requires an ancilla transmon dispersively coupled to both cavities~\\cite{Wang:2016rjg,Rosenblum:2017iut,Xu:2020erx}, with cross-Kerr shifts large enough to resolve every pair $(a,b)$; we assume this throughout.\n\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{circ_snap_displacement}\n\\caption{Compilation ansatz: a target qudit unitary $U$ is approximated by an initial SNAP $S(\\vec\\theta_0)$ followed by $N$ layers, each a displacement $D(\\alpha_k)$ and a SNAP $S(\\vec\\theta_k)$. The horizontal axis of \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} is the number of layers $N$, i.e.\\ the number of displacements.}\n\\label{fig:snap_displacement}\n\\end{figure}\nWe decompose each piece $U_t$ of the primitive gates as\n\\begin{equation}\n    U_t\\simeq U_c=S(\\vec\\theta_N)D(\\alpha_N)\\cdots S(\\vec\\theta_1)D(\\alpha_1)S(\\vec\\theta_0)\\, .\n\\end{equation}\nA circuit with $N$ layers thus has $N$ displacements and $N+1$ SNAP gates; we count a displacement and the SNAP that follows it as one layer, and the initial SNAP $S(\\vec\\theta_0)$ with the first layer.\nIn order to compile a target unitary $U$ on the $d$ logical levels of a cavity, we alternate displacements with SNAP gates~\\cite{Krastanov:2015rkt,Fosel:2020oyj,Job:2023huu,Bornman:2024qdm,Kurkcuoglu:2024cfv} whose phases act on the lowest $d+8$ Fock levels, and we maximize the gate fidelity\n\\begin{equation}\n    F=\\frac{1}{d^2}\\left|\\mathrm{Tr}\\left(U^{\\dagger}PU_cP\\right)\\right|^2 \\, ,\n    \\label{eq:fidelity}\n\\end{equation}\nwhere $U_c$ is the compiled circuit acting on the cavity and $P$ projects on the logical levels (cf.\\ Ref.~\\cite{Pedersen:2007fid}). Population left above level $d-1$ at the end of the circuit therefore counts as an error. We call $\\mathcal{I}=1-F$ the infidelity of the circuit. All fidelities reported in this paper are evaluated with the circuit acting on 120 Fock levels, which agrees with 200 levels to $10^{-6}$.\n\nDuring the optimization we compute $F$ on 48 to 64 levels and add a penalty on the population of the four highest levels, with weight 1 in the first optimization of a circuit and $10^{-2}$ in later refinements. For most gates we add layers one at a time, starting close to the identity. For the permutations with the largest jumps in Fock number, namely $\\Uc$, the inverse $U^{-1}_{d=27}$, and the blocks $\\Lambda(V)$ and $\\Lambda(\\bar V)$ of \\cref{sec:fourier}, this stalls, and we instead optimize all $N$ layers at once from 16 random starting points with the Adam~\\cite{Kingma:2014vow} and L-BFGS~\\cite{Liu:1989lbfgs} optimizers, and keep the best circuit. Each start runs 1500 Adam steps with a learning rate of 0.02 and cosine decay, followed by up to 3000 L-BFGS iterations. Deeper circuits are then started from the best shallower one, with near-identity layers inserted.\n\nIn a last step we refine every stored circuit with a Levenberg--Marquardt optimizer~\\cite{Levenberg:1944qam,Marquardt:1963siam}. It minimizes the squared norm of the residual $U_cP-e^{i\\phi}UP$ over all levels of a 64-level mode, which equals $\\mathcal{I}$ to leading order and includes the population that leaks out of the logical levels. The Jacobian is computed analytically in one forward and one backward pass through the circuit. The damping starts at $10^{-6}$, and it is divided by 3 after an accepted step and multiplied by 4 after a rejected one. At fixed depth this lowers $\\mathcal{I}$ by one to three orders of magnitude compared with L-BFGS; for the multiplication piece controlled by $p$ at $N=76$, for example, from $5.6\\times10^{-5}$ to $3\\times10^{-9}$. We have checked the final circuits independently by rebuilding them from their gate lists on 120 and 200 levels. The optimizer stops when the squared residual falls below $10^{-11}$, so values of $\\mathcal{I}$ below about $10^{-9}$ carry no information. In \\cref{fig:infid_inverse,fig:infid_fft_delta27,fig:infid_fft_delta54,fig:infid_fft_sigma108,fig:infid_multiplication} each series therefore ends at its first circuit with $\\mathcal{I}\\le10^{-9}$. Note that the infidelities of consecutive pieces add: for the circuits we have composed, the infidelity of the product equals $\\sum_i\\mathcal{I}_i$ to better than $1\\%$. We use this in \\cref{sec:resources} to distribute a budget $\\epsilon$ over the pieces of a primitive.\n\\section{The inverse gate}\\label{sec:inverse}"
+  }
+ ]
+}

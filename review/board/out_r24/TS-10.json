@@ -1,0 +1,18 @@
+{
+ "id": "TS-10",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 224,
+ "chapter": "Sec. VI (source only)",
+ "page": 5,
+ "where": "Sec. VI (source only)",
+ "note_context": "trivial-step pass",
+ "note": "Delete the commented-out equations in the multiplication section.",
+ "flags": [],
+ "why": "- No change in the PDF.\nApply:\n- hunks_r24.json key TS-10, in the round-24 order (sequential).",
+ "current": "   % \\begin{equation}\n    %    (p,q,r;p',q',r') \\rightarrow (p+p',q,r;p',q',r') \\rightarrow\n   % \\end{equation}\n   % \\begin{equation*}\n   %     (p+p'+r'q,q,r;p',q',r')\\rightarrow (p+p'+r'q,q+q',r;p',q',r')\n   % \\end{equation*}\n\t%\t\\begin{equation*}\n\t%\t \\rightarrow (p+p'+r'q,q+q',r+r';p',q',r')\n\t%\t\\end{equation*}\n  %  \\begin{equation}\n %       (p,q,r;p',q',r') \\rightarrow (p+p'+r'q,q+q',r+r';p',q',r')\n%    \\end{equation}\n",
+ "proposed": ""
+}

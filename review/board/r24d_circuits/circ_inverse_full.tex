@@ -1,0 +1,9 @@
+% Full inverse gate U_{-1} on (a,b): U^{-1}_{27}, b-controlled U_conj, U^{-1}_4  (order checked with explicit matrices on all 108 elements, review/board/cards_r24d.py)
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$} & \gate[style={fill=vermil!30}]{U^{-1}_{d=27}}\gategroup[2,steps=3,style={dashed,rounded corners,draw=black,inner xsep=2pt},background,label style={grplbl}]{$\mathfrak{U}_{-1}$} & \gate[style={fill=oiblue!30}]{\Uc^{-b}} & & \\
+\lstick{$\ket{b}_{4}$}  & & \ctrl{-1} & \gate[style={fill=blugrn!30}]{X^{(2)}_{(1,3)}}\gategroup[1,steps=1,style={grp=blugrn},background,label style={grplbl,label position=below,anchor=north,yshift=-0.1cm}]{$U^{-1}_{d=4}$} &
+\end{quantikz}
+\end{document}

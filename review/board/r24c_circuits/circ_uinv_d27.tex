@@ -1,0 +1,8 @@
+% Inverse U^{-1} on the d=27 qudit
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{a}_{27}$} & \gate{M_0}\gategroup[1,steps=4,style={grp=vermil},background,label style={grplbl}]{$U^{-1}_{d=27}$} & \gate{A_0} & \gate{M_1} & \gate{M_2} &
+\end{quantikz}
+\end{document}

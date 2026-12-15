@@ -1,0 +1,18 @@
+{
+ "id": "IN-06",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 203,
+ "chapter": "Sec. I",
+ "page": 1,
+ "where": "Sec. I",
+ "note_context": "'say more about 36x3 with clean citations' + strike of ref. [44]",
+ "note": "Say more about Σ(36×3) and cite each statement once: Fairbairn 1964 and Grimus–Ludl for the group, Gustafson 2024 for the qubit registers.",
+ "flags": [],
+ "why": "What changes:\n- New: 108 elements, 14 irreps, Δ(27) normal with Σ(36×3)/Δ(27) ≅ Z4 [Grimus:2010ak].\n- 'smallest crystal-like subgroup' now cites Fairbairn:1964sga, Grimus:2010ak.\n- Fairbairn (ref. 44) removed from the qubit-register sentence, where it did not belong.\n- The Z4 statement moves here from the 'In this work' paragraph (QN-01).\nApply:\n- hunks_r24.json key IN-06, in the round-24 order (sequential).",
+ "current": "   $\\ds$ is the smallest crystal-like subgroup of $SU(3)$. Its 108 elements fit in 7 qubits, with 20 unused states. Encoding each generator power in its own register instead takes 8 qubits, with 148 unused states, or a mixed 3-qutrit plus 2-qubit register~\\cite{Fairbairn:1964sga,Gustafson:2024kym}.",
+ "proposed": "   $\\ds$ is the smallest crystal-like subgroup of SU(3)~\\cite{Fairbairn:1964sga,Grimus:2010ak}. It has 108 elements and 14 irreducible representations, and it contains the group $\\Delta(27)$ as a normal subgroup with $\\ds/\\Delta(27)\\cong\\mathbb{Z}_4$~\\cite{Grimus:2010ak}. On qubits its 108 elements fit in 7 qubits, with 20 unused states. Encoding each generator power in its own register instead takes 8 qubits, with 148 unused states, or a mixed register of 3 qutrits and 2 qubits~\\cite{Gustafson:2024kym}."
+}

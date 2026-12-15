@@ -1,0 +1,18 @@
+{
+ "id": "TS-08",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 222,
+ "chapter": "Sec. VII.A",
+ "page": 7,
+ "where": "Sec. VII.A",
+ "note_context": "trivial-step pass",
+ "note": "Drop the lone |p,q,r⟩ equation (digits already defined at the top of Sec. VII).",
+ "flags": [],
+ "why": "Apply:\n- hunks_r24.json key TS-08, in the round-24 order (sequential).",
+ "current": "In order to see it acting on the qudit $ \\ket{a} $ of d=27, we write its levels in terms of the three digits,\n\\begin{equation}\n\\ket{p,q,r} \n\\end{equation}\nUnder the action of two $ H_3 $",
+ "proposed": "In the digit notation, under the action of two $ H_3 $"
+}

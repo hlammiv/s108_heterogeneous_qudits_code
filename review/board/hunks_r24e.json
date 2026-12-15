@@ -1,0 +1,9 @@
+{
+ "PN-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\preprint{FERMILAB-PUB-26-XXXX-SQMS-STUDENT-T} % request the number from Fermilab before arXiv submission",
+   "new": "\\preprint{FERMILAB-PUB-26-0922-SQMS-STUDENT-T}"
+  }
+ ]
+}

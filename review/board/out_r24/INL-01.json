@@ -1,0 +1,18 @@
+{
+ "id": "INL-01",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 211,
+ "chapter": "Sec. V.A",
+ "page": 4,
+ "where": "Sec. V.A",
+ "note_context": "'way too many inline equations ... i dont think g=w^pCqErVs is necessary'",
+ "note": "Principal-series paragraph: g^{-1}=U_conj,t^{-1}(h^{-1}) t^{-1} as a numbered display, other inline equations dropped.",
+ "flags": [],
+ "why": "Removed:\n- 'This matches the encoding g=ω^pC^qE^rV^s with t=V^s'.\n- U_conj^{-2} = U_conj,V^{-2}.\n- The inline product formula for the inverted circuit (the words already say it).\nApply:\n- hunks_r24.json key INL-01, in the round-24 order (sequential).",
+ "current": "Given an element of G, we can decompose it as $ g=ht $ with $h\\in N$ and $t$ a representative of the coset $Ng$ in $G/N$, where $ N $ is a normal subgroup of G. This matches the encoding $g=\\omega^pC^qE^rV^s$ with $t=V^s$.\nThe inverse of g, $ g^{-1}=t^{-1}h^{-1} $, can be rewritten as\n$ g^{-1}=(t^{-1}h^{-1}t)\\,t^{-1} $\nand, defining $\\Uct{t}(h) = t\\, h\\, t^{-1}$, we have\n$ g^{-1}=\\Uct{t^{-1}}(h^{-1})\\,t^{-1} \\, . $\nOn the register this is $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, then $\\Uc^{-b}$ on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$, then $U^{-1}_{d=4}$ on $\\ket{b}_4$ (\\cref{fig:inverse_full}). \nWe implement this conjugation as a gate acting on the qudit register\n\\begin{equation}\n    \\Uct{t}\\ket{h}=\\ket{t\\,h\\,t^{-1}} \\, ,\n    \\label{eq:uconj}\n\\end{equation}\nand denote the conjugation by the generator $V$ as $\\Uc\\equiv\\Uct{V}$. Since the conjugation is a homomorphism, $\\Uct{V^k}=\\Uc^{k}$.\nIn particular, $\\Uc^{-1}=\\Uc^{\\dagger}=\\Uct{V^{-1}}$ and $\\Uc^{-2}=\\Uct{V^{-2}}$, and with $V^4=1$ only $k$ modulo 4 is relevant. A compiled $\\Uc^{-1}$ is obtained from a compiled $\\Uc$ by reversing the order of its layers and negating every SNAP phase and displacement amplitude, $\\big(\\prod_k D(\\alpha_k)S(\\vec\\theta_k)\\big)^{\\dagger}=\\prod_k S(-\\vec\\theta_k)D(-\\alpha_k)$ in reverse order, so both have the same depth and fidelity.\n",
+ "proposed": "Given a normal subgroup $N$ of $G$, every $g\\in G$ can be written as $g=ht$ with $h\\in N$ and $t$ a representative of the coset $Ng$. With the conjugation $\\Uct{t}(h)=t\\,h\\,t^{-1}$ the inverse is\n\\begin{equation}\n    g^{-1}=t^{-1}h^{-1}=\\Uct{t^{-1}}(h^{-1})\\,t^{-1}\\,.\n    \\label{eq:ginv}\n\\end{equation}\nOn the register this is $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, then $\\Uc^{-b}$ on $\\ket{a}_{27}$ controlled by the value of $\\ket{b}_4$, then $U^{-1}_{d=4}$ on $\\ket{b}_4$ (\\cref{fig:inverse_full}). \nWe implement this conjugation as a gate acting on the qudit register\n\\begin{equation}\n    \\Uct{t}\\ket{h}=\\ket{t\\,h\\,t^{-1}} \\, ,\n    \\label{eq:uconj}\n\\end{equation}\nand denote the conjugation by the generator $V$ as $\\Uc\\equiv\\Uct{V}$. Since the conjugation is a homomorphism, $\\Uct{V^k}=\\Uc^{k}$, and with $V^4=1$ only $k$ modulo 4 is relevant.\nA compiled $\\Uc^{-1}=\\Uc^{\\dagger}$ is obtained from a compiled $\\Uc$ by reversing the order of its layers and negating every SNAP phase and displacement amplitude, so both have the same depth and fidelity.\n"
+}

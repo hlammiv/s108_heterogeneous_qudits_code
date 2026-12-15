@@ -1,0 +1,18 @@
+{
+ "id": "TS-06",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 220,
+ "chapter": "Sec. IV",
+ "page": 3,
+ "where": "Sec. IV",
+ "note_context": "trivial-step pass",
+ "note": "Fourier transform: drop the inverse transform; f̂(ρ) inline after the U_F equation.",
+ "flags": [],
+ "why": "Apply:\n- hunks_r24.json key TS-06, in the round-24 order (sequential).",
+ "current": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv}.\nThe Fourier transform of a function $f$ on a finite group $G$ is given by \n\\begin{equation}\n    \\hat f(\\rho)=\\sqrt{\\frac{d_{\\rho}}{|G|}} \\sum_{g \\in G}f(g)\\rho(g) \n\\end{equation}\nand the inverse transform is given by\n\\begin{equation}\nf(g)=\\frac{1}{\\sqrt{|G|}} \\sum_{\\rho \\in \\hat G} \\sqrt{d_{\\rho}} Tr(\\hat f(\\rho) \\rho (g^{-1})) \\, .\n\\end{equation}\nThe Fourier transform gate over a finite group G is then given by\n\\begin{equation}\n    \\mathfrak{U}_F \\sum_{g \\in G} f(g)\\ket{g}=\\sum_{\\rho \\in \\hat G} \\hat f(\\rho)_{ij}\\ket{\\rho, i, j} \\, .\n\\end{equation}\n\n\n",
+ "proposed": "Finally, we need the group Fourier transform $ \\mathfrak{U}_F $~\\cite{Beals:1997stoc,Hoyer:1997qc,Pueschel:1998zzo,Moore:2003icv},\n\\begin{equation}\n    \\mathfrak{U}_F \\sum_{g \\in G} f(g)\\ket{g}=\\sum_{\\rho \\in \\hat G} \\hat f(\\rho)_{ij}\\ket{\\rho, i, j} \\, ,\n\\end{equation}\nwhere $\\hat f(\\rho)=\\sqrt{d_\\rho/|G|}\\,\\sum_{g \\in G}f(g)\\rho(g)$ is the Fourier transform of a function $f$ on $G$.\n\n\n"
+}

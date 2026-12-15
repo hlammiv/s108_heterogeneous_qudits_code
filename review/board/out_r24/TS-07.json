@@ -1,0 +1,18 @@
+{
+ "id": "TS-07",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 221,
+ "chapter": "Sec. VI",
+ "page": 6,
+ "where": "Sec. VI",
+ "note_context": "trivial-step pass",
+ "note": "Trace section: U_Tr(θ)|g⟩ is already defined in Sec. IV; refer to it.",
+ "flags": [],
+ "why": "Apply:\n- hunks_r24.json key TS-07, in the round-24 order (sequential).",
+ "current": "In this section we construct the trace gate\n\\begin{equation}\n\\mathfrak{U}_{Tr}(\\theta)\\ket{g}=e^{i\\theta\\,\\Re\\Tr g}\\ket{g}\n\\end{equation}\nwhich is diagonal in the group-element basis.",
+ "proposed": "The trace gate $\\mathfrak{U}_{Tr}(\\theta)$ of \\cref{sec:generalized} is diagonal in the group-element basis."
+}

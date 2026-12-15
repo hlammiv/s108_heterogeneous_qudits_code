@@ -1,0 +1,28 @@
+{
+ "FG-07": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\caption{Infidelity of the compiled FFT stages of (a) $\\Delta(27)$ on $\\ket{a}_{27}$ and (b) $\\Delta(54)$ (cf.\\ \\cref{fig:fft_delta27,fig:fft_delta54}).",
+   "new": "\\caption{Infidelity of the compiled FFT stages of $\\Delta(27)$ on $\\ket{a}_{27}$ (open markers) and of $\\Delta(54)$ (filled markers), with the stage colors of \\cref{fig:fft_delta27,fig:fft_delta54}."
+  }
+ ],
+ "FG-08": [
+  {
+   "file": "paper/main.tex",
+   "old": "Each left multiplication $L_x:h'\\to x\\,h'$ is a permutation of the levels of $\\ket{a'}_{27}$. For the digit value 2 we apply $L_x^2=L_x^{-1}$, so that $\\mathfrak{U}_\\times^{(27)}$ consists of the three left multiplications and their inverses.",
+   "new": "Each left multiplication $L_x:h'\\to x\\,h'$ is a permutation of the levels of $\\ket{a'}_{27}$. By the multiplication rule it acts on the digits $(p',q',r')$ of $\\ket{a'}_{27}$ as $L_\\omega=X_{p'}$, $L_C=X_{q'}$, and $L_E=X_{r'}\\,\\mathrm{SUM}_{q'p'}$, where $X_{x'}$ adds 1 to the digit $x'$ and $\\mathrm{SUM}_{q'p'}$ adds $q'$ to $p'$. For the digit value 2 we apply $L_x^2=L_x^{-1}$. The pieces controlled by $q$ and $p$ are therefore the qutrit SUM gates $q'\\to q'+q$ and $p'\\to p'+p$, and the piece controlled by $r$ has to act first, since it reads the digit $q'$."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "The left multiplications $L_E$, $L_C$, and $L_\\omega$ on $\\ket{a'}_{27}$ and their inverses act when the digit $r$, $q$, or $p$ of $\\ket{a}_{27}$ has the value shown.}",
+   "new": "$\\ket{a}_{27}$ is drawn as its digits $p$, $q$, $r$, and a black disc with value $v$ applies its gate when that digit is in level $v$. $X_{x'}$ adds 1 to the digit $x'$ of $\\ket{a'}_{27}$ and $\\mathrm{SUM}_{q'p'}$ adds $q'$ to $p'$. Each group is one compiled piece.}"
+  }
+ ],
+ "FG-09": [
+  {
+   "file": "paper/main.tex",
+   "old": "as the shift $X_4$ controlled on $b_0=1$ and $X_4^2$ controlled on $b_1=1$, with $b=2b_1+b_0$.}",
+   "new": "with $\\ket{b}_4$ drawn as its bits, $b=2b_1+b_0$. A black disc with value $v$ applies its gate when that bit is in level $v$, so $X_4$ acts when $b_0=1$ and $X_4^2$ when $b_1=1$.}"
+  }
+ ]
+}

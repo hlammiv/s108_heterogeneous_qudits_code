@@ -1,0 +1,18 @@
+{
+ "id": "PT-01",
+ "rev": 1,
+ "kind": "edit",
+ "file": "paper/main.tex",
+ "state": "needs",
+ "answer": "",
+ "order": 218,
+ "chapter": "Sec. V.B",
+ "page": 5,
+ "where": "Sec. V.B",
+ "note_context": "'Do we see a circuit for this?' (on PT)",
+ "note": "No circuit for PT: the digit gates only describe the maps, and each of U_conj, U_conj^{-1}, U^{-1}_{d=27} is compiled as one permutation. Say so in one sentence.",
+ "flags": [],
+ "why": "Alternative:\n- Comment 'B' to instead add PT as a circuit: X3 on β0 controlled on (β1,β2) ∈ {(1,1),(2,2)} and X3² controlled on {(1,2),(2,1)}.\nApply:\n- hunks_r24.json key PT-01, in the round-24 order (sequential).",
+ "current": "so that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}).",
+ "proposed": "so that $\\Uc=PT\\,M_{(0,2,0)}\\,P_{\\rm SWAP(1,2)}$ (\\cref{fig:uconj}). These digit gates only describe the map: we compile each of $\\Uc$, $\\Uc^{-1}$, and $U^{-1}_{d=27}$ as one permutation of the 27 levels, so we do not need circuits for $P_{\\rm SWAP(1,2)}$, $M$, and $PT$ separately."
+}
