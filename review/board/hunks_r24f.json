@@ -1,0 +1,51 @@
+{
+ "IV-03": [
+  {
+   "file": "paper/main.tex",
+   "old": "\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_inverse_full}\n\\caption{Generalized inverse gate $\\mathfrak{U}_{-1}$ on $\\ket{a}_{27}\\ket{b}_4$: $U^{-1}_{d=27}$ on $\\ket{a}$, the conjugation $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{-b}$ of \\cref{eq:cuconj}, and $U^{-1}_{d=4}=X^{(2)}_{(1,3)}$ on $\\ket{b}$; their compiled costs add up to the $\\mathfrak{U}_{-1}$ row of \\cref{tab:data}.}\n\\label{fig:inverse_full}\n\\end{figure}\n",
+   "new": "\\begin{figure*}[t]\n\\centering\n\\includegraphics{circ_inverse_full}\n\\caption{Generalized inverse gate $\\mathfrak{U}_{-1}$ on $\\ket{a}_{27}\\ket{b}_4$, written with the digit gates of \\cref{eq:pt}. The first group is $U^{-1}_{d=27}=M_2\\,M_1\\,A_0\\,M_0$ on $\\ket{a}$. The next three groups form the conjugation $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{-b}$ of \\cref{eq:cuconj}. A black disc with value $v$ applies its gate only when $\\ket{b}_4$ is in level $v$, so $b=1$ applies $\\Uc^{-1}=A_0\\,S_{12}\\,M_1$, $b=2$ applies $\\Uc^{2}=M_1\\,M_2$, and $b=3$ applies $\\Uc=A_0\\,M_1\\,S_{12}$. The last group is $U^{-1}_{d=4}=X^{(2)}_{(1,3)}$ on $\\ket{b}$. We compile $U^{-1}_{d=27}$, the conjugation (as one joint circuit), and $U^{-1}_{d=4}$ separately, and their costs add up to the $\\mathfrak{U}_{-1}$ row of \\cref{tab:data}.}\n\\label{fig:inverse_full}\n\\end{figure*}\n"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "which realizes $(p,q,r)\\to(p+2qr,r,2q)$ (\\cref{fig:uconj_inv}).\n\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_uconj_inv}\n\\caption{Circuit for $\\Uc^{-1}$ on $\\ket{a}_{27}$. }\n\\label{fig:uconj_inv}\n\\end{figure}\n",
+   "new": "which realizes $(p,q,r)\\to(p+2qr,r,2q)$ (the $b=1$ group of \\cref{fig:inverse_full}).\n"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "so that it adds $qr$ rather than $2qr$ (\\cref{fig:uinv_d27}).\n\\begin{figure}[t]\n\\centering\n\\includegraphics{circ_uinv_d27}\n\\caption{Circuit for the inverse $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, realizing $\\omega^pC^qE^r\\to\\omega^{2p+qr}C^{2q}E^{2r}$. }\n\\label{fig:uinv_d27}\n\\end{figure}\n",
+   "new": "so that it adds $qr$ rather than $2qr$ (the first group of \\cref{fig:inverse_full}).\n"
+  }
+ ],
+ "MU-01": [
+  {
+   "file": "paper/main.tex",
+   "old": "The control register $\\ket{g}$ is not changed.",
+   "new": "The control register $\\ket{g}$ is not changed (\\cref{fig:mult_decomp})."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\caption{Multiplication $\\ket{g}\\ket{g'}\\to\\ket{g}\\ket{gg'}$ for $g=(a,b)$ and $g'=(a',b')$ using the conjugation trick: $\\Uc^{b}$ on $\\ket{a'}$ controlled by $\\ket{b}$, followed by register-controlled multiplications $\\mathfrak{U}_\\times$ on each qudit.}",
+   "new": "\\caption{Multiplication gate $\\mathfrak{U}_\\times\\ket{g}\\ket{g'}=\\ket{g}\\ket{gg'}$ for $g=(a,b)$ and $g'=(a',b')$. The first group is $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$ on $\\ket{a'}$, with value controls on $\\ket{b}_4$ as in \\cref{fig:inverse_full}. It is followed by $\\mathfrak{U}_\\times^{(27)}$ of \\cref{fig:mult_d27} on $\\ket{a'}$ controlled by $\\ket{a}$, and by $\\mathfrak{U}_\\times^{(4)}=\\mathrm{SUM}$ of \\cref{fig:sum_d4} on $\\ket{b'}$ controlled by $\\ket{b}$.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "we have constructed the multiplication gate for d=4.",
+   "new": "we have constructed the multiplication gate for $d=4$ (\\cref{fig:sum_d4})."
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\caption{Multiplication on the $d=4$ qudit, $\\mathrm{SUM}\\ket{b}\\ket{b'}=\\ket{b}\\ket{b+b'}$.}",
+   "new": "\\caption{Multiplication $\\mathfrak{U}_\\times^{(4)}=\\mathrm{SUM}$ on the $d=4$ qudits, $\\mathrm{SUM}\\ket{b}\\ket{b'}=\\ket{b}\\ket{b+b'}$.}"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\caption{Multiplication on the $d=27$ qudits, $(p,q,r;p',q',r')",
+   "new": "\\caption{Multiplication $\\mathfrak{U}_\\times^{(27)}$ on the $d=27$ qudits, $(p,q,r;p',q',r')"
+  },
+  {
+   "file": "paper/main.tex",
+   "old": "\\begin{figure}[t]\n\\centering\n\\includegraphics[width=\\linewidth]{circ_mult_full}\n\\caption{Complete multiplication gate $\\mathfrak{U}_\\times\\ket{g}\\ket{g'}=\\ket{g}\\ket{gg'}$. Value controls (black discs) act on the indicated level of $\\ket{b}_4$, powers $\\Uc^{k}=\\Uct{V^k}$ are defined in \\cref{eq:uconj}, and $\\mathfrak{U}_\\times^{(27)}$ is the gate of \\cref{fig:mult_d27} with $\\ket{a}$ as control and $\\ket{a'}$ as target.}\n\\label{fig:mult_full}\n\\end{figure}\n",
+   "new": ""
+  }
+ ]
+}

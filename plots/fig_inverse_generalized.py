@@ -15,18 +15,18 @@ from paper_style import COL_W, infidelity_plot, load_series, save  # noqa: E402
 # (series key in the CSV, legend label, color index into OI/MARKERS).
 # Color index = color of the same stage in the circuit figures.
 SERIES = [
-    ("conj_a", r"$\mathfrak{U}_{\rm conj}$ on $|a\rangle_{27}$", 0),
-    ("inv_a", r"$U^{-1}_{d=27}$ on $|a\rangle_{27}$", 1),
-    ("inv_b", r"$U^{-1}_{d=4}$ on $|b\rangle_{4}$", 2),
-    # joint b-controlled conjugation sum_b |b><b| (x) U_conj^b: one circuit, b-dependent SNAPs, F over all 108 states
-    ("cuconj", r"$\mathfrak{U}_{\rm conj}^{\,b}$ on $|a\rangle_{27}$, controlled by $|b\rangle_4$", 3),
+    ("conj_a", r"$\mathfrak{U}_{\rm conj}$", 0),
+    ("inv_a", r"$U^{-1}_{d=27}$", 1),
+    ("inv_b", r"$U^{-1}_{d=4}$", 2),
+    # joint b-controlled conjugation C U_conj = sum_b |b><b| (x) U_conj^b: one circuit, b-dependent SNAPs, F over all 108 states
+    ("cuconj", r"$C\mathfrak{U}_{\rm conj}$", 3),
 ]
 
 
 def main():
     data = load_series("inverse_generalized")
-    fig, ax = plt.subplots(figsize=(COL_W, 2.7), constrained_layout=True)
-    infidelity_plot(ax, data, SERIES, legend_loc="upper right", ytop=1e4)
+    fig, ax = plt.subplots(figsize=(COL_W, 2.4), constrained_layout=True)
+    infidelity_plot(ax, data, SERIES, legend_loc="upper right", ytop=10, ncol=2)
     save(fig, "infid_inverse")
 
 

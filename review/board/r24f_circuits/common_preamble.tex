@@ -1,0 +1,39 @@
+% Shared preamble for every circ_*.tex in this folder (\input{common_preamble}).
+% Conventions follow ~/Desktop/QC/S648_primitive_gates/circuits/:
+%  * standalone + quantikz2, lmodern;
+%  * wire labels  \lstick{$\ket{a}_{27}$} -- subscript = qudit dimension;
+%  * \vctrl{v}  : control on level v  (black disc, white digit);
+%    \nvctrl{v} : control on every level except v (white disc, black digit);
+%  * \bitctrl{b_1{=}1} : control on one digit of the register (black box);
+%    \ctrl{}    : control on the full register state (SUM-type, controlled-U^g);
+%  * colored, dashed, rounded \gategroup per primitive.
+% Colors: Okabe-Ito, same names as S648 and same hexes as plots/paper_style.py.
+% A circuit stage uses the same color as its series in the infidelity plots:
+%   oiblue  = OI[0]  conjugation / FFT_Z3 sub-FFT
+%   vermil  = OI[1]  twiddle T, inverse U^{-1}_{27}
+%   blugrn  = OI[2]  DFT,  U^{-1}_{4}
+%   corange = OI[3]  V
+%   oipurple= OI[5]  Vbar
+%   oiyellow         phase Phi (no plotted series)
+\usepackage{latexsym,amsmath,amssymb,amsfonts,bm,lmodern,braket}
+\usepackage{tikz}
+\usetikzlibrary{quantikz2,fit,backgrounds}
+\definecolor{oiblue}{RGB}{0,114,178}
+\definecolor{vermil}{RGB}{213,94,0}
+\definecolor{blugrn}{RGB}{0,158,115}
+\definecolor{corange}{RGB}{230,159,0}
+\definecolor{skyblu}{RGB}{86,180,233}
+\definecolor{oiyellow}{RGB}{240,228,66}
+\definecolor{oipurple}{RGB}{204,121,167}
+\definecolor{flaggray}{RGB}{140,140,140}
+\newcommand{\vctrl}[1]{\gate[style={circle,fill=black,inner sep=-2pt,minimum size=10pt}]{\color{white}\textbf{#1}}}
+% \bitctrl{b_1{=}1} : control on one digit of a register (black box, white text), e.g. bit b_1 of b = 2b_1 + b_0
+\newcommand{\bitctrl}[1]{\gate[style={rounded corners,fill=black,inner xsep=1.5pt,inner ysep=1pt,minimum height=8pt,minimum width=8pt}]{\text{\color{white}\footnotesize$#1$}}}
+\newcommand{\nvctrl}[1]{\gate[style={circle,draw=black,fill=white,inner sep=-2pt,minimum size=10pt}]{\textbf{#1}}}
+% styles:  \gategroup[n,steps=k,style={grp=color},background,label style={grplbl}]{label}
+\tikzset{
+  grp/.style={dashed,rounded corners,fill=#1!25,inner xsep=2pt},
+  grplbl/.style={label position=above,anchor=south,yshift=-0.1cm},
+}
+\newcommand{\Uc}{\mathfrak{U}_{\rm conj}}
+\newcommand{\Ux}{\mathfrak{U}_{\times}}
