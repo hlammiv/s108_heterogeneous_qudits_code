@@ -1,6 +1,8 @@
 # paper/ is its own repo (GitHub hlammiv/s108_heterogeneous_qudits, synced with Overleaf)
 /paper/
 # coauthor's data and original archives (kept locally, not ours to version)
+# denis_data/: only the 200 files read by analysis/resources/derive_costs.py and analysis/uf_assembly_check.py
+# are tracked (added with git add -f, Denis's OK 2026-12-15); the rest of his folder stays local.
 /denis_data/
 /archive_paper_pre_github/
 *.zip
