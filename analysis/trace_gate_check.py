@@ -3,6 +3,8 @@ value-controlled X_7 gates needed to write the class into |c>_7 for each choice 
 initial ancilla level.  Run: python3 analysis/trace_gate_check.py"""
 import collections
 import numpy as np
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from s108 import ELEMS, LABELS, check_relations
 
 print("group relations:", check_relations())

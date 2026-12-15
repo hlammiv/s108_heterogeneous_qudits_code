@@ -3,6 +3,8 @@ transpositions X^{(2)}_{i,j} on |a> for each value of b (b-controlled), plus on 
 Also the principal-series route: h^{-1}, U_conj, t^{-1}.
 Run: python3 analysis/inverse_swap_count.py"""
 import numpy as np
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from s108 import ELEMS, LABELS, index, n_transpositions, cycles, V, mp
 
 inv = [LABELS[index(np.linalg.inv(X))] for X in ELEMS]
