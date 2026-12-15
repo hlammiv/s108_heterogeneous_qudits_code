@@ -1,0 +1,9 @@
+% U_x^(4) = SUM |b>|b'> = |b>|b+b' mod 4>: X_4 on b' if b_0=1, then X_4^2 if b_1=1 (b = 2b_1+b_0); checked on all 16 pairs (board FG-06)
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
+\lstick{$\ket{b}_{4}$}  & \bitctrl{b_0{=}1}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=blugrn},background,label style={grplbl}]{$\mathfrak{U}_\times^{(4)}=\mathrm{SUM}$} & \bitctrl{b_1{=}1}\wire[d][1]{q} & \rstick{$\ket{b}_{4}$} \\
+\lstick{$\ket{b'}_{4}$} & \gate{X_4} & \gate{X_4^2} & \rstick{$\ket{b+b'}_{4}$}
+\end{quantikz}
+\end{document}

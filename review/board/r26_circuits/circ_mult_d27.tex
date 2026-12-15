@@ -1,0 +1,10 @@
+% U_x^(27): h h' = omega^p C^q E^r h'. Left multiplications L_x: h' -> x h' on |a'>, controlled by the value of the digit r, q, p of |a>;
+% the value-2 piece is L_x^-1 = L_x^2. Checked on all 27x27 pairs (board FG-06). These are the compiled pieces MR, MQ, MP.
+\documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
+\input{common_preamble}
+\begin{document}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.9cm,between origins},column sep=0.2cm]
+\lstick{$\ket{a}_{27}$}  & \bitctrl{r{=}1}\wire[d][1]{q}\gategroup[2,steps=6,style={grp=flaggray},background,label style={grplbl}]{$\mathfrak{U}_\times^{(27)}$} & \bitctrl{r{=}2}\wire[d][1]{q} & \bitctrl{q{=}1}\wire[d][1]{q} & \bitctrl{q{=}2}\wire[d][1]{q} & \bitctrl{p{=}1}\wire[d][1]{q} & \bitctrl{p{=}2}\wire[d][1]{q} & \\
+\lstick{$\ket{a'}_{27}$} & \gate{L_E} & \gate{L_E^{-1}} & \gate{L_C} & \gate{L_C^{-1}} & \gate{L_\omega} & \gate{L_\omega^{-1}} &
+\end{quantikz}
+\end{document}
