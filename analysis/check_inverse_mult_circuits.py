@@ -1,6 +1,6 @@
 """Check the inverse and multiplication circuits of the paper (stated encoding g = w^p C^q E^r V^s,
 |a = 9p+3q+r>|b = s>) on every input, gate by gate as drawn in circuits/circ_inverse_full.tex and
-circuits/circ_mult_full.tex.
+circuits/circ_mult_decomp.tex.
 
 Pieces (each a map on register labels):
   U^-1_27 : a -> label of h^-1                (h = w^p C^q E^r)

@@ -85,11 +85,6 @@ if __name__ == "__main__":
     same = lambda A, B: A.shape == B.shape and np.allclose(A, B)
     print("conj closed form w^{p+2qr} C^{2r} E^q:", SIG_CONJ == [lab(p + 2 * q * r, 2 * r, q) for p, q, r in PQR])
     print("inv  closed form w^{2p+qr} C^{2q} E^{2r}:", SIG_INV == [lab(2 * p + q * r, 2 * q, 2 * r) for p, q, r in PQR])
-    sys.path.insert(0, str(ROOT / "compile_joint"))
-    import targets as cj  # compile_joint/targets.py
-    print("uconj == compile_joint uconj():", same(TARGETS["uconj"][0], cj.uconj()))
-    print("cuconj == compile_joint controlled_uconj():", all(same(a, b) for a, b in zip(TARGETS["cuconj"], cj.controlled_uconj())))
-    print("uconj == conj_trap/targets/inv_conj.json:", same(TARGETS["uconj"][0], load("review/adversarial/conj_trap/targets/inv_conj.json")))
     print("inv27 == recompile/target_inv.json:", same(TARGETS["inv27"][0], load("recompile/target_inv.json")))
     for k, f in (("LV", "V"), ("LVB", "Vbar"), ("tw54", "tw54"), ("LU", "U")):
         print(f"{k} == recompile_fft/targets/{f}.json:", same(TARGETS[k][0], load(f"recompile_fft/targets/{f}.json")))

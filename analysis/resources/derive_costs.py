@@ -61,9 +61,8 @@ NPHYS = 120       # Fock levels of the physical cavity in which every compiled c
 #  status: "final" = target checked correct; "PROVISIONAL" = archive target is not the needed unitary.
 # =====================================================================================================
 SOURCES = {
-    # recompile_joint/ (multi-restart joint-SNAP compiler, verified by recompile_joint/verify.py) first: newest wins
+    # recompile_joint/ (multi-restart joint-SNAP compiler, F recomputed in plots/data/build_*_csvs.py) first: newest wins
     "UCONJ": [("rc", "recompile_joint/circuits/uconj/L*.json"), ("rc", "recompile/circuits/conj*/L*.json"), ("rc", "recompile/circuits/uconj*/L*.json"),
-              ("csv", "analysis/conj_inverse_from_circuits.csv", "inv_conj"),       # inverted circuits, verified
               ("denis", "Calcolo_inversa/Calcolo coniugata")],
     "CUCONJ": [("rc", "recompile_joint/circuits/cuconj/L*.json")],
     "INV27": [("rc", "recompile_joint/circuits/inv27/L*.json"), ("rc", "recompile/circuits/inv27*/L*.json"), ("rc", "recompile/circuits/uinv*/L*.json"),
@@ -531,19 +530,9 @@ say(f"  joint form: C U_conj (a' | value of b, one joint circuit) instead of the
     f"{same(Q, U_mul)}   with compiled phases + fixes: {same(P, U_mul)}")
 say(f"  copies: {dict(cp)}   exact SNAP layers: {ex}   <- used for Table I")
 PRIM["U_x"] = dict(copies=cp, exact=ex)
-# order check and the paper's figure
+# order check
 bad = [mul_steps[i] for i in (0, 1, 2, 5, 6, 3, 4, 7, 8, 9, 10)]
 say(f"  same pieces with M_q before M_r: equals U_x: {same(ideal(bad, regs, dims), U_mul)}")
-fig = [Step("UCONJ", "a", None, power=-1), Step("UCONJ", "a", {"b2": 2}, power=-1), Step("UCONJ", "a", {"b2": 3}, power=-1),
-       Step("UCONJ", "a", {"b2": 3}, power=-1), Step("UCONJ", "a", {"b2": 0}),
-       Step("MR", "a2", {"a.r": 1}), Step("MR", "a2", {"a.r": 2}, power=-1), Step("MQ", "a2", {"a.q": 1}), Step("MQ", "a2", {"a.q": 2}, power=-1),
-       Step("MP", "a2", {"a.p": 1}), Step("MP", "a2", {"a.p": 2}, power=-1)] + \
-      [Step("X4", "b2", {"b": 1}), Step("X4SQ", "b2", {"b": 2}), Step("X4", "b2", {"b": 3}, power=-1)]
-Qf = ideal(fig, regs, dims)
-gg = lambda f: perm_op(lambda x: f(x // 108, x % 108), 108 * 108)
-say(f"  paper Fig. (circ_mult_full: U_conj^-b' on the CONTROL a, then U_x^27, U_x^4): = U_x: {same(Qf, U_mul)};"
-    f" = |g>|g'g>: {same(Qf, gg(lambda g, h: g * 108 + MUL[h, g]))}")
-say("  -> it changes the control register a and never restores it; the conjugation must act on the target a'.")
 say("  -> the archive piece shift_ba_dc = (01)(23) is XOR on two bits, not addition in Z4: SUM on |b>_4 needs +1 (X_4)")
 say(f"     and +2 (cd_ab). X_4 has no archive data; compiled here. relation(ba_dc target, X_4) = "
     f"{relation(archive_target('Calcolo Multiplication gate/multiplication_ququart_shift_ba_dc', 4), PIECES['X4'])}")
@@ -743,53 +732,8 @@ for label, links, plaq in (("one plaquette, 4 links (8 U_F, 4 U_phase)", 4, 1), 
             fl = sorted(((k * min(x for _, x in options(p)), p, k) for p, k in cp.items()), reverse=True)
             say(f"     floor sum_i min(1-F_i) = {sum(x for x, _, _ in fl):.2e} > {e:g}; largest: "
                 + ", ".join(f"{k}x{p} (best 1-F {x / k:.1e})" for x, p, k in fl[:6]))
-spec = [(PRIM["U_-1"]["copies"], PRIM["U_-1"]["exact"], 6), (PRIM["U_x"]["copies"], PRIM["U_x"]["exact"], 12),
-        (PRIM["U_F"]["copies"], PRIM["U_F"]["exact"], 2), (PRIM["U_Tr"]["copies"], PRIM["U_Tr"]["exact"], 1)]
-tot, info = cost(spec, 0.1)
-say(f"  coauthor's counts {{U_-1 6, U_x 12, U_F 2, U_Tr 1}} with these decompositions, budget 0.1: {tot}")
-say("  paper: 15063;  coauthor notebook's own choice: 14583 (analysis/table1_from_minimization.py)")
 for label, spec in (("per link   (U_F + U_phase + U_F^dag)", LINK(1)), ("per plaquette (6 U_-1 + 6 U_x + U_Tr)", P1(1))):
     say(f"  {label:42s} " + "  ".join(f"eps={e:g}: {cost(spec, e)[0]}" for e in EPS))
 
 say(); say("provisional pieces (target not yet the needed unitary): " + ", ".join(p for p in DATA if STATUS[p] != "final"))
-(HERE / "derive_costs.out").write_text("\n".join(REPORT) + "\n")
-
-# =====================================================================================================
-#  6. The coauthor's numbers (minimizzazione.ipynb arrays, parsed as data; the notebook is never executed)
-# =====================================================================================================
-import re  # noqa: E402
-say(); say("=" * 100); say("11. Reproducing the paper's Table I and 15063 from the coauthor's own data"); say("=" * 100)
-nb = json.load(open(DENIS / "minimizzazione.ipynb"))
-src = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
-arr = lambda nm: np.array([float(x) for x in re.search(rf"\b{nm}\s*=\s*np\.array\(\[([^\]]*)\]", src).group(1).replace("\n", " ").split(",") if x.strip()])
-NBP = {i: (arr(f"a{i}").astype(int), 1 - arr(f"b{i}f")) for i in range(1, 20)}
-first = lambda i, e: min(n for n, x in zip(*NBP[i]) if x <= e)
-row = lambda ids, cps: [sum(c * first(i, e) for i, c in zip(ids, cps)) for e in EPS]
-say(f"  rule used below: each piece at its smallest depth with 1-F <= eps on its own (no shared budget)")
-say(f"  U_-1  pieces (U_conj, U^-1_27, U^-1_4) x (1,1,1): {row([1, 2, 3], [1, 1, 1])}   paper 88/104/145")
-say(f"        = the commented-out rows (60,70,90)+(25,30,50)+(3,4,5) = 88/104/145; but U_conj at 60 layers has 1-F = 0.143 > 0.1")
-say(f"  U_x   pieces (ctrl p,q,r, cd_ab, ba_dc, U_conj^-1) x (1,1,1,2,2,4): {row([4, 5, 6, 17, 18, 19], [1, 1, 1, 2, 2, 4])}"
-    f"   paper 154/473/702 (0.01 entry is 2 lower: one shift piece taken at a depth with 1-F > 0.01)")
-Ls = [first(16, e) for e in EPS]
-X7ROWS = [(int(r["n_layers"]), float(r["F_recomputed"])) for r in DENIS_ROWS if r["status"] == "ok" and r["folder"].startswith("trace_gate/")
-          and "/" not in r["folder"][len("trace_gate/"):]]      # the coauthor's X_7 archive circuits (old trace scheme)
-csvL = [min(n for n, Fv in X7ROWS if 1 - Fv <= e) for e in EPS]
-say(f"  U_Tr  X_7 depths: notebook arrays {Ls} (no 5, 6), plotted/archive data {csvL};  36 L + 1 = {[36 * L + 1 for L in csvL]}  paper 145/217/289")
-say(f"        i.e. 36 X_7 in total, not 72 compute + 72 uncompute; and each value-controlled X_7^k counted as one X_7")
-say(f"  U_F   no copy vector with plausible counts reproduces 221/267/313 (exhaustive search, copies 0..3 per stage);"
-    f" the row equals 129 + 23 L with the same L = {csvL} as the trace row")
-W = [24, 6, 6, 12, 12, 12, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 24, 24, 72]
-IDX = [1, 2, 2, 2, 1, 2, 2, 1, 2, 1, 2, 2, 1, 0, 2, 1, 2, 2, 2]     # the notebook's printed choice (cell 30)
-kept = {i: [(n, x) for n, x in zip(*NBP[i]) if x < 0.1] for i in range(1, 20)}
-ch = [kept[i][k] for i, k in zip(range(1, 20), IDX)]
-tot = sum(w_ * n for w_, (n, _) in zip(W, ch)); inf = sum(w_ * x for w_, (_, x) in zip(W, ch))
-say(f"  15063: the notebook's printed choice gives sum w n = {tot}, sum w (1-F) = {inf:.8f}.  15063 is not a reachable total")
-reach = {0}
-for i, w_ in zip(range(1, 20), W):
-    reach = {t + w_ * n for t in reach for n, _ in kept[i]}
-say(f"        of these weights and depths at all: {15063 in reach}")
-T2 = [1, 2, 24, 9, 18, 18, 36]                                   # old Table II class sizes, c = 0..6
-RAW_T2 = sum(n * ((c - 6) % 7) for c, n in enumerate(T2))
-for wt, why in ((144, "72 + 72 controlled X_7 (text)"), (2 * RAW_T2, "the same, counted as single +1 shifts (Table II labels)")):
-    say(f"  trace weight {wt:3d} ({why}): the notebook's chosen set has sum w (1-F) = {inf + (wt - 1) * ch[15][1]:.4f} > 0.1")
 (HERE / "derive_costs.out").write_text("\n".join(REPORT) + "\n")

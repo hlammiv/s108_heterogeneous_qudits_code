@@ -1,9 +1,0 @@
-lm_polish.py MP 14 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py MR 15 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py MR 32 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py MR 34 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py MR 44 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py T27 9 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py tw54 13 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py LV 15 --pad --minutes 30 --outdir results_lm8p
-lm_polish.py LV 16 --pad --minutes 30 --outdir results_lm8p

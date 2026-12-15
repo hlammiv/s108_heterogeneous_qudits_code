@@ -1,3 +1,0 @@
-lm_polish.py DFT27 65 --pad --minutes 20 --outdir results_lm4
-lm_polish.py DFT27 59 --pad --minutes 20 --outdir results_lm4
-lm_polish.py DFT27 58 --pad --minutes 20 --outdir results_lm4

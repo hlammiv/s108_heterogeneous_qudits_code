@@ -1,7 +1,7 @@
 """Total error of one Trotter step of the single-plaquette system (1 plaquette + 4 links): synthesis budget eps plus hardware error per layer (prototype).
 
 Model: E(eps, p) = 1 - (1 - eps) exp(-N(eps) p), N(eps) = layers per step of the single plaquette (plots/data/cost_vs_eps.csv), p = error per
-SNAP-displacement layer. Hardware (reports/Cavity qudit gate times verified.md): p measured directly (Kudra 2022), or
+SNAP-displacement layer. Hardware (literature values, see the paper, Sec. XI): p measured directly (Kudra 2022), or
 p = t_S (1/2T1q + 1/2T2q) [Heeres 2015 estimate] + nbar (t_S + t_D)/T1c with nbar = 13 (mean photon number of a d = 27
 register) and t_D = 50 ns. Idle cavities, measurement and two-cavity gates are not included.
 Round 19: one panel. min over eps of E vs p (thick), fixed-eps curves (gray), required p for E = 0.1, 0.01, 0.001,

@@ -1,9 +1,0 @@
-{
- "IF-02": [
-  {
-   "file": "paper/main.tex",
-   "old": "\\caption{Circuit infidelity versus number of SNAP--displacement layers for the pieces of the generalized inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, $U^{-1}_{d=4}$ on $\\ket{b}_4$, and $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{b}$ compiled as a single circuit whose SNAP phases depend on $b$ (fidelity over all 108 states). The inverse gate uses this circuit inverted, $\\sum_b\\ket{b}\\bra{b}\\otimes\\Uc^{-b}$, which has the same depth and fidelity; the multiplication gate uses it as it is. This joint circuit is shown up to $N=32$. Deeper circuits did not converge within our optimization time and stay at $\\mathcal{I}\\gtrsim7\\times10^{-8}$.}",
-   "new": "\\caption{Infidelity of the pieces of the inverse gate: $\\Uc$ and $U^{-1}_{d=27}$ on $\\ket{a}_{27}$, $U^{-1}_{d=4}$ on $\\ket{b}_4$, and the joint circuit $C\\Uc$ defined below \\cref{eq:cuconj}, with $\\mathcal{I}$ over all 108 states. The inverse gate uses $C\\Uc$ inverted, which has the same depth and fidelity. Deeper joint circuits did not converge and stay at $\\mathcal{I}\\gtrsim7\\times10^{-8}$.}"
-  }
- ]
-}

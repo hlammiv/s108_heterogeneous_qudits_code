@@ -1,5 +1,0 @@
-lm_polish.py uconj 28 --src results_lm/uconj_L28_lm_params.npy --minutes 60 --outdir results_lm6u
-lm_polish.py uconj 30 --src results_lm/uconj_L30_lm_params.npy --minutes 60 --outdir results_lm6u
-lm_polish.py uconj 32 --src results_lm/uconj_L32_lm_params.npy --minutes 60 --outdir results_lm6u
-lm_polish.py uconj 34 --src results_lm/uconj_L34_lm_params.npy --minutes 60 --outdir results_lm6u
-lm_polish.py uconj 36 --src results_lm/uconj_L36_lm_params.npy --minutes 60 --outdir results_lm6u

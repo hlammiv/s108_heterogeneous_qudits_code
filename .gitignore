@@ -19,3 +19,8 @@ results*/
 logs/
 *.npy
 *.npz
+
+# internal review material, kept locally only
+/review/
+/reports/
+/research_notes/

@@ -372,6 +372,3 @@ print("  Uphase = |0><0| S(+phi1) + |1><1| S(-phi1) + |2><2| S(-phi3) + |3><3| S
       "  phi1_a = 18 theta delta_{a0}, phi3_a = 6 theta [a>=9]")
 print("  (sign convention here: S(phi)|a> = e^{i phi_a}|a>, i.e. e^{-i theta f})")
 print("  U_F^dag Uphase U_F == e^{18 i theta} e^{-i theta H_E}:", np.allclose(UF.conj().T @ Uphase @ UF, target))
-paper = np.kron(Sd(18 * theta * wa), Pb(0)) + np.kron(Sd(-18 * theta * wa), Pb(2)) + np.kron(np.eye(27), Pb(1) + Pb(3))
-print("  paper's version (controls on b=0,2, phi = 18 theta w(a)) correct for this U_F:",
-      np.allclose(UF.conj().T @ paper @ UF, target))

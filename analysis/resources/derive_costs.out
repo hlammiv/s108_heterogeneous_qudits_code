@@ -82,8 +82,6 @@
   joint form: C U_conj (a' | value of b, one joint circuit) instead of the 3 controlled copies: equals U_x: True   with compiled phases + fixes: True
   copies: {'CUCONJ': 1, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2   <- used for Table I
   same pieces with M_q before M_r: equals U_x: False
-  paper Fig. (circ_mult_full: U_conj^-b' on the CONTROL a, then U_x^27, U_x^4): = U_x: False; = |g>|g'g>: False
-  -> it changes the control register a and never restores it; the conjugation must act on the target a'.
   -> the archive piece shift_ba_dc = (01)(23) is XOR on two bits, not addition in Z4: SUM on |b>_4 needs +1 (X_4)
      and +2 (cd_ab). X_4 has no archive data; compiled here. relation(ba_dc target, X_4) = WRONG
 
@@ -159,24 +157,7 @@
   2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.1   : 1545 layers  (compiled 1506 + exact 39, sum(1-F) = 0.0992)
   2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.01  : 1772 layers  (compiled 1733 + exact 39, sum(1-F) = 0.0099)
   2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.001 : 1974 layers  (compiled 1935 + exact 39, sum(1-F) = 0.0010)
-  coauthor's counts {U_-1 6, U_x 12, U_F 2, U_Tr 1} with these decompositions, budget 0.1: 2338
-  paper: 15063;  coauthor notebook's own choice: 14583 (analysis/table1_from_minimization.py)
   per link   (U_F + U_phase + U_F^dag)       eps=0.1: 160  eps=0.01: 186  eps=0.001: 213
   per plaquette (6 U_-1 + 6 U_x + U_Tr)      eps=0.1: 1153  eps=0.01: 1329  eps=0.001: 1494
 
 provisional pieces (target not yet the needed unitary): 
-
-====================================================================================================
-11. Reproducing the paper's Table I and 15063 from the coauthor's own data
-====================================================================================================
-  rule used below: each piece at its smallest depth with 1-F <= eps on its own (no shared budget)
-  U_-1  pieces (U_conj, U^-1_27, U^-1_4) x (1,1,1): [np.int64(98), np.int64(104), np.int64(145)]   paper 88/104/145
-        = the commented-out rows (60,70,90)+(25,30,50)+(3,4,5) = 88/104/145; but U_conj at 60 layers has 1-F = 0.143 > 0.1
-  U_x   pieces (ctrl p,q,r, cd_ab, ba_dc, U_conj^-1) x (1,1,1,2,2,4): [np.int64(154), np.int64(475), np.int64(702)]   paper 154/473/702 (0.01 entry is 2 lower: one shift piece taken at a depth with 1-F > 0.01)
-  U_Tr  X_7 depths: notebook arrays [np.int64(4), np.int64(7), np.int64(8)] (no 5, 6), plotted/archive data [4, 6, 8];  36 L + 1 = [145, 217, 289]  paper 145/217/289
-        i.e. 36 X_7 in total, not 72 compute + 72 uncompute; and each value-controlled X_7^k counted as one X_7
-  U_F   no copy vector with plausible counts reproduces 221/267/313 (exhaustive search, copies 0..3 per stage); the row equals 129 + 23 L with the same L = [4, 6, 8] as the trace row
-  15063: the notebook's printed choice gives sum w n = 14583, sum w (1-F) = 0.09998785.  15063 is not a reachable total
-        of these weights and depths at all: False
-  trace weight 144 (72 + 72 controlled X_7 (text)): the notebook's chosen set has sum w (1-F) = 0.2929 > 0.1
-  trace weight 622 (the same, counted as single +1 shifts (Table II labels)): the notebook's chosen set has sum w (1-F) = 0.9378 > 0.1

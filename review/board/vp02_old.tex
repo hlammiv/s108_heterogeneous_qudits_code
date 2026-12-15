@@ -1,9 +1,0 @@
-Let's start from the inverse group realization on qudits $ \ket{ a}_{d=27} $ and $ \ket{b}_{d=4} $ .
-Starting from $ g=\omega^p C^q E^r V^s $  and using the $ \ds $ group commutation rules the inverse is 
-\begin{equation} 
-    g^{-1}=\omega^{p'} C^{q'} E^{r'} V^{s'}
-\end{equation}
-with $ p', q', r', s' $ given by the relations of Ref.~\cite{Gustafson:2024kym}. 
-Using these relations we can write down the correct mapping from qudit register $ \ket{a,b} $ to $\ket{a',b'} $ . Such transformation rules for qudit \textbf{b} will not be controlled by qudit \textbf{a}, yet the ones for qudit \textbf{a} are. So we have $ (p',q',r',s') $ depending on $ (p,q,r,s) $. 
-The resulting map is a permutation between qudit $  \textbf{a} $ levels for each value of register $ \textbf{b} $ which was decomposed in cycles and the cycles themselves were rewritten through their decompositions in sets of swap gates or, in other words, X gates acting on the two dimensional subspaces of the qudit vector space ($ X_{i,j} $).
-The number of required $ CX^{(2)} _{i,j} $ gates on $\ket{a}_{27}$, each controlled by the value of $\ket{b}_4$, is 60 (13, 19, 9, and 19 for $b=0,1,2,3$), plus a single $X^{(2)}_{1,3}$ on $\ket{b}_4$.
