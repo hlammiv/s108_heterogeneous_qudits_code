@@ -1,10 +1,13 @@
-% U_x^(27): h h' = omega^p C^q E^r h'. Left multiplications L_x: h' -> x h' on |a'>, controlled by the value of the digit r, q, p of |a>;
-% the value-2 piece is L_x^-1 = L_x^2. Checked on all 27x27 pairs (board FG-06). These are the compiled pieces MR, MQ, MP.
+% U_x^(27): h h' = w^p C^q E^r h', |a> drawn as its digits p, q, r (a = 9p+3q+r).  L_E^r = X_{r'}^r SUM_{q'->p'}^r,
+% L_C^q = X_{q'}^q, L_w^p = X_{p'}^p; X = +1 shift of one digit of |a'>, SUM_{q'->p'}: p' -> p'+q'.
+% Checked on all 27x27 pairs (board FG-08). Groups = compiled pieces (controlled by r, q, p).
 \documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
 \input{common_preamble}
 \begin{document}
-\begin{quantikz}[classical gap=0.08cm,row sep={0.9cm,between origins},column sep=0.2cm]
-\lstick{$\ket{a}_{27}$}  & \bitctrl{r{=}1}\wire[d][1]{q}\gategroup[2,steps=6,style={grp=flaggray},background,label style={grplbl}]{$\mathfrak{U}_\times^{(27)}$} & \bitctrl{r{=}2}\wire[d][1]{q} & \bitctrl{q{=}1}\wire[d][1]{q} & \bitctrl{q{=}2}\wire[d][1]{q} & \bitctrl{p{=}1}\wire[d][1]{q} & \bitctrl{p{=}2}\wire[d][1]{q} & \\
-\lstick{$\ket{a'}_{27}$} & \gate{L_E} & \gate{L_E^{-1}} & \gate{L_C} & \gate{L_C^{-1}} & \gate{L_\omega} & \gate{L_\omega^{-1}} &
+\begin{quantikz}[classical gap=0.08cm,row sep={0.75cm,between origins},column sep=0.18cm]
+\lstick[3]{$\ket{a}_{27}$} & \push{\,p\,} & \gategroup[4,steps=4,style={grp=skyblu},background,label style={grplbl}]{$L_E^{r}$} & & & & \gategroup[4,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_C^{q}$} & & \vctrl{1}\wire[d][3]{q}\gategroup[4,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_\omega^{p}$} & \vctrl{2}\wire[d][3]{q} & \\
+ & \push{\,q\,} & & & & & \vctrl{1}\wire[d][2]{q} & \vctrl{2}\wire[d][2]{q} & & & \\
+ & \push{\,r\,} & \vctrl{1}\wire[d][1]{q} & \vctrl{1}\wire[d][1]{q} & \vctrl{2}\wire[d][1]{q} & \vctrl{2}\wire[d][1]{q} & & & & & \\
+\lstick{$\ket{a'}_{27}$} & & \gate{X_{r'}} & \gate{\mathrm{SUM}_{q'p'}} & \gate{X_{r'}^2} & \gate{\mathrm{SUM}_{q'p'}^2} & \gate{X_{q'}} & \gate{X_{q'}^2} & \gate{X_{p'}} & \gate{X_{p'}^2} &
 \end{quantikz}
 \end{document}

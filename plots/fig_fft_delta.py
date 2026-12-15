@@ -1,25 +1,33 @@
-"""Figs. infid_fft_delta27 and infid_fft_delta54 merged into one figure, two panels with a
-shared infidelity axis ((a) Delta(27) stages, (b) Delta(54) stages), stage colors as in the circuit figures.
-Data: plots/data/fft_delta27.csv, plots/data/fft_delta54.csv.  On accept this becomes plots/fig_fft_delta.py
-writing figures/infid_fft_delta.pdf.  Run: python3 review/board/r26_plots/fig_fft_delta.py"""
+"""Fig. infid_fft_delta: Delta(27) and Delta(54) FFT stages on one set of axes.  Stage colors as in the
+circuit figures (FFT_Z3 blue, twiddle vermilion, DFT bluish green); open markers Delta(27), filled Delta(54).
+Data: plots/data/fft_delta27.csv, plots/data/fft_delta54.csv.  Board FG-07.
+Run: python3 plots/fig_fft_delta.py   (writes figures/infid_fft_delta.pdf)"""
 import pathlib, sys
-ROOT = pathlib.Path(__file__).resolve().parents[1]
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "plots"))
 import matplotlib.pyplot as plt  # noqa: E402
-from paper_style import COL_W, infidelity_plot, load_series  # noqa: E402
+from matplotlib.ticker import MaxNLocator  # noqa: E402
+from paper_style import COL_W, OI, MARKERS, LEGEND_KW, load_series  # noqa: E402
 
-D27 = [("fft_z3", r"$\mathrm{FFT}_{\mathbb{Z}_3}$", 0), ("twiddle", r"$T_{\Delta(27)}$", 1), ("dft", r"$\mathrm{DFT}_{\Delta(27)}$", 2)]
-D54 = [("twiddle", r"$T_{\Delta(54)}$", 1), ("dft", r"$\mathrm{DFT}_{\Delta(54)}$", 2)]
-
-fig, (a, b) = plt.subplots(1, 2, figsize=(COL_W, 2.4), sharey=True, constrained_layout=True,
-                           gridspec_kw=dict(width_ratios=[2, 1]))
-infidelity_plot(a, load_series("fft_delta27"), D27, legend_loc="upper right", ytop=1e3)
-infidelity_plot(b, load_series("fft_delta54"), D54, legend_loc="upper right", ytop=1e3)
-b.set_ylabel(""); a.set_xlabel(""); b.set_xlabel(""); b.set_xticks([2, 6, 10, 14])
-lo = min(1 - f for d in (load_series("fft_delta27"), load_series("fft_delta54")) for _, F in d.values() for f in F)
-a.set_ylim(bottom=lo / 4)
-fig.supxlabel(r"Number of layers $N$", fontsize=a.xaxis.label.get_size())
-for ax, t in ((a, r"(a) $\Delta(27)$"), (b, r"(b) $\Delta(54)$")):
-    ax.set_title(t, fontsize=ax.xaxis.label.get_size(), pad=3)
+SERIES = [  # (csv, key, label, stage color index, filled)
+    ("fft_delta27", "fft_z3", r"$\mathrm{FFT}_{\mathbb{Z}_3}$", 0, False),
+    ("fft_delta27", "twiddle", r"$T_{\Delta(27)}$", 1, False),
+    ("fft_delta27", "dft", r"$\mathrm{DFT}_{\Delta(27)}$", 2, False),
+    ("fft_delta54", "twiddle", r"$T_{\Delta(54)}$", 1, True),
+    ("fft_delta54", "dft", r"$\mathrm{DFT}_{\Delta(54)}$", 2, True),
+]
+fig, ax = plt.subplots(figsize=(COL_W, 2.5), constrained_layout=True)
+for csv, key, label, c, filled in SERIES:
+    x, F = load_series(csv)[key]
+    ax.plot(x, [1 - f for f in F], ls="none", marker=MARKERS[c], color=OI[c], ms=3.5,
+            mfc=OI[c] if filled else "none", mew=0.9, label=label)
+ax.set_yscale("log"); ax.set_ylim(top=1e3)
+fig.canvas.draw(); lo, hi = ax.get_ylim()
+ax.set_yticks([t for t in ax.get_yticks() if t <= 1.0]); ax.set_ylim(lo, hi)
+ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+ax.set_xlabel(r"Number of layers $N$"); ax.set_ylabel(r"Infidelity $\mathcal{I}$")
+ax.legend(loc="upper right", ncol=2, **LEGEND_KW)
 out = ROOT / "figures" / "infid_fft_delta"
-fig.savefig(out.with_suffix(".pdf")); fig.savefig(out.with_suffix(".png"), dpi=150)
+fig.savefig(out.with_suffix(".pdf")); fig.savefig(out.with_suffix(".png"), dpi=200)
+print("wrote", out)
