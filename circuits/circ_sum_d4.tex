@@ -1,11 +1,10 @@
-% U_x^(4) = SUM |b>|b'> = |b>|b+b' mod 4>, b = 2b_1+b_0 drawn as its two bits; a disc with value v on a wire
-% applies the gate when that wire is in level v (same notation as circ_inverse_full). Checked on all 16 pairs.
+% U_x^(4) = SUM |b>|b'> = |b>|b+b' mod 4>.  FG-14 rev 2 (option B): |b>_4 drawn as one wire; a black box with a set of
+% values applies its gate when |b>_4 is in one of them: X_4 on b in {1,3}, X_4^2 on b in {2,3}. Checked on all 16 pairs.
 \documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
 \input{common_preamble}
 \begin{document}
-\begin{quantikz}[classical gap=0.08cm,row sep={0.7cm,between origins},column sep=0.25cm]
-\lstick[2]{$\ket{b}_{4}$} & \push{\,b_1\,} & \gategroup[3,steps=2,style={grp=blugrn},background,label style={grplbl}]{$\mathfrak{U}_\times^{(4)}=\mathrm{SUM}$} & \vctrl{1}\wire[d][2]{q} & \\
- & \push{\,b_0\,} & \vctrl{1}\wire[d][1]{q} & & \\
-\lstick{$\ket{b'}_{4}$} & & \gate{X_4} & \gate{X_4^2} & \rstick{$\ket{b+b'}_{4}$}
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.3cm]
+\lstick{$\ket{b}_{4}$} & \bitctrl{1,3}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=blugrn},background,label style={grplbl}]{$\mathfrak{U}_\times^{(4)}=\mathrm{SUM}$} & \bitctrl{2,3}\wire[d][1]{q} & \\
+\lstick{$\ket{b'}_{4}$} & \gate{X_4} & \gate{X_4^2} & \rstick{$\ket{b+b'}_{4}$}
 \end{quantikz}
 \end{document}
