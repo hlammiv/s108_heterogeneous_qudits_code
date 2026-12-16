@@ -14,11 +14,11 @@ from paper_style import COL_W, infidelity_plot, load_series, save  # noqa: E402
 
 # (series key in the CSV, legend label); k-th entry -> OI[k], MARKERS[k]
 SERIES = [
-    ("ctrl_p", r"$\mathfrak{U}_\times$ controlled by $p$"),
-    ("ctrl_q", r"$\mathfrak{U}_\times$ controlled by $q$"),
-    ("ctrl_r", r"$\mathfrak{U}_\times$ controlled by $r$"),
-    ("shift_cd_ab", r"$|b\rangle_4$ shift $+2$ ($X_4^2$)"),
-    ("shift_p1", r"$|b\rangle_4$ shift $+1$ ($X_4$)"),
+    ("ctrl_p", r"$L_\omega$"),
+    ("ctrl_q", r"$L_C$"),
+    ("ctrl_r", r"$L_E$"),
+    ("shift_cd_ab", r"$|b'\rangle_4$ shift $+2$ ($X_4^2$)"),
+    ("shift_p1", r"$|b'\rangle_4$ shift $+1$ ($X_4$)"),
 ]
 
 

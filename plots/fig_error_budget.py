@@ -44,12 +44,12 @@ def main():
         ax.plot(ps, 1 - (1 - eps[i]) * np.exp(-N[i] * ps), color="0.6", lw=0.7, ls=(0, (1 + k, 1.5)),
 )
         ax.text(1.3e-9, eps[i] / 1.15, rf"$\varepsilon=10^{{{int(np.log10(e0))}}}$", fontsize=6, color="0.45", va="top")
-    ax.plot(ps, Em, color=OI[0], lw=1.3, label=r"best $\varepsilon$ for each $p$")
+    ax.plot(ps, Em, color=OI[0], lw=1.3, label=r"best $\varepsilon$ for each $p_L$")
     # required p for E = 0.1, 0.01, 0.001
     for lev in (1e-1, 1e-2, 1e-3):
         pr = p_max(lev)
         ax.plot(pr, lev, "o", color=OI[0], ms=3.5)
-        ax.annotate(rf"$p\leq{pr/10**np.floor(np.log10(pr)):.1f}\times10^{{{int(np.floor(np.log10(pr)))}}}$", (pr, lev),
+        ax.annotate(rf"$p_L\leq{pr/10**np.floor(np.log10(pr)):.1f}\times10^{{{int(np.floor(np.log10(pr)))}}}$", (pr, lev),
                     xytext=(-5, 3), textcoords="offset points", fontsize=6.5, color=OI[0], ha="right", va="bottom")
     # present devices, placed on the curve
     ax.axvspan(min(h[1] for h in HW), max(h[1] for h in HW), color="0.9", lw=0)
@@ -58,7 +58,7 @@ def main():
     for k, (lab, p, _) in enumerate(HW):
         ax.plot(p, E(p).min(), ls="none", marker=MARKERS[k + 1], color=OI[k + 1], ms=3.5, mfc="none", label=lab)
     ax.set_xscale("log"); ax.set_yscale("log"); ax.set_xlim(1e-9, 1e-1); ax.set_ylim(1e-4, 2)
-    ax.set_xlabel(r"hardware error per layer $p$"); ax.set_ylabel(r"error per Trotter step $E$")
+    ax.set_xlabel(r"hardware error per layer $p_L$"); ax.set_ylabel(r"error per Trotter step $E_{\rm step}$")
     ax.legend(loc="lower right", bbox_to_anchor=(0.87, 0.0), **KW)
     # cavity lifetime that photon loss alone allows: p = nbar t_L / T1c (checked by analysis/lindblad_loss.py)
     tL = 1.5 + TD
