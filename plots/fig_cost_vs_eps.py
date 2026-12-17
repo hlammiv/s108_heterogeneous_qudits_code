@@ -8,7 +8,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import matplotlib.pyplot as plt  # noqa: E402
 from paper_style import COL_W, DATA, MARKERS, OI, save, LEGEND_KW  # noqa: E402
 
-SERIES = [("plaq4", r"single plaquette (1 plaquette + 4 links)"), ("site", r"per site of a 2+1D lattice (1 plaquette + 2 links)"), ("plaquette", r"plaquette term: $6\,\mathfrak{U}_{-1}+6\,\mathfrak{U}_\times+\mathfrak{U}_{\rm Tr}$"),
+SERIES = [("plaq4", r"single plaquette (1 plaquette + 4 links)"), ("site", r"per site, 2+1 dimensions (1 plaquette + 2 links)"), ("plaquette", r"plaquette term: $6\,\mathfrak{U}_{-1}+6\,\mathfrak{U}_\times+\mathfrak{U}_{\rm Tr}$"),
           ("link", r"one link: $\mathfrak{U}_F^\dagger\,\mathfrak{U}_{\rm phase}\,\mathfrak{U}_F$")]
 
 

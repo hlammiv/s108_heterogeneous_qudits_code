@@ -11,7 +11,7 @@ from matplotlib.ticker import MaxNLocator  # noqa: E402
 from paper_style import COL_W, OI, MARKERS, LEGEND_KW, load_series  # noqa: E402
 
 SERIES = [  # (csv, key, label, stage color index, filled)
-    ("fft_delta27", "fft_z3", r"$\mathrm{FFT}_{\mathbb{Z}_3}$", 0, False),
+    ("fft_delta27", "fft_z3", r"$\mathrm{FFT}_{\mathbb{Z}_3\times\mathbb{Z}_3}$", 0, False),
     ("fft_delta27", "twiddle", r"$T_{\Delta(27)}$", 1, False),
     ("fft_delta27", "dft", r"$\mathrm{DFT}_{\Delta(27)}$", 2, False),
     ("fft_delta54", "twiddle", r"$T_{\Delta(54)}$", 1, True),

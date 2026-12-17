@@ -64,7 +64,7 @@ def main():
     tL = 1.5 + TD
     top = ax.secondary_xaxis("top", functions=(lambda p: NBAR * tL * 1e-6 / np.maximum(p, 1e-30),
                                                lambda T: NBAR * tL * 1e-6 / np.maximum(T, 1e-30)))
-    top.set_xlabel(rf"cavity $T_1$ (s) with photon loss as the only error, $t_L={tL:.2f}\,\mu$s", fontsize=7)
+    top.set_xlabel(rf"$T_1^c$ (s) with photon loss as the only error, $t_L={tL:.2f}\,\mu$s", fontsize=7)
     save(fig, "error_budget")
     for lab, p, _ in HW: print(f"  p = {p:.2e}  E_min = {E(p).min():.3f}  {lab}")
     for lev in (1e-1, 1e-2, 1e-3): print(f"  E_min <= {lev:g} needs p <= {p_max(lev):.2e}  (T1c >= {NBAR*tL*1e-6/p_max(lev):.2g} s)")
