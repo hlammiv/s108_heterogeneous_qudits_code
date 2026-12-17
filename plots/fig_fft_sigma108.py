@@ -29,6 +29,7 @@ def main():
     data = load_series("fft_sigma108")
     fig, ax = plt.subplots(figsize=(COL_W, 2.3), constrained_layout=True)
     infidelity_plot(ax, data, SERIES)
+    ax.axhline(1e-3, ls=":", color="0.45", lw=0.8, zorder=0)  # reference I = 1e-3 used in the text (round 37)
     save(fig, "infid_fft_sigma108")
 
 

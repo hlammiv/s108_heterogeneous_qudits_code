@@ -22,12 +22,13 @@ for csv, key, label, c, filled in SERIES:
     x, F = load_series(csv)[key]
     ax.plot(x, [1 - f for f in F], ls="none", marker=MARKERS[c], color=OI[c], ms=3.5,
             mfc=OI[c] if filled else "none", mew=0.9, label=label)
-ax.set_yscale("log"); ax.set_ylim(top=1e3)
+ax.set_yscale("log"); ax.set_ylim(top=5)
 fig.canvas.draw(); lo, hi = ax.get_ylim()
 ax.set_yticks([t for t in ax.get_yticks() if t <= 1.0]); ax.set_ylim(lo, hi)
 ax.xaxis.set_major_locator(MaxNLocator(integer=True))
 ax.set_xlabel(r"Number of layers $N$"); ax.set_ylabel(r"Infidelity $\mathcal{I}$")
-ax.legend(loc="upper right", ncol=2, **LEGEND_KW)
+ax.legend(loc="upper right", ncol=1, **{**LEGEND_KW, "frameon": True, "facecolor": "white", "edgecolor": "none", "framealpha": 1})  # one column in the empty upper right (round 39)
 out = ROOT / "figures" / "infid_fft_delta"
+ax.axhline(1e-3, ls=":", color="0.45", lw=0.8, zorder=0)  # reference I = 1e-3 used in the text (round 37)
 fig.savefig(out.with_suffix(".pdf")); fig.savefig(out.with_suffix(".png"), dpi=200)
 print("wrote", out)

@@ -21,7 +21,7 @@ def main():
         ax.plot(x, y, marker=MARKERS[k], color=OI[k], ms=3, mfc="none", mew=0.8, lw=0.9, label=lab)
     ax.set_xscale("log"); ax.set_ylim(0, 4400); ax.invert_xaxis()   # headroom for the legend
     ax.set_xlabel(r"synthesis budget $\varepsilon=\sum_i\mathcal{I}_i$")
-    ax.set_ylabel("SNAP-displacement layers")
+    ax.set_ylabel("SNAP-D layers")
     ax.legend(loc="upper left", **LEGEND_KW)
     save(fig, "cost_vs_eps")
 
