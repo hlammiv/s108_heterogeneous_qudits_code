@@ -68,13 +68,13 @@ SOURCES = {
     "INV27": [("rc", "recompile_joint/circuits/inv27/L*.json"), ("rc", "recompile/circuits/inv27*/L*.json"), ("rc", "recompile/circuits/uinv*/L*.json"),
               ("rc", "recompile/circuits/hinv*/L*.json"),
               ("denis", "Calcolo_inversa/Calcolo inversa")],
-    "INV4": [("denis", "Calcolo_inversa/Calcolo inversa h ququart"), ("rc", "recompile_joint/circuits/INV4/L*.json")],   # round 13: our pipeline at d=4
+    "INV4": [("best", [("denis", "Calcolo_inversa/Calcolo inversa h ququart"), ("rc", "recompile_joint/circuits/INV4/L*.json")])],   # round 13: our pipeline at d=4
     # MP/MQ/MR/FFT_Z3/T27/DFT27: recompile_joint/ (CP-01b) and Denis's circuits merged, best F per depth
     "MP": [("best", [("rc", "recompile_joint/circuits/MP/L*.json"), ("denis", "Calcolo Multiplication gate/controlled by p")])],
     "MQ": [("best", [("rc", "recompile_joint/circuits/MQ/L*.json"), ("denis", "Calcolo Multiplication gate/controlle by q")])],
     "MR": [("best", [("rc", "recompile_joint/circuits/MR/L*.json"), ("denis", "Calcolo Multiplication gate/controlled by r")])],
-    "X4": [("local", "X4p1"), ("rc", "recompile_joint/circuits/X4/L*.json")],
-    "X4SQ": [("denis", "Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab"), ("local", "X4p2"), ("rc", "recompile_joint/circuits/X4SQ/L*.json")],   # round 13 recompiles
+    "X4": [("best", [("local", "X4p1"), ("rc", "recompile_joint/circuits/X4/L*.json")])],
+    "X4SQ": [("best", [("denis", "Calcolo Multiplication gate/multiplication_ququart_shift_cd_ab"), ("local", "X4p2"), ("rc", "recompile_joint/circuits/X4SQ/L*.json")])],   # round 13 recompiles
     "FFT_Z3": [("best", [("rc", "recompile_joint/circuits/FFT_Z3/L*.json"), ("rc", "recompile_fft/circuits/fft_z3/L*.json"),
                          ("denis", "Calcolo_FFT_27/FFT_Z3")])],
     "T27": [("best", [("rc", "recompile_joint/circuits/T27/L*.json"), ("rc", "recompile_fft/circuits/tw27/L*.json")])],
@@ -266,6 +266,8 @@ def load_source(piece, src):
             folder = str(pathlib.Path(f).parent.relative_to(ROOT))
             tj = TARGET_JSON.get(folder) or next(iter(sorted(glob.glob(str(pathlib.Path(f).parent / "target_*.json")))), None)
             T = load_target(ROOT / tj) if tj else None
+            if T is None and d.get("gates") and PIECES[piece].shape[0] == N:   # no stored target: score against the ideal piece
+                T = PIECES[piece]
             rels.add(relation(T, PIECES[piece]))
             if T is not None and d.get("gates_b"):          # joint circuit: one 27-level block per b
                 Vc = joint108([circuit_matrix(g, cols=N)[:N, :N] for g in d["gates_b"]]); Fv = (abs(np.trace(T.conj().T @ Vc)) / 108) ** 2
