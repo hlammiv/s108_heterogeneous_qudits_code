@@ -11,7 +11,7 @@ print("group relations:", check_relations())
 vals = [round(np.trace(X).real * 2) / 2 for X in ELEMS]
 order = [3, -1.5, -1, -0.5, 0, 1, 0.5]           # paper: c = 0..6  <->  H' = diag(3,-3/2,-1,-1/2,0,1,1/2)
 cnt = collections.Counter(vals)
-print("\nRe Tr g -> c, number of elements (paper Table II: 1,2,24,9,18,18,36):")
+print("\nRe Tr g -> c, number of elements (paper Table I: 1,2,24,9,18,18,36):")
 for c, v in enumerate(order):
     print(f"  c={c}  Re Tr = {v:5}   N = {cnt[v]}")
 assert sum(cnt.values()) == 108 and set(cnt) == set(order)
@@ -31,7 +31,6 @@ for c0 in range(7):
         else:
             merged += sum(c != c0 for c in cs)
     print(f"   {c0}        {per_elem:3d}                {merged:3d}")
-print("\npaper text: c0 = 6 with 72 gates;  Fig. caption: c0 = 2 with 35 gates")
 
 # Column-initialized scheme: start the ancilla in c0, use one gate controlled by b alone to move each column
 # to its majority class, then one (a,b)-controlled gate per minority cell.

@@ -8,11 +8,11 @@ What it does
      multiplies them out (sparse, on the full 108 / 108x108 / 108x7 space) and checks the product is the primitive.
      Each compiled piece is given a random global phase (the compiler fixes only |Tr|), and the phase-fix SNAPs
      the decomposition needs are computed and counted.  This gives the copy count of each piece per primitive.
-  3. Table I: for each primitive and eps, min sum_i n_i subject to sum_i (1 - F_i) <= eps, over every copy
+  3. Table III: for each primitive and eps, min sum_i n_i subject to sum_i (1 - F_i) <= eps, over every copy
      separately (exact DP over the integer total depth: best[n] = min sum_i (1 - F_i) with sum_i n_i = n, no rounding).
   4. Per Trotter step (Lamm:2019bik, Fig. 1 and Eqs. 11-12, verified below on Sigma(36x3)): per link U_F, U_phase,
      U_F^dag; per plaquette 6 U_-1, 6 U_x, 1 U_Tr.  Global DP over all pieces of one step at budget 0.1.
-  5. Reproduces the coauthor's Table I rows and the 15063 where possible.
+  5. (Earlier versions also reproduced the first-draft table of the coauthor; no longer printed.)
 
 Conventions (see README.md)
   g = w^p C^q E^r V^s <-> |a = 9p+3q+r>|b = s>, basis index 4a+b (analysis/s108.py). Digits: p,q,r of a; b0 = b%2, b1 = b//2.
@@ -26,7 +26,7 @@ Conventions (see README.md)
   U_Tr is exact: four SNAPs on |a> controlled by b = 0..3 (no ancilla, no X_7 pieces); U_Tr and U_phase are each counted as one joint SNAP on (a, b).
   All F are Denis's F = (|Tr|/N)^2 evaluated in the physical cavity: every circuit (recompiled, archive, local) is rebuilt
   from its gate list at NPHYS = 120 Fock levels, SNAP phases 0 on levels >= the stored dimension (35 = 27 + 8 guards, or
-  12 = 4 + 8 for the ququart pieces).  120 agrees with 200 levels to 1e-6 (review/adversarial/table1/VERDICT.md).  No
+  12 = 4 + 8 for the ququart pieces).  120 agrees with 200 levels to 1e-6.  No
   truncation-gap rule: a circuit that exploits the stored truncation is simply scored low at 120.
 """
 import csv, glob, itertools, json, os, pathlib, sys
@@ -478,7 +478,7 @@ for k, f, ref in (("V h V^-1 = w^{p+2qr} C^{2r} E^q  (= circ_uconj)", lambda p, 
     say(f"  {k:66s} {all(np.allclose(f(*digits(a)), ref(D27[a])) for a in range(27))}")
 hh = lambda f: all(np.allclose(f(*digits(a), *digits(b)), D27[a] @ D27[b]) for a in range(27) for b in range(27))
 say(f"  {'h h_prime = w^{p+p_prime+r q_prime} ... (correct form)':66s} {hh(lambda p,q,r,P,Q,R: el(p+P+r*Q, q+Q, r+R))}")
-say(f"  {'h h_prime = w^{p+p_prime+r_prime q} ... (Sec. V text, Fig. 13 caption)':66s} {hh(lambda p,q,r,P,Q,R: el(p+P+R*q, q+Q, r+R))}")
+say(f"  {'h h_prime = w^{p+p_prime+r_prime q} ... (Eq. hh of the paper)':66s} {hh(lambda p,q,r,P,Q,R: el(p+P+R*q, q+Q, r+R))}")
 
 PRIM = {}   # name -> dict(copies, exact)
 
@@ -499,7 +499,7 @@ Q, P, cp, ex, fx = run(steps, regs, dims)
 say(f"  joint form (paper Fig. circ_inverse_full): U^-1_27(a); C U_conj^-1 = sum_b |b><b| (x) U_conj^-b (one joint circuit,"
     f" inverted); U^-1_4(b)")
 say(f"  equals U_-1 exactly: {same(Q, U_inv)}   with compiled phases + fixes: {same(P, U_inv)}")
-say(f"  copies: {dict(cp)}   exact SNAP layers: {ex} (phase fixes {fx})   <- used for Table I")
+say(f"  copies: {dict(cp)}   exact SNAP layers: {ex} (phase fixes {fx})   <- used for Table III")
 PRIM["U_-1"] = dict(copies=cp, exact=ex)
 # the paper's Fig. (circ_inverse_full): U^-1_27; U_conj^b controlled by b; U^-1_4
 for conv, piece_pow in (("U_conj = V h V^-1 (paper)", 1), ("U_conj = V^-1 h V (archive 'coniugata')", -1)):
@@ -530,7 +530,7 @@ jsteps = [Step("CUCONJ", "a2", W=CUCONJ_BLOCKS, jctrl="b")] + steps[3:]
 Q, P, cp, ex, fx = run(jsteps, regs, dims)
 say(f"  joint form: C U_conj (a' | value of b, one joint circuit) instead of the 3 controlled copies: equals U_x: "
     f"{same(Q, U_mul)}   with compiled phases + fixes: {same(P, U_mul)}")
-say(f"  copies: {dict(cp)}   exact SNAP layers: {ex}   <- used for Table I")
+say(f"  copies: {dict(cp)}   exact SNAP layers: {ex}   <- used for Table III")
 PRIM["U_x"] = dict(copies=cp, exact=ex)
 # order check
 bad = [mul_steps[i] for i in (0, 1, 2, 5, 6, 3, 4, 7, 8, 9, 10)]
@@ -689,7 +689,7 @@ def cost(copies_exact, eps):
     return tot + exact, dict(total=tot + exact, compiled=tot, exact=exact, infid=used, choice=ch)
 
 
-say(); say("=" * 100); say("9. Table I: min layers with sum_i (1 - F_i) <= eps over all compiled copies of the primitive"); say("=" * 100)
+say(); say("=" * 100); say("9. Table III: min layers with sum_i (1 - F_i) <= eps over all compiled copies of the primitive"); say("=" * 100)
 say("  primitive                          copies per primitive" )
 for nm, d in PRIM.items():
     say(f"  {nm:34s} {dict(d['copies'])} + {d['exact']} exact SNAP layers")
@@ -703,7 +703,6 @@ for nm, d in PRIM.items():
         row.append(tot if tot is not None else info); TABLE[(nm, e)] = info
     prov = sorted({p for p in d["copies"] if STATUS.get(p) != "final"})
     say(f"  {nm:34s} " + "  ".join(f"{str(x):12s}" for x in row) + "   " + (", ".join(prov) or "-"))
-say("  paper Table I (current main.tex): U_-1 88/104/145, U_x 154/473/702, U_F 221/267/313, U_Tr 4/4/4")
 for nm, d in PRIM_ALT.items():
     say(f"  {nm:34s} " + "  ".join(f"{str(cost([(d['copies'], d['exact'], 1)], e)[0]):12s}" for e in EPS) + "   (alternative, not used)")
 for e in EPS:

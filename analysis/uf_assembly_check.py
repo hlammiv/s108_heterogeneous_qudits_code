@@ -235,7 +235,7 @@ swaps = {
     "T_D54 target (r-swap controlled on p=2)": dict(T_D54=T["T_D54"]),
     "Phi_D54 target -> identity": dict(Phi_D54=np.eye(27)),
     "Phi_D54 target -> minus itself": dict(Phi_D54=-T["Phi_D54"]),
-    "Lambda(S) only on a=0 (paper)": dict(S_levels=[0]),
+    "Lambda(S) only on a=0 (first draft)": dict(S_levels=[0]),
     "Lambda(S) on a=0 and p!=0 only": dict(S_levels=[0] + list(range(9, 27))),
     "U target (x->x+2 on levels 1..8)": dict(U=T["U"]),
     "V, Vbar targets as stored (SU phase -i/+i)": dict(V=T["V"], Vbar=T["Vbar"]),
@@ -372,3 +372,28 @@ print("  Uphase = |0><0| S(+phi1) + |1><1| S(-phi1) + |2><2| S(-phi3) + |3><3| S
       "  phi1_a = 18 theta delta_{a0}, phi3_a = 6 theta [a>=9]")
 print("  (sign convention here: S(phi)|a> = e^{i phi_a}|a>, i.e. e^{-i theta f})")
 print("  U_F^dag Uphase U_F == e^{18 i theta} e^{-i theta H_E}:", np.allclose(UF.conj().T @ Uphase @ UF, target))
+
+# ---------------------------------------------------------------- copies of each irrep (paper Sec. VIII)
+print()
+print("=" * 78)
+print("6. Copies of each irrep under left multiplication: same matrices as the first copy?")
+print("=" * 78)
+TL = [UF @ M @ UF.conj().T for M in allL]
+Sup = sum(np.abs(X) for X in TL) > 1e-8; Sup = Sup | Sup.T
+comp = -np.ones(108, int); blocks = []
+for i in range(108):
+    if comp[i] >= 0: continue
+    st, mem = [i], [i]; comp[i] = len(blocks)
+    while st:
+        x = st.pop()
+        for y in np.nonzero(Sup[x])[0]:
+            if comp[y] < 0: comp[y] = len(blocks); st.append(y); mem.append(y)
+    blocks.append(sorted(mem))
+irreps = {}
+for B in blocks:
+    chi = tuple(np.round([np.trace(X[np.ix_(B, B)]) for X in TL], 6))
+    irreps.setdefault(chi, []).append(B)
+for chi, Bs in sorted(irreps.items(), key=lambda kv: len(kv[1][0])):
+    ref = [X[np.ix_(Bs[0], Bs[0])] for X in TL]
+    same = sum(all(np.allclose(X[np.ix_(B, B)], R, atol=1e-8) for X, R in zip(TL, ref)) for B in Bs)
+    print(f"  dim {len(Bs[0])}: {len(Bs)} copies, {same} with the matrices of the first copy, states {[int(x) for x in Bs[0][:4]]}...")

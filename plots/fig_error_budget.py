@@ -68,6 +68,11 @@ def main():
     save(fig, "error_budget")
     for lab, p, _ in HW: print(f"  p = {p:.2e}  E_min = {E(p).min():.3f}  {lab}")
     for lev in (1e-1, 1e-2, 1e-3): print(f"  E_min <= {lev:g} needs p <= {p_max(lev):.2e}  (T1c >= {NBAR*tL*1e-6/p_max(lev):.2g} s)")
+    # duration of one Trotter step (Sec. XI): one SNAP + one 50 ns displacement per layer, serial; N at the nearest eps of
+    # cost_vs_eps.csv (the text uses the exact budgets of Table IV, derive_costs.out: 1936, 2206, 2437)
+    Ns = {e0: N[np.argmin(abs(np.log(eps / e0)))] for e0 in (1e-1, 1e-2, 1e-3)}
+    for lab, tS in (("Kudra 2022", 0.5), ("Landgraf 2024", 2.06), ("2pi/chi, Kim 2025", 14.1)):
+        print(f"  step duration, t_S = {tS} us ({lab}): " + ", ".join(f"eps={e0:g}: {n*(tS+TD)*1e-3:.2f} ms" for e0, n in Ns.items()))
 
 
 if __name__ == "__main__":

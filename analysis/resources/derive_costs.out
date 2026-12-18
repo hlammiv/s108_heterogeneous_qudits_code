@@ -60,7 +60,7 @@
   V h V^-1 = w^{p+2qr} C^{2r} E^q  (= circ_uconj)                    True
   V^-1 h V = w^{p+2qr} C^r E^{2q} (= circ_uconj_inv)                 True
   h h_prime = w^{p+p_prime+r q_prime} ... (correct form)             True
-  h h_prime = w^{p+p_prime+r_prime q} ... (Sec. V text, Fig. 13 caption) False
+  h h_prime = w^{p+p_prime+r_prime q} ... (Eq. hh of the paper)      False
 
 ====================================================================================================
 3. U_-1 |g> = |g^-1>  on (a,b)
@@ -70,7 +70,7 @@
   copies: {'INV27': 1, 'UCONJ': 3, 'INV4': 1}   exact SNAP layers: 1 (phase fixes [1, 0])
   joint form (paper Fig. circ_inverse_full): U^-1_27(a); C U_conj^-1 = sum_b |b><b| (x) U_conj^-b (one joint circuit, inverted); U^-1_4(b)
   equals U_-1 exactly: True   with compiled phases + fixes: True
-  copies: {'INV27': 1, 'CUCONJ': 1, 'INV4': 1}   exact SNAP layers: 0 (phase fixes [0])   <- used for Table I
+  copies: {'INV27': 1, 'CUCONJ': 1, 'INV4': 1}   exact SNAP layers: 0 (phase fixes [0])   <- used for Table III
   paper figure, U_conj^b with U_conj = V h V^-1 (paper)                 : equals U_-1: False
   paper figure, U_conj^b with U_conj = V^-1 h V (archive 'coniugata')   : equals U_-1: True
   -> with g = h V^s, g^-1 = U_conj^-s(h^-1) V^-s.  The figure needs U_conj^-b (or the archive's V^-1 h V convention).
@@ -85,7 +85,7 @@
   equals U_x exactly: True   with compiled phases + fixes: True
   copies: {'UCONJ': 3, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2
   joint form: C U_conj (a' | value of b, one joint circuit) instead of the 3 controlled copies: equals U_x: True   with compiled phases + fixes: True
-  copies: {'CUCONJ': 1, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2   <- used for Table I
+  copies: {'CUCONJ': 1, 'MR': 2, 'MQ': 2, 'MP': 2, 'X4': 1, 'X4SQ': 1}   exact SNAP layers: 2   <- used for Table III
   same pieces with M_q before M_r: equals U_x: False
   -> the archive piece shift_ba_dc = (01)(23) is XOR on two bits, not addition in Z4: SUM on |b>_4 needs +1 (X_4)
      and +2 (cd_ab). X_4 has no archive data; compiled here. relation(ba_dc target, X_4) = WRONG
@@ -119,7 +119,7 @@
   kinetic term (Eq. 12): U_F U_phase U_F^dag on every link.
 
 ====================================================================================================
-9. Table I: min layers with sum_i (1 - F_i) <= eps over all compiled copies of the primitive
+9. Table III: min layers with sum_i (1 - F_i) <= eps over all compiled copies of the primitive
 ====================================================================================================
   primitive                          copies per primitive
   U_-1                               {'INV27': 1, 'CUCONJ': 1, 'INV4': 1} + 0 exact SNAP layers
@@ -134,7 +134,6 @@
   U_F                                73            90            102            -
   U_phase                            1             1             1              -
   U_Tr                               1             1             1              -
-  paper Table I (current main.tex): U_-1 88/104/145, U_x 154/473/702, U_F 221/267/313, U_Tr 4/4/4
   U_-1 (3 x U_conj ctrl on b0, b1)   67            82            94             (alternative, not used)
   U_x (3 x U_conj ctrl on b0, b1)    158           191           218            (alternative, not used)
   choices at eps = 0.1:
