@@ -19,7 +19,7 @@ SERIES = [
     ("inv_a", r"$\mathfrak{U}_{-1}^{(27)}$", 1),
     ("inv_b", r"$\mathfrak{U}_{-1}^{(4)}$", 2),
     # joint b-controlled conjugation C U_conj = sum_b |b><b| (x) U_conj^b: one circuit, b-dependent SNAPs, F over all 108 states
-    ("cuconj", r"$C\mathfrak{U}_{\rm conj}$", 3),
+    ("cuconj", r"$\mathrm{C}\mathfrak{U}_{\rm conj}$", 3),
 ]
 
 

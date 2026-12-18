@@ -2,7 +2,7 @@
 
 Model: E(eps, p) = 1 - (1 - eps) exp(-N(eps) p), N(eps) = layers per step of the single plaquette (plots/data/cost_vs_eps.csv), p = error per
 SNAP-displacement layer. Hardware (literature values, see the paper, Sec. XI): p measured directly (Kudra 2022), or
-p = t_S (1/2T1q + 1/2T2q) [Heeres 2015 estimate] + nbar (t_S + t_D)/T1c with nbar = 13 (mean photon number of a d = 27
+p = t_S (1/2T1q + 1/2T2q, T2q = Ramsey, RF-11) [Heeres 2015 estimate] + nbar (t_S + t_D)/T1c with nbar = 13 (mean photon number of a d = 27
 register) and t_D = 50 ns. Idle cavities, measurement and two-cavity gates are not included.
 Round 19: one panel. min over eps of E vs p (thick), fixed-eps curves (gray), required p for E = 0.1, 0.01, 0.001,
 present devices on the curve, top axis = cavity T1 for which photon loss alone gives p (p = nbar t_L/T1c, analysis/lindblad_loss.py).
@@ -24,8 +24,8 @@ def p_est(tS, T1q, T2q, T1c):
 
 HW = [  # label, p, (t_S, T_q) for panel (c) or None
     ("Kudra 2022 (measured)", 0.035, None),
-    ("Landgraf 2024", p_est(2.06, 110, 105, 1000), None),
-    ("Kim 2025, $t_S=2\\pi/\\chi$", p_est(14.1, 147, 206, 20600), (14.1, 170)),
+    ("Landgraf 2024", p_est(2.06, 110, 48, 1000), None),
+    ("Kim 2025, $t_S=2\\pi/\\chi$", p_est(14.1, 147.4, 47.3, 20600), (14.1, 170)),
     ("You 2025 (simulated)", p_est(1.5, 300, 273, 30000), (1.5, 285)),
 ]
 from paper_style import LEGEND_KW as KW  # noqa: E402
