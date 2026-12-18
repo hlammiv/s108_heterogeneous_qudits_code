@@ -1,11 +1,12 @@
 % Sigma(36x3) FFT on |a>_27 |b>_4; controls between qubits inside b become single-qudit gates.
-% Lambda(U), Lambda(V), Lambda(Vbar) act on a, controlled by b_0 = 1 (b = 2 b_1 + b_0).
-% Lambda(P) = diag(1,1,1,i) on b with no control on a (analysis/uf_assembly_check.py).
+% CU, CV, CVbar act on a, controlled by b_0 = 1, i.e. b in {1,3} (b = 2 b_1 + b_0).
+% CP = diag(1,1,1,i) on b with no control on a (analysis/uf_assembly_check.py).
+% Sigma = Sigma(36x3) in the DFT and Phi labels (one column). Round 46: upright C for control (RF-19), value-set control labels as in Fig. 4, spacers around T, one column.
 \documentclass[border={3pt 6pt 3pt 6pt}]{standalone}
 \input{common_preamble}
 \begin{document}
-\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.25cm]
-\lstick{$\ket{a}_{27}$} & \gate[2,style={fill=flaggray!15}]{\mathfrak{U}_F^{\Delta(54)}} & \gategroup[2,steps=4,style={dashed,rounded corners,draw=vermil,thick,inner xsep=2pt},background,label style={grplbl}]{$T_{\Sigma(36\times3)}$} & \gate[style={fill=vermil!30}]{\Lambda(U)} & \gate[style={fill=corange!40}]{\Lambda(V)} & \gate[style={fill=oipurple!40}]{\Lambda(\bar V)} & & & \\
-\lstick{$\ket{b}_{4}$}  & & \gate[style={fill=vermil!15}]{\Lambda(P)} & \bitctrl{b_0{=}1}\wire[u][1]{q} & \bitctrl{b_0{=}1}\wire[u][1]{q} & \bitctrl{b_0{=}1}\wire[u][1]{q} & \gate[style={fill=blugrn!30}]{\mathrm{DFT}_{\Sigma(36\times3)}} & \gate[style={fill=oiyellow!40}]{\Phi_{\Sigma(36\times3)}} &
+\begin{quantikz}[classical gap=0.08cm,row sep={0.8cm,between origins},column sep=0.08cm]
+\lstick{$\ket{a}_{27}$} & \gate[2,style={fill=flaggray!15}]{\mathfrak{U}_F^{\Delta(54)}} & \push{\hspace{0.08cm}} & \gategroup[2,steps=4,style={dashed,rounded corners,draw=vermil,thick,inner xsep=2pt},background,label style={grplbl}]{$T_{\Sigma(36\times3)}$} & \gate[style={fill=vermil!30}]{\mathrm{C}U} & \gate[style={fill=corange!40}]{\mathrm{C}V} & \gate[style={fill=oipurple!40}]{\mathrm{C}\bar V} & \push{\hspace{0.08cm}} &  &  &  \\
+\lstick{$\ket{b}_{4}$} &  &  & \gate[style={fill=vermil!15}]{\mathrm{C}P} & \bitctrl{1,3}\wire[u][1]{q} & \bitctrl{1,3}\wire[u][1]{q} & \bitctrl{1,3}\wire[u][1]{q} &  & \gate[style={fill=blugrn!30}]{\mathrm{DFT}_{\Sigma}} & \gate[style={fill=oiyellow!40}]{\Phi_{\Sigma}} & 
 \end{quantikz}
 \end{document}

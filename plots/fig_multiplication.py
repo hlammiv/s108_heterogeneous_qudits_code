@@ -25,7 +25,7 @@ SERIES = [
 def main():
     data = load_series("multiplication")
     fig, ax = plt.subplots(figsize=(COL_W, 2.7), constrained_layout=True)
-    infidelity_plot(ax, data, SERIES, frameon=True, facecolor="white", edgecolor="none", framealpha=1)  # legend over the dotted line (round 37)
+    infidelity_plot(ax, data, SERIES, legend_loc="upper right", ytop=10, ncol=2)  # transparent two-column legend above the data, as Fig. 3 (round 46)
     ax.axhline(1e-3, ls=":", color="0.45", lw=0.8, zorder=0)  # reference I = 1e-3 used in the text (round 37)
     save(fig, "infid_multiplication")
 

@@ -17,11 +17,11 @@ from paper_style import COL_W, infidelity_plot, load_series, save  # noqa: E402
 # Color index = color of the same stage in the circuit figures.
 SERIES = [
     ("dft", r"$\mathrm{DFT}_{\Sigma(36\times3)}$", 2),
-# Twiddle pieces as in the circuit figure: Lambda(V), Lambda(Vbar) apply the blocks iV and i Vbar
+# Twiddle pieces as in the circuit figure: CV, CVbar apply the blocks iV and i Vbar
 # (the phase the corrected targets carry; see the text after the twiddle equations).
-    ("twiddle_U", r"$\Lambda(U)$", 1),
-    ("twiddle_V", r"$\Lambda(V)$, block $iV$", 3),
-    ("twiddle_Vinv", r"$\Lambda(\bar V)$, block $i\bar V$", 5),
+    ("twiddle_U", r"$\mathrm{C}U$", 1),
+    ("twiddle_V", r"$\mathrm{C}V$, block $iV$", 3),
+    ("twiddle_Vinv", r"$\mathrm{C}\bar V$, block $i\bar V$", 5),
 ]
 
 

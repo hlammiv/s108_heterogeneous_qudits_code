@@ -27,7 +27,7 @@ fig.canvas.draw(); lo, hi = ax.get_ylim()
 ax.set_yticks([t for t in ax.get_yticks() if t <= 1.0]); ax.set_ylim(lo, hi)
 ax.xaxis.set_major_locator(MaxNLocator(integer=True))
 ax.set_xlabel(r"Number of layers $N$"); ax.set_ylabel(r"Infidelity $\mathcal{I}$")
-ax.legend(loc="upper right", ncol=1, **{**LEGEND_KW, "frameon": True, "facecolor": "white", "edgecolor": "none", "framealpha": 1})  # one column in the empty upper right (round 39)
+ax.legend(loc="upper right", ncol=1, **LEGEND_KW)  # one column in the empty upper right (round 39)
 out = ROOT / "figures" / "infid_fft_delta"
 ax.axhline(1e-3, ls=":", color="0.45", lw=0.8, zorder=0)  # reference I = 1e-3 used in the text (round 37)
 fig.savefig(out.with_suffix(".pdf")); fig.savefig(out.with_suffix(".png"), dpi=200)

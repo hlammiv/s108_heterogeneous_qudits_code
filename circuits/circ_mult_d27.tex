@@ -5,7 +5,7 @@
 \input{common_preamble}
 \begin{document}
 \begin{quantikz}[classical gap=0.08cm,row sep={0.9cm,between origins},column sep=0.18cm]
-\lstick{$\ket{a}_{27}$} & \bitctrl{r{=}1}\wire[d][1]{q}\gategroup[2,steps=4,style={grp=skyblu},background,label style={grplbl}]{$L_E^{r}$} & \bitctrl{r{=}1}\wire[d][1]{q} & \bitctrl{r{=}2}\wire[d][1]{q} & \bitctrl{r{=}2}\wire[d][1]{q} & \bitctrl{q{=}1}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_C^{q}$} & \bitctrl{q{=}2}\wire[d][1]{q} & \bitctrl{p{=}1}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_\omega^{p}$} & \bitctrl{p{=}2}\wire[d][1]{q} & \\
-\lstick{$\ket{a'}_{27}$} & \gate{X_{r'}} & \gate{\mathrm{SUM}_{q'p'}} & \gate{X_{r'}^2} & \gate{\mathrm{SUM}_{q'p'}^2} & \gate{X_{q'}} & \gate{X_{q'}^2} & \gate{X_{p'}} & \gate{X_{p'}^2} &
+\lstick{$\ket{a}_{27}$} & \bitctrl{1}\wire[d][1]{q}\gategroup[2,steps=4,style={grp=skyblu},background,label style={grplbl}]{$L_E^{r}$} & \bitctrl{1}\wire[d][1]{q} & \bitctrl{2}\wire[d][1]{q} & \bitctrl{2}\wire[d][1]{q} & \push{\hspace{0.12cm}} & \bitctrl{1}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_C^{q}$} & \bitctrl{2}\wire[d][1]{q} & \push{\hspace{0.12cm}} & \bitctrl{1}\wire[d][1]{q}\gategroup[2,steps=2,style={grp=skyblu},background,label style={grplbl}]{$L_\omega^{p}$} & \bitctrl{2}\wire[d][1]{q} & \\
+\lstick{$\ket{a'}_{27}$} & \gate{X_{r'}} & \gate{\mathrm{SUM}_{q'p'}} & \gate{X_{r'}^2} & \gate{\mathrm{SUM}_{q'p'}^2} & \push{\hspace{0.12cm}} & \gate{X_{q'}} & \gate{X_{q'}^2} & \push{\hspace{0.12cm}} & \gate{X_{p'}} & \gate{X_{p'}^2} &
 \end{quantikz}
 \end{document}
