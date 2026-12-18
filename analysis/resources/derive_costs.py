@@ -80,11 +80,11 @@ SOURCES = {
     "T27": [("best", [("rc", "recompile_joint/circuits/T27/L*.json"), ("rc", "recompile_fft/circuits/tw27/L*.json")])],
     "DFT27": [("best", [("rc", "recompile_joint/circuits/DFT27/L*.json"), ("rc", "recompile_fft/circuits/dft27/L*.json")])],
     "T54": [("best", [("rc", "recompile_joint/circuits/tw54/L*.json"), ("rc", "recompile_fft/circuits/tw54/L*.json")])],
-    "H54": [("rc", "recompile_fft/circuits/H_bhi/L*.json"), ("denis", "Calcolo_FFT_54/dft (on ququart: Hadamard)"), ("rc", "recompile_joint/circuits/Hbhi/L*.json")],
+    "H54": [("best", [("rc", "recompile_fft/circuits/H_bhi/L*.json"), ("denis", "Calcolo_FFT_54/dft (on ququart: Hadamard)"), ("rc", "recompile_joint/circuits/Hbhi/L*.json")])],   # RV-06: best of all sources (the figures plot Hbhi)
     "LU": [("best", [("rc", "recompile_joint/circuits/LU/L*.json"), ("rc", "recompile_fft/circuits/U/L*.json")])],
     "LV": [("rc", "recompile_joint/circuits/LV/L*.json"), ("rc", "recompile_fft/circuits/V/L*.json"), ("denis", "Calcolo_FFT_108/twiddle_108_v_gate")],
     "LVB": [("rc", "recompile_joint/circuits/LVB/L*.json"), ("rc", "recompile_fft/circuits/Vbar/L*.json"), ("denis", "Calcolo_FFT_108/twiddle_108_v_inverse_gate")],
-    "HS": [("rc", "recompile_fft/circuits/H_blo/L*.json"), ("denis", "Calcolo_FFT_108/dft ququart gate hadamard"), ("rc", "recompile_joint/circuits/Hblo/L*.json")],
+    "HS": [("best", [("rc", "recompile_fft/circuits/H_blo/L*.json"), ("denis", "Calcolo_FFT_108/dft ququart gate hadamard"), ("rc", "recompile_joint/circuits/Hblo/L*.json")])],   # RV-06: best of all sources (the figures plot Hblo)
 }
 TARGET_JSON = {  # where the compiled target of a recompiled piece lives (checked against the ideal piece)
     "recompile_fft/circuits/fft_z3": "recompile_fft/targets/fft_z3.json", "recompile_fft/circuits/tw27": "recompile_fft/targets/tw27.json",

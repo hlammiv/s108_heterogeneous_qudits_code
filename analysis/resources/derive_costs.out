@@ -35,10 +35,12 @@
   T54     N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/tw54/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/tw54/L*.json (F recomputed from gates at 120 levels)
           depth from: recompile_joint [2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 24, 26, 28, 30, 32, 36, 40, 42, 44, 46, 50, 54, 60]; recompile_fft [6, 8]
           depths/F: 2:0.31146, 3:0.62681, 4:0.80000, 5:0.89765, 6:0.95830, 7:0.98268, 8:0.99627, 9:0.99927, 10:0.99996, 11:0.99999, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
-  H54     N= 4  target: equal                                    data: archive circuits Calcolo_FFT_54/dft (on ququart: Hadamard)/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
-          depths/F: 1:0.50000, 2:0.50000, 3:0.50000, 4:0.99939, 5:0.99987, 6:1.00000, 8:1.00000
-  HS      N= 4  target: equal                                    data: archive circuits Calcolo_FFT_108/dft ququart gate hadamard/ (analysis/denis_circuits.csv, F recomputed at 120 levels)
-          depths/F: 1:0.72144, 2:0.94650, 3:0.99858, 4:0.99994, 5:1.00000, 6:1.00000, 8:1.00000, 10:1.00000, 20:1.00000
+  H54     N= 4  target: equal                                    data: best per depth of: archive circuits Calcolo_FFT_54/dft (on ququart: Hadamard)/ (analysis/denis_circuits.csv, F recomputed at 120 levels); recompile_joint/circuits/Hbhi/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_joint [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+          depths/F: 1:0.50000, 2:0.78061, 3:0.97877, 4:0.99939, 5:1.00000, 6:1.00000, 7:1.00000, 8:1.00000, 9:1.00000, 10:1.00000
+  HS      N= 4  target: equal                                    data: best per depth of: archive circuits Calcolo_FFT_108/dft ququart gate hadamard/ (analysis/denis_circuits.csv, F recomputed at 120 levels); recompile_joint/circuits/Hblo/L*.json (F recomputed from gates at 120 levels)
+          depth from: recompile_joint [1, 2, 3, 4, 5, 6, 7, 8, 9]; archive [10, 20]
+          depths/F: 1:0.72144, 2:0.94650, 3:0.99858, 4:0.99997, 5:1.00000, 6:1.00000, 7:1.00000, 8:1.00000, 9:1.00000, 10:1.00000, 20:1.00000
   LU      N=27  target: equal                                    data: best per depth of: recompile_joint/circuits/LU/L*.json (F recomputed from gates at 120 levels); recompile_fft/circuits/U/L*.json (F recomputed from gates at 120 levels)
           depth from: recompile_fft [1]; recompile_joint [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20, 22, 24, 26, 28, 30, 32, 36, 40, 42, 44, 46, 50, 54, 60]
           depths/F: 1:0.49706, 2:0.66396, 3:0.80034, 4:0.90937, 5:0.96895, 6:0.98851, 7:0.99544, 8:0.99957, 9:0.99977, 10:0.99993, 11:0.99999, 12:1.00000, 13:1.00000, 14:1.00000, 15:1.00000, 16:1.00000, 18:1.00000, 20:1.00000, 22:1.00000, 24:1.00000, 26:1.00000, 28:1.00000, 30:1.00000, 32:1.00000, 36:1.00000, 40:1.00000, 42:1.00000, 44:1.00000, 46:1.00000, 50:1.00000, 54:1.00000, 60:1.00000
@@ -129,7 +131,7 @@
   primitive                          eps=0.1       eps=0.01      eps=0.001      provisional pieces
   U_-1                               32            42            49             -
   U_x                                121           150           173            -
-  U_F                                73            90            103            -
+  U_F                                73            90            102            -
   U_phase                            1             1             1              -
   U_Tr                               1             1             1              -
   paper Table I (current main.tex): U_-1 88/104/145, U_x 154/473/702, U_F 221/267/313, U_Tr 4/4/4
@@ -146,21 +148,21 @@
   choices at eps = 0.001:
     U_-1                               1xCUCONJ@22, 1xINV27@22, 1xINV4@5  sum(1-F)=0.0006
     U_x                                1xCUCONJ@24, 2xMP@28, 1xMQ@15, 1xMQ@16, 2xMR@24, 1xX4@6, 1xX4SQ@6  sum(1-F)=0.0010
-    U_F                                1xDFT27@7, 1xFFT_Z3@30, 1xH54@5, 1xHS@4, 1xLU@10, 1xLV@10, 1xLVB@10, 1xT27@11, 1xT54@10  sum(1-F)=0.0009
+    U_F                                1xDFT27@7, 1xFFT_Z3@30, 1xH54@5, 1xHS@4, 1xLU@10, 1xLV@10, 1xLVB@10, 1xT27@10, 1xT54@10  sum(1-F)=0.0008
 
 ====================================================================================================
 10. One Trotter step (Lamm:2019bik): per link U_F + U_phase + U_F^dag; per plaquette 6 U_-1 + 6 U_x + 1 U_Tr
 ====================================================================================================
-  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.1   : 1936 layers  (compiled 1871 + exact 65, sum(1-F) = 0.0999)
-     choice: 11xCUCONJ@20, 1xCUCONJ@22, 8xDFT27@7, 8xFFT_Z3@26, 8xH54@4, 8xHS@4, 6xINV27@22, 6xINV4@5, 8xLU@8, 8xLV@10, 8xLVB@10, 12xMP@22, 12xMQ@14, 12xMR@22, 8xT27@10, 1xT54@9, 7xT54@10, 6xX4@5, 6xX4SQ@5
-  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.01  : 2217 layers  (compiled 2152 + exact 65, sum(1-F) = 0.0099)
-     choice: 12xCUCONJ@24, 8xDFT27@8, 8xFFT_Z3@30, 8xH54@6, 8xHS@4, 6xINV27@22, 6xINV4@5, 8xLU@10, 8xLV@11, 8xLVB@12, 7xMP@28, 5xMP@30, 12xMQ@15, 12xMR@24, 8xT27@11, 8xT54@10, 6xX4@6, 6xX4SQ@6
-  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.001 : 2445 layers  (compiled 2380 + exact 65, sum(1-F) = 0.0010)
-     choice: 12xCUCONJ@26, 8xDFT27@8, 8xFFT_Z3@34, 8xH54@6, 8xHS@5, 6xINV27@26, 6xINV4@6, 8xLU@11, 8xLV@11, 8xLVB@12, 12xMP@30, 12xMQ@17, 12xMR@30, 8xT27@12, 8xT54@11, 6xX4@6, 6xX4SQ@6
-  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.1   : 1540 layers  (compiled 1501 + exact 39, sum(1-F) = 0.0993)
-  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.01  : 1769 layers  (compiled 1730 + exact 39, sum(1-F) = 0.0100)
-  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.001 : 1964 layers  (compiled 1925 + exact 39, sum(1-F) = 0.0010)
-  per link   (U_F + U_phase + U_F^dag)       eps=0.1: 160  eps=0.01: 186  eps=0.001: 213
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.1   : 1936 layers  (compiled 1871 + exact 65, sum(1-F) = 0.0996)
+     choice: 12xCUCONJ@20, 8xDFT27@7, 8xFFT_Z3@26, 7xH54@4, 1xH54@5, 8xHS@4, 6xINV27@22, 6xINV4@5, 8xLU@8, 8xLV@10, 8xLVB@10, 12xMP@22, 12xMQ@14, 12xMR@22, 8xT27@10, 8xT54@10, 6xX4@5, 6xX4SQ@5
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.01  : 2206 layers  (compiled 2141 + exact 65, sum(1-F) = 0.0100)
+     choice: 12xCUCONJ@24, 8xDFT27@8, 8xFFT_Z3@30, 8xH54@5, 8xHS@4, 6xINV27@22, 5xINV4@5, 1xINV4@6, 8xLU@10, 8xLV@11, 8xLVB@12, 9xMP@28, 3xMP@30, 12xMQ@15, 12xMR@24, 8xT27@11, 8xT54@10, 6xX4@6, 6xX4SQ@6
+  one plaquette, 4 links (8 U_F, 4 U_phase)               budget 0.001 : 2437 layers  (compiled 2372 + exact 65, sum(1-F) = 0.0010)
+     choice: 12xCUCONJ@26, 8xDFT27@8, 8xFFT_Z3@34, 8xH54@5, 8xHS@5, 6xINV27@26, 6xINV4@6, 8xLU@11, 8xLV@11, 8xLVB@12, 12xMP@30, 12xMQ@17, 12xMR@30, 8xT27@12, 8xT54@11, 6xX4@6, 6xX4SQ@6
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.1   : 1540 layers  (compiled 1501 + exact 39, sum(1-F) = 0.0992)
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.01  : 1764 layers  (compiled 1725 + exact 39, sum(1-F) = 0.0100)
+  2+1D periodic lattice, per site (2 links, 1 plaquette)  budget 0.001 : 1960 layers  (compiled 1921 + exact 39, sum(1-F) = 0.0010)
+  per link   (U_F + U_phase + U_F^dag)       eps=0.1: 160  eps=0.01: 186  eps=0.001: 211
   per plaquette (6 U_-1 + 6 U_x + U_Tr)      eps=0.1: 1148  eps=0.01: 1326  eps=0.001: 1485
 
 provisional pieces (target not yet the needed unitary): 
